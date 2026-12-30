@@ -13,7 +13,7 @@
   var d; try { d = await (await fetch('assets/linkedin/items.json', { cache: 'no-store' })).json(); } catch (e) { $('#li-item').textContent = 'The items did not load: ' + e.message; return; }
   var ON_SITE = location.hostname === 'riskmandate.ai';
   var local = function (u) { return ON_SITE ? u : u.replace('https://riskmandate.ai/', '/'); };     // preview the pictures before they are live
-  var WHO = { page: 'the RiskMandate page', dinis: 'Dinis', nimay: 'Nimay' };
+  var WHO = { page: 'the RiskMandate page', dinis: 'Dinis' };
   var done = function (it) { return !!(it.published || (mine[it.id] && mine[it.id].done)); };
 
   function list() {

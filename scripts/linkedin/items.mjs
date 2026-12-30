@@ -11,7 +11,7 @@
 //
 // After publishing: set `published` to the date and `url` to the post's address, rebuild, commit.
 //
-// Fields: id, seq, kind ('post' | 'article' | 'profile'), who ('page' | 'dinis' | 'nimay'), when (suggested day),
+// Fields: id, seq, kind ('post' | 'article' | 'profile'), who ('page' | 'dinis'), when (suggested day),
 // title, why (one line for the desk: why this, why now), cover (article only), shots (screenshots), text (post),
 // html (article), fields (profile), sources (what it retells), published, url.
 // A shot is { file, url, alt } and one of: viewport [w, h] (the top of the page), selector (that element),
@@ -40,7 +40,7 @@ export const ITEMS = [
 
 We stay out of the request path on purpose: your gateways, hooks and runtimes enforce the rules, and the ABP says which control holds each one, or that nothing does.
 
-I lead the policies, the open vocabulary and the agents that build the site. Nimay Parekh is co-founder and chief executive.
+I lead the policies, the open vocabulary and the agents that build the site.
 
 Try one in five minutes, in Claude or ChatGPT, nothing to install: customers.riskmandate.ai`],
       ['Skills', 'AI agents · AI governance · Agent security · Risk management · Cyber insurance · Policy as code'],
@@ -49,26 +49,7 @@ Try one in five minutes, in Claude or ChatGPT, nothing to install: customers.ris
     sources: [['Three companies, three LinkedIn pages (the profile drafts)', NEWS('three-linkedin-pages')]],
   },
   {
-    id: 'profile-nimay', seq: 2, kind: 'profile', who: 'nimay', when: 'Day 1, for Nimay to adapt',
-    title: 'Nimay\'s profile: RiskMandate as an experience entry',
-    why: 'A draft for Nimay, built only from the two lines the investor deck gives; everything in it is his to change.',
-    fields: [
-      ['Title', 'Co-founder and Chief Executive'],
-      ['Company', 'RiskMandate (pick the page, so the logo shows)'],
-      ['Headline (220 characters)', 'Co-founder and CEO, RiskMandate · Agent Behaviour Policies: what an AI agent can reach, what it may do, and the gap · Cyber insurance and supply-chain risk products, SecurityScorecard · INSEAD MBA'],
-      ['Description (2,000 characters)', `RiskMandate writes Agent Behaviour Policies: for one AI agent in one deployment, what it can reach, what the business authorised, the gap between the two, and what stands in the way of each capability. It is the document a board, a CISO or an insurer can read before an agent is trusted with real work.
-
-The aim is agents an insurer can cover. RiskMandate is not an insurer; it builds the record that makes agentic AI insurable, one step at a time, starting with a behaviour policy you can try today.
-
-Before RiskMandate I built cyber-insurance and supply-chain risk products at SecurityScorecard, and led senior partnerships and product across enterprise software.
-
-Try one in five minutes, in Claude or ChatGPT: customers.riskmandate.ai`],
-      ['Media', 'customers.riskmandate.ai and the investor deck, riskmandate.ai/about.html'],
-    ],
-    sources: [['The about page, the founders as the deck states them', 'https://riskmandate.ai/about.html']],
-  },
-  {
-    id: 'page-launch', seq: 3, kind: 'post', who: 'page', when: 'Day 1',
+    id: 'page-launch', seq: 2, kind: 'post', who: 'page', when: 'Day 1',
     title: 'The page\'s first post: RiskMandate is on LinkedIn',
     why: 'The first thing anyone sees on the page. One idea, one picture, one place to go.',
     shots: [{ file: 'launch-home.jpg', url: LOCAL + 'index.html', viewport: [1200, 627], alt: 'The riskmandate.ai home page: Give agents access. Not free rein.' }],
@@ -86,11 +67,11 @@ Follow the page for what we learn from the first customers, and the articles beh
     sources: [['riskmandate.ai', 'https://riskmandate.ai/'], ['The customers site', CUST]],
   },
   {
-    id: 'dinis-joined', seq: 4, kind: 'post', who: 'dinis', when: 'Day 1, after the position is added',
+    id: 'dinis-joined', seq: 3, kind: 'post', who: 'dinis', when: 'Day 1, after the position is added',
     title: 'Your post: I have co-founded RiskMandate',
     why: 'A personal post travels further than a page\'s. It says what the company is in a line, and sends people to try it.',
     shots: [{ file: 'joined-customers.jpg', url: CUST, viewport: [1200, 675], alt: 'customers.riskmandate.ai: Put a behaviour policy on your agent, in five minutes.' }],
-    text: `I have co-founded a new company: RiskMandate, with Nimay Parekh as chief executive.
+    text: `I have co-founded a new company: RiskMandate.
 
 AI agents now read our mail, change our files and act in our name. Most of them can do far more than anyone authorised, and nobody has written down the difference. That difference is what we work on.
 
@@ -106,24 +87,7 @@ RiskMandate on LinkedIn: ${PAGE.url}`,
     sources: [['Governs, enforces, attests', NEWS('governs-enforces-attests')], ['A briefing for the WestCap CISO Summit', NEWS('a-briefing-for-the-ciso-summit')]],
   },
   {
-    id: 'nimay-joined', seq: 5, kind: 'post', who: 'nimay', when: 'Day 1 or 2, for Nimay to adapt',
-    title: 'Nimay\'s post: co-founder and chief executive of RiskMandate',
-    why: 'The insurance and enterprise-risk side of the company, in Nimay\'s voice. A draft only.',
-    shots: [{ file: 'nimay-try.jpg', url: LOCAL + 'index.html#try', selector: '#try', alt: 'Put a behaviour policy on your agent: ask, add the line, new chat.' }],
-    text: `I am co-founder and chief executive of RiskMandate.
-
-Every company is about to run AI agents with access to real systems: mail, payroll, CRM, code. The question a board, a CISO or an insurer asks is simple: what can this agent actually do, and who decided it could?
-
-RiskMandate answers it with an Agent Behaviour Policy, one per agent: what it can reach, what it was authorised to do, the gap, and what stands in the way. It is the record that makes an agent something you can govern, and in time something you can insure.
-
-Try the first step in five minutes, in Claude or ChatGPT:
-${CUST}
-
-Follow RiskMandate: ${PAGE.url}`,
-    sources: [['The about page', 'https://riskmandate.ai/about.html'], ['A proposed roadmap for RiskMandate', NEWS('the-riskmandate-roadmap')]],
-  },
-  {
-    id: 'five-minutes', seq: 6, kind: 'article', who: 'page', when: 'Day 2',
+    id: 'five-minutes', seq: 4, kind: 'article', who: 'page', when: 'Day 2',
     title: 'Put a behaviour policy on your agent, in five minutes',
     why: 'The article that does what the page exists for: it takes a reader to the customers site with something to do there.',
     cover: { kicker: 'Try it · five minutes · nothing to install', title: 'Put a behaviour policy on your agent, in five minutes.' },
@@ -153,7 +117,7 @@ Follow RiskMandate: ${PAGE.url}`,
     sources: [['Our first customers', NEWS('our-first-customers')], ['The customers site', CUST]],
   },
   {
-    id: 'what-can-it-reach', seq: 7, kind: 'article', who: 'page', when: 'Day 4',
+    id: 'what-can-it-reach', seq: 5, kind: 'article', who: 'page', when: 'Day 4',
     title: 'What can your agent reach? The ABP, for the person who has to decide',
     why: 'The plain explainer, written for a reader who found the site hard. For the people the first posts bring in.',
     cover: { kicker: 'The Agent Behaviour Policy, in plain words', title: 'What can your agent reach?' },
@@ -181,7 +145,7 @@ Follow RiskMandate: ${PAGE.url}`,
     sources: [['What can your agent reach?', NEWS('what-can-your-agent-reach')], ['A briefing for the WestCap CISO Summit', NEWS('a-briefing-for-the-ciso-summit')]],
   },
   {
-    id: 'hope-or-control', seq: 8, kind: 'article', who: 'page', when: 'Day 7',
+    id: 'hope-or-control', seq: 6, kind: 'article', who: 'page', when: 'Day 7',
     title: 'A prompt asks. A boundary enforces.',
     why: 'The idea people remember: how much of an agent\'s safety is hope. Three newsroom pieces in one.',
     cover: { kicker: 'Hope, a check, or a control', title: 'A prompt asks. A boundary enforces.' },
@@ -208,7 +172,7 @@ Follow RiskMandate: ${PAGE.url}`,
     sources: [['Hope or enforcement', NEWS('hope-or-enforcement')], ['Governs, enforces, attests', NEWS('governs-enforces-attests')], ['Can a key leak without breaking the policy?', NEWS('a-leak-without-breaking-the-policy')], ['Policy as code needs a policy first', NEWS('policy-as-code-needs-a-policy-first')]],
   },
   {
-    id: 'ten-questions', seq: 9, kind: 'post', who: 'page', when: 'Day 9',
+    id: 'ten-questions', seq: 7, kind: 'post', who: 'page', when: 'Day 9',
     title: 'Post: ten hard questions, answered',
     why: 'A link post to the newsroom. The questions are the ones a sceptical reader has; the answers are long, so we point to them.',
     shots: [{ file: 'ten-newsroom.jpg', url: NEWS('riskmandate-ten-questions'), viewport: [1200, 627], alt: 'Ten hard questions for RiskMandate, answered.' }],
@@ -224,7 +188,7 @@ Or skip the reading and try the first step, in five minutes: ${CUST}`,
     sources: [['Ten hard questions for RiskMandate, answered', NEWS('riskmandate-ten-questions')]],
   },
   {
-    id: 'first-customers', seq: 10, kind: 'article', who: 'page', when: 'Day 11',
+    id: 'first-customers', seq: 8, kind: 'article', who: 'page', when: 'Day 11',
     title: 'Customers, not beta users: our first batch, and the next',
     why: 'Where we are, said plainly, with the way in for the next batch. The article that turns readers into a list.',
     cover: { kicker: 'Early access · the first batch', title: 'Customers, not beta users.' },
@@ -248,7 +212,7 @@ Or skip the reading and try the first step, in five minutes: ${CUST}`,
     sources: [['Our first customers', NEWS('our-first-customers')], ['The customers site', CUST]],
   },
   {
-    id: 'free-to-copy', seq: 11, kind: 'post', who: 'page', when: 'Day 14',
+    id: 'free-to-copy', seq: 9, kind: 'post', who: 'page', when: 'Day 14',
     title: 'Post: free to copy, paid at the source',
     why: 'Why the policies are open and still a business. A short idea that invites argument.',
     shots: [{ file: 'free-rules.jpg', url: LOCAL + 'rules/', viewport: [1200, 627], alt: 'Twenty-four rules you can paste into an agent today.' }],
@@ -264,7 +228,7 @@ Or start with one, in five minutes: ${CUST}`,
     sources: [['Free to copy, paid at the source', NEWS('free-to-copy-paid-at-the-source')]],
   },
   {
-    id: 'spectrum-of-trust', seq: 12, kind: 'article', who: 'page', when: 'Day 16',
+    id: 'spectrum-of-trust', seq: 10, kind: 'article', who: 'page', when: 'Day 16',
     title: 'From one policy to agents an insurer can cover',
     why: 'Where this is going, as a proposal: the roadmap, the licence to operate and the insurability work, with the open-governance step.',
     cover: { kicker: 'Where this is going · a proposal', title: 'From one policy to agents an insurer can cover.' },
@@ -290,7 +254,7 @@ Or start with one, in five minutes: ${CUST}`,
     sources: [['A proposed roadmap for RiskMandate', NEWS('the-riskmandate-roadmap')], ['Agent Behaviour Policies move to the Open Security Summit', NEWS('agent-behaviour-policies-move-to-the-open-security-summit')]],
   },
   {
-    id: 'the-film', seq: 13, kind: 'post', who: 'page', when: 'Day 17, or the day you show it',
+    id: 'the-film', seq: 11, kind: 'post', who: 'page', when: 'Day 17, or the day you show it',
     title: 'Post: Reach, Mandate, Gap, the film',
     why: 'Fifty-three seconds that explain the ABP without a word. Upload the video itself; LinkedIn plays native video in the feed.',
     shots: [{ file: 'film-poster.jpg', url: LOCAL + 'assets/media/film/riskmandate-reach-mandate-gap-poster.jpg', viewport: [1024, 576], alt: 'Reach, Mandate, Gap: the film, by Silvio Switha.' }],
@@ -305,7 +269,7 @@ Then make your first one in five minutes, in Claude or ChatGPT: ${CUST}`,
     sources: [['The film, on the Web Summit site', 'https://web-summit.sgit.ai/videos/reach-mandate-gap/index.html'], ['The film file to upload', 'https://riskmandate.ai/assets/media/film/riskmandate-reach-mandate-gap.mp4']],
   },
   {
-    id: 'sharness', seq: 14, kind: 'article', who: 'page', when: 'Day 19',
+    id: 'sharness', seq: 12, kind: 'article', who: 'page', when: 'Day 19',
     title: 'The rules in an ABP, held by the kernel: SHarness',
     why: 'The change in the offer: enforcement, in your environment, from an open-source harness we maintain. Said with its status beside it.',
     cover: { kicker: 'Open source · the secure harness', title: 'The rules in an ABP, held by the kernel.' },
@@ -327,7 +291,7 @@ Then make your first one in five minutes, in Claude or ChatGPT: ${CUST}`,
     sources: [['SHarness: the secure harness we could not find, so we built it', NEWS('introducing-sharness')], ['The SHarness page on this site', 'https://riskmandate.ai/secure-harness.html']],
   },
   {
-    id: 'web-summit', seq: 15, kind: 'post', who: 'page', when: 'Before 9 November',
+    id: 'web-summit', seq: 13, kind: 'post', who: 'page', when: 'Before 9 November',
     title: 'Post: meet us at Web Summit, Lisbon',
     why: 'The stand is on Thursday 12 November; the post that fills the meetings.',
     shots: [{ file: 'web-summit.jpg', url: LOCAL + 'assets/deck/positioning/film-end.jpg', viewport: [1024, 576], alt: 'RiskMandate: know their reach, define their mandate, control the gap.' }],   // the film's last frame; the Web Summit site's home shows the team's own to-do list
@@ -340,7 +304,7 @@ Or start before you arrive, in five minutes: ${CUST}`,
     sources: [['web-summit.sgit.ai', 'https://web-summit.sgit.ai/']],
   },
   {
-    id: 'open-home', seq: 16, kind: 'post', who: 'page', when: 'Day 21',
+    id: 'open-home', seq: 14, kind: 'post', who: 'page', when: 'Day 21',
     title: 'Post: an open home for the ABP, proposed',
     why: 'The governance story in one post: the format should not belong to the company that sells it. Said as a proposal.',
     shots: [{ file: 'open-home.jpg', url: LOCAL + 'open-security-summit.html', viewport: [1200, 627], alt: 'Agent Behaviour Policies, hosted by the Open Security Summit: a proposal.' }],

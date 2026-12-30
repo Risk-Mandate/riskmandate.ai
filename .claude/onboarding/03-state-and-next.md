@@ -167,7 +167,7 @@ the site's; check `site/versions/index.json` for the current version before trus
   operational half, the two emails, the reply, the reminder, the columns and who does what, is
   `docs/programme/early-adopters-thank-you.md`; the sends wait on the two lists and a send date.
 - **About: the company and the founders** (`about.html`, in *More*, 2 Oct, v1.35.12 and v1.35.13, "going official"):
-  the two founders, **Nimay Parekh, co-founder and CEO**, and Dinis Cruz, co-founder, with the bios exactly as the
+  the two founders, one of them Dinis Cruz, co-founder, with the bios exactly as the
   investor deck states them; the three steps with their status chips; and the **investor deck v3**
   (`site/assets/deck/riskmandate-investor-deck-v3.pdf`, 18 slides) read slide by slide from
   `site/assets/deck/investor-v3/slide-NN.webp` with a note per number (slide 8's counts and the sixteen templates match

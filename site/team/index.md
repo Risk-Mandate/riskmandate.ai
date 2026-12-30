@@ -20,7 +20,7 @@ This site is made by one person and three agents. The agents are described the w
 
 ## One person, three agents.
 
-The lead is Dinis Cruz, co-founder. The company and both founders, Nimay Parekh and Dinis, are on [the about page](/about.html); this page is the workflow, and a person is not profiled on it.
+The lead is Dinis Cruz, co-founder. The company, and who runs it, are on [the about page](/about.html); this page is the workflow, and a person is not profiled on it.
 
 ### RiskMandate Publisher
 

@@ -42,7 +42,7 @@
     ],
     [
      "Description (2,000 characters)",
-     "RiskMandate writes Agent Behaviour Policies. For one AI agent in one deployment, an ABP writes down everything it can reach, what you authorised it to do, the gap between the two, and what stands in the way of each thing. It carries no score; it is the record a CEO, a CISO or an insurer reads before deciding whether an agent may do what it is about to do.\n\nWe stay out of the request path on purpose: your gateways, hooks and runtimes enforce the rules, and the ABP says which control holds each one, or that nothing does.\n\nI lead the policies, the open vocabulary and the agents that build the site. Nimay Parekh is co-founder and chief executive.\n\nTry one in five minutes, in Claude or ChatGPT, nothing to install: customers.riskmandate.ai"
+     "RiskMandate writes Agent Behaviour Policies. For one AI agent in one deployment, an ABP writes down everything it can reach, what you authorised it to do, the gap between the two, and what stands in the way of each thing. It carries no score; it is the record a CEO, a CISO or an insurer reads before deciding whether an agent may do what it is about to do.\n\nWe stay out of the request path on purpose: your gateways, hooks and runtimes enforce the rules, and the ABP says which control holds each one, or that nothing does.\n\nI lead the policies, the open vocabulary and the agents that build the site.\n\nTry one in five minutes, in Claude or ChatGPT, nothing to install: customers.riskmandate.ai"
     ],
     [
      "Skills",
@@ -64,48 +64,8 @@
    "words": null
   },
   {
-   "id": "profile-nimay",
-   "seq": 2,
-   "kind": "profile",
-   "who": "nimay",
-   "when": "Day 1, for Nimay to adapt",
-   "title": "Nimay's profile: RiskMandate as an experience entry",
-   "why": "A draft for Nimay, built only from the two lines the investor deck gives; everything in it is his to change.",
-   "fields": [
-    [
-     "Title",
-     "Co-founder and Chief Executive"
-    ],
-    [
-     "Company",
-     "RiskMandate (pick the page, so the logo shows)"
-    ],
-    [
-     "Headline (220 characters)",
-     "Co-founder and CEO, RiskMandate · Agent Behaviour Policies: what an AI agent can reach, what it may do, and the gap · Cyber insurance and supply-chain risk products, SecurityScorecard · INSEAD MBA"
-    ],
-    [
-     "Description (2,000 characters)",
-     "RiskMandate writes Agent Behaviour Policies: for one AI agent in one deployment, what it can reach, what the business authorised, the gap between the two, and what stands in the way of each capability. It is the document a board, a CISO or an insurer can read before an agent is trusted with real work.\n\nThe aim is agents an insurer can cover. RiskMandate is not an insurer; it builds the record that makes agentic AI insurable, one step at a time, starting with a behaviour policy you can try today.\n\nBefore RiskMandate I built cyber-insurance and supply-chain risk products at SecurityScorecard, and led senior partnerships and product across enterprise software.\n\nTry one in five minutes, in Claude or ChatGPT: customers.riskmandate.ai"
-    ],
-    [
-     "Media",
-     "customers.riskmandate.ai and the investor deck, riskmandate.ai/about.html"
-    ]
-   ],
-   "sources": [
-    [
-     "The about page, the founders as the deck states them",
-     "https://riskmandate.ai/about.html"
-    ]
-   ],
-   "images": [],
-   "chars": null,
-   "words": null
-  },
-  {
    "id": "page-launch",
-   "seq": 3,
+   "seq": 2,
    "kind": "post",
    "who": "page",
    "when": "Day 1",
@@ -134,13 +94,13 @@
   },
   {
    "id": "dinis-joined",
-   "seq": 4,
+   "seq": 3,
    "kind": "post",
    "who": "dinis",
    "when": "Day 1, after the position is added",
    "title": "Your post: I have co-founded RiskMandate",
    "why": "A personal post travels further than a page's. It says what the company is in a line, and sends people to try it.",
-   "text": "I have co-founded a new company: RiskMandate, with Nimay Parekh as chief executive.\n\nAI agents now read our mail, change our files and act in our name. Most of them can do far more than anyone authorised, and nobody has written down the difference. That difference is what we work on.\n\nAn Agent Behaviour Policy writes down, for one agent: what it can reach, what you authorised it to do, the gap, and what actually stands in the way of each thing. A line in the prompt is a hope. A hook is a check. Only a rule kept out of the agent's reach is a control.\n\nYou can try the first step now, in Claude or ChatGPT, in five minutes. Ask it to do something, paste one line that says it must not, ask again:\n\nhttps://customers.riskmandate.ai/\n\nTell me where it breaks. The first customers are shaping it, and the next batch is open.\n\nRiskMandate on LinkedIn: https://www.linkedin.com/company/riskmandate/",
+   "text": "I have co-founded a new company: RiskMandate.\n\nAI agents now read our mail, change our files and act in our name. Most of them can do far more than anyone authorised, and nobody has written down the difference. That difference is what we work on.\n\nAn Agent Behaviour Policy writes down, for one agent: what it can reach, what you authorised it to do, the gap, and what actually stands in the way of each thing. A line in the prompt is a hope. A hook is a check. Only a rule kept out of the agent's reach is a control.\n\nYou can try the first step now, in Claude or ChatGPT, in five minutes. Ask it to do something, paste one line that says it must not, ask again:\n\nhttps://customers.riskmandate.ai/\n\nTell me where it breaks. The first customers are shaping it, and the next batch is open.\n\nRiskMandate on LinkedIn: https://www.linkedin.com/company/riskmandate/",
    "sources": [
     [
      "Governs, enforces, attests",
@@ -158,41 +118,12 @@
      "from": "https://customers.riskmandate.ai/"
     }
    ],
-   "chars": 897,
-   "words": null
-  },
-  {
-   "id": "nimay-joined",
-   "seq": 5,
-   "kind": "post",
-   "who": "nimay",
-   "when": "Day 1 or 2, for Nimay to adapt",
-   "title": "Nimay's post: co-founder and chief executive of RiskMandate",
-   "why": "The insurance and enterprise-risk side of the company, in Nimay's voice. A draft only.",
-   "text": "I am co-founder and chief executive of RiskMandate.\n\nEvery company is about to run AI agents with access to real systems: mail, payroll, CRM, code. The question a board, a CISO or an insurer asks is simple: what can this agent actually do, and who decided it could?\n\nRiskMandate answers it with an Agent Behaviour Policy, one per agent: what it can reach, what it was authorised to do, the gap, and what stands in the way. It is the record that makes an agent something you can govern, and in time something you can insure.\n\nTry the first step in five minutes, in Claude or ChatGPT:\nhttps://customers.riskmandate.ai/\n\nFollow RiskMandate: https://www.linkedin.com/company/riskmandate/",
-   "sources": [
-    [
-     "The about page",
-     "https://riskmandate.ai/about.html"
-    ],
-    [
-     "A proposed roadmap for RiskMandate",
-     "https://newsroom.sgit.ai/articles/the-riskmandate-roadmap.html"
-    ]
-   ],
-   "images": [
-    {
-     "file": "nimay-try.jpg",
-     "alt": "Put a behaviour policy on your agent: ask, add the line, new chat.",
-     "from": "https://riskmandate.ai/index.html#try"
-    }
-   ],
-   "chars": 683,
+   "chars": 859,
    "words": null
   },
   {
    "id": "five-minutes",
-   "seq": 6,
+   "seq": 4,
    "kind": "article",
    "who": "page",
    "when": "Day 2",
@@ -240,7 +171,7 @@
   },
   {
    "id": "what-can-it-reach",
-   "seq": 7,
+   "seq": 5,
    "kind": "article",
    "who": "page",
    "when": "Day 4",
@@ -283,7 +214,7 @@
   },
   {
    "id": "hope-or-control",
-   "seq": 8,
+   "seq": 6,
    "kind": "article",
    "who": "page",
    "when": "Day 7",
@@ -339,7 +270,7 @@
   },
   {
    "id": "ten-questions",
-   "seq": 9,
+   "seq": 7,
    "kind": "post",
    "who": "page",
    "when": "Day 9",
@@ -364,7 +295,7 @@
   },
   {
    "id": "first-customers",
-   "seq": 10,
+   "seq": 8,
    "kind": "article",
    "who": "page",
    "when": "Day 11",
@@ -407,7 +338,7 @@
   },
   {
    "id": "free-to-copy",
-   "seq": 11,
+   "seq": 9,
    "kind": "post",
    "who": "page",
    "when": "Day 14",
@@ -432,7 +363,7 @@
   },
   {
    "id": "spectrum-of-trust",
-   "seq": 12,
+   "seq": 10,
    "kind": "article",
    "who": "page",
    "when": "Day 16",
@@ -475,7 +406,7 @@
   },
   {
    "id": "the-film",
-   "seq": 13,
+   "seq": 11,
    "kind": "post",
    "who": "page",
    "when": "Day 17, or the day you show it",
@@ -504,7 +435,7 @@
   },
   {
    "id": "sharness",
-   "seq": 14,
+   "seq": 12,
    "kind": "article",
    "who": "page",
    "when": "Day 19",
@@ -547,7 +478,7 @@
   },
   {
    "id": "web-summit",
-   "seq": 15,
+   "seq": 13,
    "kind": "post",
    "who": "page",
    "when": "Before 9 November",
@@ -572,7 +503,7 @@
   },
   {
    "id": "open-home",
-   "seq": 16,
+   "seq": 14,
    "kind": "post",
    "who": "page",
    "when": "Day 21",

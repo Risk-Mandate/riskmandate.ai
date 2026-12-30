@@ -18,7 +18,7 @@ RM.components.nav = (function () {
   // Every "Book a demo" control opens a mail client with a subject and a
   // starting message. One place to change when booking becomes a real form.
   var DEMO = {
-    to     : 'nrparekh@gmail.com',
+    to     : 'agent@riskmandate.ai',
     subject: 'RiskMandate — demo request',
     body   : [
       'Hi,',

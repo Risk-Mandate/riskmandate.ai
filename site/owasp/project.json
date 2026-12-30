@@ -24,14 +24,8 @@
     "affiliation": "Co-founder, RiskMandate; former OWASP Board member"
    },
    {
-    "name": "Nimay Parekh",
-    "role": "Proposed leader",
-    "membership": "OWASP member and existing project leader, as the lead stated on 8 Oct; to confirm before submission",
-    "affiliation": "Co-founder and chief executive, RiskMandate"
-   },
-   {
     "name": "To be found",
-    "role": "Proposed third leader, from outside RiskMandate",
+    "role": "Proposed second leader, from outside RiskMandate",
     "membership": "must be an OWASP member",
     "affiliation": "not RiskMandate"
    }
@@ -185,7 +179,7 @@
    "id": "S01",
    "gate": "G0",
    "what": "Decide to propose the ABP to OWASP, with RiskMandate as sponsor",
-   "owner": "Dinis Cruz, Nimay Parekh",
+   "owner": "Dinis Cruz",
    "when": "2026-10-08",
    "status": "done",
    "notes": "Voice note D30",
@@ -242,7 +236,7 @@
    "id": "S07",
    "gate": "G1",
    "what": "RiskMandate, as a company, agrees in writing to contribute the approved assets",
-   "owner": "Nimay Parekh",
+   "owner": "Dinis Cruz",
    "when": "",
    "status": "todo",
    "notes": "Paid copies name the copyright as RiskMandate's"
@@ -278,17 +272,17 @@
   {
    "id": "S11",
    "gate": "G2",
-   "what": "Find a third leader from outside RiskMandate",
+   "what": "Find a second leader from outside RiskMandate",
    "owner": "the leads",
    "when": "",
    "status": "todo",
-   "notes": "Two leaders from one company is the pattern the research says to avoid"
+   "notes": "OWASP asks for two to five leaders; leaders from one company only is the pattern the research says to avoid"
   },
   {
    "id": "S12",
    "gate": "G2",
-   "what": "Confirm both leaders' OWASP membership is current",
-   "owner": "Dinis Cruz, Nimay Parekh",
+   "what": "Confirm that each leader's OWASP membership is current",
+   "owner": "Dinis Cruz",
    "when": "",
    "status": "todo",
    "notes": "Stated by the lead; not checked against OWASP's records"
@@ -316,7 +310,7 @@
    "id": "S25",
    "gate": "G2",
    "what": "Settle the name against the committee's vendor-neutrality good practice: RiskMandate sells Agent Behaviour Policies today",
-   "owner": "Dinis Cruz, Nimay Parekh",
+   "owner": "Dinis Cruz",
    "when": "",
    "status": "waiting",
    "notes": "Q1"
@@ -603,7 +597,7 @@
   {
    "id": "K01",
    "what": "Propose the Agent Behaviour Policy to OWASP as an open project, with RiskMandate as sponsor",
-   "by": "Dinis Cruz, Nimay Parekh",
+   "by": "Dinis Cruz",
    "date": "2026-10-08"
   },
   {
@@ -646,7 +640,7 @@
   },
   {
    "id": "Q3",
-   "q": "Who is the third leader, from outside RiskMandate?",
+   "q": "Who is the second leader, from outside RiskMandate?",
    "who": "the leads",
    "blocks": ""
   },

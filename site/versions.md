@@ -9,6 +9,8 @@ they describe are not in this repository.
 
 Rendered at https://riskmandate.ai/versions.html · index at https://riskmandate.ai/versions/index.json
 
+- **v1.41.27** · 2026-12-30 — The people of RiskMandate are up to date: the company's page, the deck and the OWASP pages
+  Notes: https://riskmandate.ai/versions/1.41.27.md · Source: `git:v1.41.27`
 - **v1.41.26** · 2026-12-30 — Two behaviour policies say what is wrong in them, and the retired pack is gone from eighteen pages
   Notes: https://riskmandate.ai/versions/1.41.26.md · Source: `git:v1.41.26`
 - **v1.41.25** · 2026-12-30 — A page beside the site: one picture that you give to your own agent

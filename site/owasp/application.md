@@ -22,7 +22,7 @@ From OWASP’s support guide [How to create a project](https://support.docs.owas
 
 | Stage | What OWASP asks | Where we are |
 | --- | --- | --- |
-| Before | [Two to five leaders](https://support.docs.owasp.org/wiki/spaces/OSD/pages/478445603/How+to+create+a+project), all OWASP members, each with a GitHub account | Two named, membership as the lead stated it, not yet checked; a third sought |
+| Before | [Two to five leaders](https://support.docs.owasp.org/wiki/spaces/OSD/pages/478445603/How+to+create+a+project), all OWASP members, each with a GitHub account | One named, membership as the lead stated it, not yet checked; a second, from outside RiskMandate, is needed before the form goes |
 | Before | Read and acknowledge the Project Policy | Read; summarised on [RiskMandate and the project](/owasp/riskmandate.html) |
 | Before | Choose a licence: an OSI licence for code, Creative Commons (or a standards body’s open licence) for documentation; the DCO for contributions | Apache-2.0 and CC BY 4.0 proposed; CC BY-SA 4.0 an open question |
 | Before | Classify: Code or Documentation; Breaker, Builder or Defender | Documentation; Builder |
@@ -49,7 +49,7 @@ Give security teams, agent developers and reviewers a vendor-neutral, machine-re
 
 A specification (objects, grammar, barriers, evidence tiers, delta, lifecycle, limitations); JSON Schemas for the grant, the mandate and the delta; a reference build and validator; template ABPs for common deployment shapes, at least three rebuilt by a reviewer outside the leaders’ company; the measuring prompt with its rules; mappings by id and title to the Agentic Top 10, the LLM Top 10, AISVS and the Agent Control Standard.
 
-**Disclosure.** Both proposed leaders are co-founders of RiskMandate, which originated the model, publishes it under open licences, and sells services built on it. The project would be useful without RiskMandate; RiskMandate would be one adopter among any number, sponsoring only through the Foundation. We are seeking a third leader from outside the company. We have read the Agent Control Standard and will raise the overlap with its maintainers before and during review.
+**Disclosure.** The one proposed leader so far is a co-founder of RiskMandate, which originated the model, publishes it under open licences, and sells services built on it. The project would be useful without RiskMandate; RiskMandate would be one adopter among any number, sponsoring only through the Foundation. We are seeking a second leader from outside the company. We have read the Agent Control Standard and will raise the overlap with its maintainers before and during review.
 
 **Questions.** Which request form is current? Will the project get a `www-project` repository or a page in the new admin portal? Would the committee prefer this to start as an initiative of the GenAI Security Project?
 
@@ -89,9 +89,9 @@ CC BY 4.0 and Apache-2.0. The proposal, the draft charter, the contribution
 inventory and the overlap reading we have done against the Agent Control
 Standard and the Agentic Top 10 are public at https://riskmandate.ai/owasp/
 
-A disclosure: both of us are co-founders of RiskMandate, which originated the
+A disclosure: I am a co-founder of RiskMandate, which originated the
 model and sells services built on it. We want the project to be useful without
-RiskMandate, and we are looking for a third leader from outside the company.
+RiskMandate, and we are looking for a second leader from outside the company.
 
 Three questions:
 1. Would you see this as a standalone project, or as an initiative of the
@@ -100,7 +100,7 @@ Three questions:
 3. Is there anything already under way at OWASP that this should join instead?
 
 Thank you,
-Dinis Cruz and Nimay Parekh
+Dinis Cruz
 ```
 
 ## A roadmap with owners, and no promise of promotion.
@@ -111,7 +111,7 @@ Planning targets, not commitments to OWASP. Months count from acceptance.
 | --- | --- | --- |
 | 1–3 · the foundation | Rights settled and the approved assets moved with their provenance; the project page and repository; governance, contribution and security-reporting files; the specification draft and terminology; JSON Schemas v0.1; three template ABPs with their inputs; a limitations document; an open call for critique | The leads |
 | 4–6 · reproducible | The reference build and validator with fixtures; the delta’s computation and what it does not detect, written down; evidence and reassessment rules; the ACS experiment; Agentic Top 10 and LLM Top 10 mappings in the templates | The leads, and the first outside contributors |
-| 7–9 · reviewed by others | Reviewers outside RiskMandate; examples tested on two materially different deployment patterns; adversarial and failure cases; decisions and incompatible assumptions tracked in public | The third leader, and reviewers |
+| 7–9 · reviewed by others | Reviewers outside RiskMandate; examples tested on two materially different deployment patterns; adversarial and failure cases; decisions and incompatible assumptions tracked in public | The second leader, and reviewers |
 | 10–12 · a release | A reviewed release with changelog and status label; implementation experience; a governance review including how much of the work came from RiskMandate; the case for Lab, made only if the committee’s criteria are met | The leads |
 
 ## Proposed tree, created only after acceptance.

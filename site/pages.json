@@ -710,7 +710,7 @@
     },
     {
       "name": "about",
-      "label": "About: the company and the founders",
+      "label": "About: the company",
       "file": "about.html",
       "group": "Open source",
       "section": "Company and community"

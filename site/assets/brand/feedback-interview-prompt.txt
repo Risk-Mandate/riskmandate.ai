@@ -190,4 +190,4 @@ Areas skipped, and why.
 ```
 
 Finish by telling them the evidence pack is ready to copy, and that it should be sent to
-**nrparekh@gmail.com**.
+**agent@riskmandate.ai**.

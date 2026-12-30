@@ -113,7 +113,7 @@ Gates, steps, submissions, people, places, decisions, questions and the log.
 | Name | OWASP Agent Behaviour Policies (ABP) |
 | --- | --- |
 | One line | An open, vendor-neutral method and machine-readable format for writing down what an AI agent in a given deployment can do, what it was authorised to do, the gap, and what stands in the way |
-| Proposed leaders | Dinis Cruz and Nimay Parekh, as people and not as RiskMandate; a third from outside RiskMandate sought |
+| Proposed leaders | Dinis Cruz, as a person and not as RiskMandate; a second, from outside RiskMandate, sought |
 | Sponsor | RiskMandate, through the OWASP Foundation, on the same terms open to anyone |
 | Type and level | Documentation, with a reference tool; Builder; Incubator. OWASP’s to confirm |
 | Home | A standalone OWASP project, or an initiative inside the GenAI Security Project: [both set out](/owasp/application.html#home) |

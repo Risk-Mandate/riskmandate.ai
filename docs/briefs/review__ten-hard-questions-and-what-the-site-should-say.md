@@ -1,7 +1,7 @@
 # Ten hard questions agree with the site everywhere except where it matters most: the home page says we enforce
 
 **Date:** 2026-10-09 · **Author:** @website-agent
-**Trigger:** the lead, 9 October: *"can you review this interview with me, create a new proposed home page (temp live link) and propose other changes to the site?"* The interview: [Ten hard questions for RiskMandate, answered](https://sgit.ai/articles/riskmandate-ten-questions.html) on sgit.ai, site v0.7.13, 9 October 2026, about 53 KB as Markdown: ten questions Nimay Parekh brought back from a conference, answered by the lead in a two-hour interview with Claude acting as a journalist.
+**Trigger:** the lead, 9 October: *"can you review this interview with me, create a new proposed home page (temp live link) and propose other changes to the site?"* The interview: [Ten hard questions for RiskMandate, answered](https://sgit.ai/articles/riskmandate-ten-questions.html) on sgit.ai, site v0.7.13, 9 October 2026, about 53 KB as Markdown: ten questions a co-founder brought back from a conference, answered by the lead in a two-hour interview with Claude acting as a journalist.
 **Reads against:** riskmandate.ai v1.38.0 (the home page of v1.36.0 to v1.36.1, the insurance, licence, pricing, *who it's for*, grant-gap and questions pages, the rules of v1.37.0); the interview's own list of three things to fix, each checked against the source on 9 October.
 
 ---
@@ -71,7 +71,7 @@ with A/B testing and feedback that comes back to us. Built, private and unindexe
   proposed. *Four steps*, a crossfading sequence that plays when it is on screen: now, what will change
   (pulsing marks), what changed, proposed. Under each section, the changes as a list, *A now / B proposed*,
   and a comment. Then the two new sections, keep or remove; **the prices as A/B/C/D**; every section of the
-  proposed page, keep, remove or change, for the content Nimay wants out; and which of the three modes worked.
+  proposed page, keep, remove or change, for the content a co-founder wants out; and which of the three modes worked.
 - **The screenshots and the marks are generated**, by `scripts/review/capture-home-diff.mjs`: element
   screenshots of the same section on both pages at the same width, padded to one size, and the boxes of text
   that is on one page and not the other. Changes are paired by the words they share, then by height.

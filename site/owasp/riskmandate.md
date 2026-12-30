@@ -18,7 +18,7 @@ RiskMandate originated the Agent Behaviour Policy, publishes it under open licen
 
 The method, the grammar, the schemas, the reference build, the template examples and the mappings belong to the OWASP project and are developed in its repository, in the open, by whoever contributes. RiskMandate sponsors the project with the leaders’ time and with the material it has already published. RiskMandate also sells things built on the method: reviewed behaviour policies, a store, an index that scores deployments for people who carry the risk. Any other company may do the same, on the same terms, and the project will say so on its front page. The project does not need RiskMandate to be useful, and the test of that is simple: somebody who has never heard of RiskMandate can produce a complete ABP from the project’s repository alone.
 
-The decision was taken on **8 October 2026** by the two founders, Dinis Cruz and Nimay Parekh. In the lead’s words, the move is simple _“because everything is already published”_ under open licences and the code is freely available, and RiskMandate is _“the sponsor of this project. And yes, we are commercializing some elements of this, but like anybody else could commercialize.”_
+The decision was taken on **8 October 2026** by RiskMandate. In the lead’s words, the move is simple _“because everything is already published”_ under open licences and the code is freely available, and RiskMandate is _“the sponsor of this project. And yes, we are commercializing some elements of this, but like anybody else could commercialize.”_
 
 ## Two columns, decided per asset.
 
@@ -91,19 +91,19 @@ Most of the line between a sponsor and an OWASP project is drawn by OWASP’s ow
 
 | The policy says | What it means for RiskMandate |
 | --- | --- |
-| “Leadership is personal, and not associated with any organization, company, or employer”; [two to five leaders](https://owasp.org/policy/project), each an OWASP member | Dinis Cruz and Nimay Parekh would lead as people, not as RiskMandate. The project page lists them without the company’s name in the role. |
+| “Leadership is personal, and not associated with any organization, company, or employer”; [two to five leaders](https://owasp.org/policy/project), each an OWASP member | Dinis Cruz would lead as a person, not as RiskMandate, with at least one leader from outside. The project page lists them without the company’s name in the role. |
 | Projects “are not permitted to hold any bank accounts” or run an independent donation mechanism | RiskMandate pays nothing to the project directly. If it sponsors with money, it does so through the Foundation, at a published level, like any other supporter. |
 | Leaders “cannot sign contracts or enter into agreements with commercial organizations” | No agreement between the project and RiskMandate, ever, signed by the leaders. Anything of that kind is between RiskMandate and the Foundation. |
 | Source material “must remain within the foundation” | What is contributed stays with OWASP. RiskMandate keeps the right every licensee has, to use it, and keeps its own products. |
 | Projects “must identify as an OWASP project in their branding”, and OWASP branding should be prominent on any other domain | abp.sgit.ai, if it becomes the project’s reading site, carries OWASP’s branding and says it is the OWASP project’s; riskmandate.ai says it originated and contributes to the project, and never that it is the project. |
 | Documentation under a Creative Commons licence; code under an OSI licence; the DCO recommended for contributions | CC BY 4.0 and Apache-2.0, which is what is published now, both qualify. Whether to move the documents to CC BY-SA 4.0, as many OWASP projects use, is a decision for the leads. |
 
-## Both leaders founded the sponsor. That is said first, not found later.
+## The leader co-founded the sponsor. That is said first, not found later.
 
-OWASP’s rules make leadership personal; they do not make two co-founders of one company independent of it. The research we did on other projects names _leaders all from one employer_ as the pattern to avoid. So:
+OWASP’s rules make leadership personal; they do not make a co-founder of a company independent of it. The research we did on other projects names _leaders all from one employer_ as the pattern to avoid. So:
 
-- **Declared.** Both proposed leaders are co-founders of RiskMandate. The application, the project page and the repository’s governance file say so in one sentence each.
-- **A third leader from outside, before launch if we can.** At least one leader with no RiskMandate affiliation. [OWASP’s Project Policy](https://owasp.org/policy/project) allows up to five. Whether we found one is a line on the tracker.
+- **Declared.** The one proposed leader so far is a co-founder of RiskMandate. The application, the project page and the repository’s governance file say so in one sentence each.
+- **A second leader from outside, before the request goes.** At least one leader with no RiskMandate affiliation. [OWASP’s Project Policy](https://owasp.org/policy/project) allows up to five. Whether we found one is a line on the tracker.
 - **Decisions in public.** A change to the grammar, the schemas or the barrier kinds is an issue and a recorded decision with its reasoning, under a written governance model with a waiting period for objections, never a commit from the sponsor alone.
 - **What RiskMandate may and may not do**, written into the governance file: it may sponsor through the Foundation, contribute, and sell services built on the open method. It may not decide a release alone, put its brand in an ABP document or template, or add anything that scores.
 - **No sponsor vocabulary.** No primitive, field or example exists because a RiskMandate product needs it. A product need that is also a method need is argued on the method’s merits.

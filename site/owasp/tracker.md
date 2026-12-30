@@ -70,21 +70,21 @@ Ready, and waiting on a named person's approval or answer.
 
 | Step | Gate | What | Who | When | Status | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| S01 | G0 | Decide to propose the ABP to OWASP, with RiskMandate as sponsor | Dinis Cruz, Nimay Parekh | 2026-10-08 | Done | Voice note D30 [link](/briefs.html) |
+| S01 | G0 | Decide to propose the ABP to OWASP, with RiskMandate as sponsor | Dinis Cruz | 2026-10-08 | Done | Voice note D30 [link](/briefs.html) |
 | S02 | G0 | Commission the initiation brief: charter, boundary, inventory, gates | Dinis Cruz | 2026-10-08 | Done | Brief D31, written with Perplexity [link](/briefs.html) |
 | S03 | G0 | Publish this section and the record on the public site and in the public repository | the website agent | 2026-10-08 | Done | The lead asked for it public: "this should go on the public website the public Git repo" |
 | S04 | G1 | Inventory every asset: source, licence, proposed action, coupling | the website agent | 2026-10-08 | Done | 82 rows [link](/owasp/contribution-inventory.csv) |
 | S05 | G1 | Check the rights on each contribute and rewrite row, and the licence file of the abp.sgit.ai repository | Dinis Cruz |  | To do | A footer is not proof of rights |
 | S06 | G1 | Add a CC BY 4.0 licence file to this repository and to the abp.sgit.ai repository | Dinis Cruz |  | To do | None exists; the footers say CC BY 4.0 |
-| S07 | G1 | RiskMandate, as a company, agrees in writing to contribute the approved assets | Nimay Parekh |  | To do | Paid copies name the copyright as RiskMandate's |
+| S07 | G1 | RiskMandate, as a company, agrees in writing to contribute the approved assets | Dinis Cruz |  | To do | Paid copies name the copyright as RiskMandate's |
 | S08 | G1 | Ask the early beta user whose agent measured the n8n vault, and the three people behind the abp.sgit.ai cases, whether their material may move | Dinis Cruz |  | To do | Deferred until they agree in writing |
 | S09 | G2 | Decide the name: Agent Behaviour Policies, as in the brief, or the wording in the voice note | Dinis Cruz |  | Waiting | Open question Q1 |
 | S10 | G2 | Decide the home: a standalone project, or an initiative inside the GenAI Security Project | the leads, after talking to the GenAI project's leaders |  | To do | Both set out on the application page [link](/owasp/application.html#home) |
-| S11 | G2 | Find a third leader from outside RiskMandate | the leads |  | To do | Two leaders from one company is the pattern the research says to avoid |
-| S12 | G2 | Confirm both leaders' OWASP membership is current | Dinis Cruz, Nimay Parekh |  | To do | Stated by the lead; not checked against OWASP's records |
+| S11 | G2 | Find a second leader from outside RiskMandate | the leads |  | To do | OWASP asks for two to five leaders; leaders from one company only is the pattern the research says to avoid |
+| S12 | G2 | Confirm that each leader's OWASP membership is current | Dinis Cruz |  | To do | Stated by the lead; not checked against OWASP's records |
 | S13 | G2 | Find and fix the public pages that describe the delta's storage differently | the website agent |  | To do | The brief reports a contradiction; the model says derived, stored with both inputs, never edited |
 | S24 | G2 | Read the agent projects OWASP started in 2025 and 2026 (Agent Observability Standard, Agent Skills Security Standard, the MCP projects and others) and write one line on each: what it covers, and whether it records a mandate or a delta | the website agent |  | To do | The form asks how the project meets a need no existing project meets [link](/owasp/ecosystem.html) |
-| S25 | G2 | Settle the name against the committee's vendor-neutrality good practice: RiskMandate sells Agent Behaviour Policies today | Dinis Cruz, Nimay Parekh |  | Waiting | Q1 |
+| S25 | G2 | Settle the name against the committee's vendor-neutrality good practice: RiskMandate sells Agent Behaviour Policies today | Dinis Cruz |  | Waiting | Q1 |
 | S14 | G3 | Approve the email to the projects team and the GenAI project, and its recipients | the leads |  | Waiting | Drafted on the application page [link](/owasp/application.html#email) |
 | S15 | G3 | Approve every field of the application | the leads |  | Waiting | Drafted on the application page [link](/owasp/application.html#form) |
 | S16 | G3 | Send the email; submit the application through OWASP's channel | Dinis Cruz |  | Blocked | Blocked on S14 and S15 |
@@ -141,7 +141,7 @@ Names and roles as OWASP’s pages gave them on the date read. _Confirmed_ says 
 
 | Id | Decided | By | Date |
 | --- | --- | --- | --- |
-| K01 | Propose the Agent Behaviour Policy to OWASP as an open project, with RiskMandate as sponsor | Dinis Cruz, Nimay Parekh | 8 October 2026 |
+| K01 | Propose the Agent Behaviour Policy to OWASP as an open project, with RiskMandate as sponsor | Dinis Cruz | 8 October 2026 |
 | K02 | Keep the whole move in public: this section on the public site, the record in the public repository | Dinis Cruz | 8 October 2026 |
 | K03 | RiskMandate commercialises on the method as anybody else could, and proposes its commercial model as one others can follow | Dinis Cruz | 8 October 2026 |
 | K04 | Nothing external without approval: every email, form, repository and licence change waits on its gate | Dinis Cruz (brief D31) | 8 October 2026 |
@@ -153,7 +153,7 @@ Names and roles as OWASP’s pages gave them on the date read. _Confirmed_ says 
 | --- | --- | --- | --- |
 | Q1 | The name. Agent Behaviour Policies, or 'application behaviour policies' as the voice note says? And since OWASP's good practices ask that a project's name not be confused with a company's commercial service, does RiskMandate rename what it sells, or does the project take another name? | Dinis Cruz | S15 |
 | Q2 | A standalone project, or an initiative inside the GenAI Security Project? | the leads, with the GenAI project's leaders | S15 |
-| Q3 | Who is the third leader, from outside RiskMandate? | the leads |  |
+| Q3 | Who is the second leader, from outside RiskMandate? | the leads |  |
 | Q4 | Documents under CC BY 4.0, as today, or CC BY-SA 4.0, as many OWASP projects use? | the leads | S18 |
 | Q5 | Does 'grant' stay the word for measured reach, given that it reads as authorisation in ordinary English? | the project, in public |  |
 | Q6 | How do the four barrier kinds sit with a richer control model (preventive, approval, detective, corrective; failure behaviour; bypass paths)? | the project, in public |  |
