@@ -748,6 +748,13 @@
       "unlisted": true
     },
     {
+      "name": "what-can-your-agent-do",
+      "label": "Do you know what your agent can do? (beta)",
+      "file": "what-can-your-agent-do.html",
+      "group": "More",
+      "unlisted": true
+    },
+    {
       "name": "home-next",
       "label": "Home: proposed, after the ten questions",
       "file": "home-next.html",

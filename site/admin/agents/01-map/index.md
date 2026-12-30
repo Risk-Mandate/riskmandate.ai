@@ -62,6 +62,7 @@ needed.
 | Stories | `site/stories/` (in *Reading*, with Articles): `index.html`, `<slug>.html`, their twins, `images/`, and the data `cast.json`, `<slug>.json`, `board.json` | **generated** by `build-stories.mjs` from the JSON; the old flat addresses (`stories.html`, `story-*.html`) are redirect stubs. Brief D29; `architecture__the-stories-vault-…` |
 | OWASP (superseded) | `site/owasp/` (off the menu since v1.40.1, every page carries a *superseded* banner from `project.json → superseded`; the proposal moved to the Open Security Summit, `open-security-summit.html`): `index.html`, `charter`, `riskmandate`, `contributions`, `ecosystem`, `lessons`, `application`, `tracker`, their twins; the record `project.json`; `contribution-inventory.csv` | **generated** by `build-owasp.mjs` from `docs/owasp/pages/<slug>.html` (bodies with `<!--owasp:name-->` placeholders) and `project.json`. Briefs D30, D31; `direction__owasp-agent-behaviour-policies.md` |
 | Try it | `try-it.html` (top-level, between Pricing and Articles) | hand-authored. The free step below the store's ladder: the four-step, thirteen-prompt workflow a person runs in their own assistant, hosted at [abp.sgit.ai/gmail](https://abp.sgit.ai/gmail/index.html). Says before the reader finds out that the result is a self report. `direction__the-next-phase-is-users.md` |
+| The starter picture | `what-can-your-agent-do.html` (public, unlisted, not on the home page: the lead, 30 December 2026), `site/assets/starter/riskmandate-starter.png` | hand-authored; the keys, the short talk, the size and the SHA-256 are written into it by `build-starter.mjs` from the ZIP inside the picture. A new picture: replace the file, write its SHA-256 in the script (it stops on any other), run `build-starter.mjs`, then `generate.mjs`. If its front changed, look at `.wa-art` in the page's CSS, which shows only the drawings |
 | Articles | `articles.html` (top-level), `article-<slug>.html` (unlisted, group *Articles*) | hand-authored, scaffolded with `new-page.mjs` from `insure-a-program.html`. One argument per page, built on one deployment shape's behaviour policy and linking to it; every claim sourced and dated; the queue of unwritten ones is listed on the index, marked *not written*; `article-abp-for-chatgpt-dots.html` (30 Sept: OpenAI's dots as the case for an ABP, documented from eight vendor pages) |
 | Summit | `summit.html`, `summit-booth.html` (private) | hand-authored |
 | More | `lab` (the Lab moved here from the top level in v1.19.0), `questions`, `briefs` (the register page), `work`, `work-abp-power-user`, `library`, `partners`, `business-cases` and `owasp-graph` (Insurance group; cases are `business-case-<slug>`, commercial drafts private; the OWASP graph is `site/business-case/owasp/graph.json`), `uk-support` (the UK support register, rendered from `uk-support.json`), `feedback`, `brand`, `admin/` (a `link` entry: a folder, not a page) | hand-authored |
@@ -89,6 +90,7 @@ engagements) and Admin are off the menu; Admin is in every footer.
 | `generate.mjs [--check]` | twins, sitemap, llms.txt, robots, 404, versions.md, menu injection | yes | yes |
 | `release.mjs <v> "<title>"` | notes stub, index.json entry, restamp every page, `riskmandate_ai/version`, `pyproject.toml` | no — once per version | no |
 | `new-page.mjs <name> --title --desc [--css] [--body] [--donor]` | scaffold a page with the current chrome | once | no |
+| `build-starter.mjs [--check]` | the regions of the starter page that come from the starter picture | yes | yes, through `tests/site/test_starter.mjs` |
 | `build-abp-vault.mjs <slug> [--check]` | derive one vault from its inputs; deterministic zip; refuses if it cannot reproduce an upstream delta | yes | yes, every vault |
 | `build-abp-pages.mjs [--check]` | the library page and one page per vault from the catalogue | yes | yes |
 | `render-abp-vault-pdf.mjs` | the PDF in a vault's `dist/` (Playwright) | yes | no |
@@ -122,6 +124,8 @@ no read key on a Lab mockup, no write credential anywhere, Admin beside Versions
 `test_admin.mjs`: the console exists, every `docs/**/*.md` has a console page, every console page
 is noindex with a twin and a rail, every console link resolves, the console is in no sitemap or
 llms file, no write credential there either, `admin.html` redirects to `admin/`.
+`test_starter.mjs`: the starter page says what its picture says, has no way to send an answer, and is
+neither in the menu nor on the home page.
 `test_scenarios_schema.mjs`: the scenarios content contract.
 
 ## CI (`.github/workflows/ci-pipeline.yml`)
