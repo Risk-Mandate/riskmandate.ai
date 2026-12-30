@@ -9,6 +9,8 @@ they describe are not in this repository.
 
 Rendered at https://riskmandate.ai/versions.html · index at https://riskmandate.ai/versions/index.json
 
+- **v1.41.29** · 2026-12-30 — A page for Claude and one for ChatGPT: just a chat
+  Notes: https://riskmandate.ai/versions/1.41.29.md · Source: `git:v1.41.29`
 - **v1.41.28** · 2026-12-30 — The starter picture knows a fourth answer: not needed for this job
   Notes: https://riskmandate.ai/versions/1.41.28.md · Source: `git:v1.41.28`
 - **v1.41.27** · 2026-12-30 — The people of RiskMandate are up to date: the company's page, the deck and the OWASP pages

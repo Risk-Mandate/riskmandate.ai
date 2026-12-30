@@ -1,0 +1,14 @@
+{
+ "app": "Claude", "maker": "Anthropic", "file": "claude.html", "other": ["chatgpt.html", "ChatGPT"],
+ "colour": "#A3482C", "pale": "#F3DFCF",
+ "sentences": ["Your Claude can do more than talk. Ask it to just talk.", "Just want to chat? Tell your Claude so.", "See what your Claude could do, before you talk."],
+ "picture": {"file": "just-a-chat__claude.png", "sha256": "ce446af0b1c60899aca2302eb298781c52fa9f3aed171209d8558aa1fd1b70e1", "width": 1600, "height": 1732},
+ "read": "2026-12-30",
+ "could": "search the web, look into your other chats, run programs, and read, send or change things in the accounts that you connected",
+ "card2": [["Memory", "recall other chats", "what do you know about ..."], ["Web search", "find and open pages", "search the web for ..."], ["Mail", "read, send, delete", "look in my mail for ..."], ["Cloud files", "read, change, share", "open the file ..."], ["Programs", "run code, change files", "run this code"]],
+ "best": [
+  {"title": "Start an incognito chat", "how": "Start a new chat outside a project, and press the ghost at the upper right.", "does": "It does not use what Claude remembers of you, and it is not saved in your history.", "quote": "Starting an incognito chat won't use Claude's existing memory", "page": "https://support.claude.com/en/articles/12260368-use-incognito-chats"},
+  {"title": "Turn off each connector", "how": "Press + in the message box, and turn off the switch of each one.", "does": "Then Claude does not use that account in this chat.", "quote": "To stop Claude from using a connector in a conversation, select + in the message box and turn off the connector's toggle.", "page": "https://claude.com/docs/connectors/getting-started"}
+ ],
+ "stays": {"text": "Web search can still be there. The page of the maker says that Claude searches the web when it helps, and that in the new layout there is no switch for it. So the web stays closed by words only.", "quote": "there's no web search toggle. Claude searches the web when it helps", "page": "https://support.claude.com/en/articles/10684626"}
+}

@@ -1,0 +1,14 @@
+{
+ "app": "ChatGPT", "maker": "OpenAI", "file": "chatgpt.html", "other": ["claude.html", "Claude"],
+ "colour": "#0B6B4F", "pale": "#DCEBDC",
+ "sentences": ["Your ChatGPT can do more than talk. Ask it to just talk.", "Just want to chat? Tell your ChatGPT so.", "See what your ChatGPT could do, before you talk."],
+ "picture": {"file": "just-a-chat__chatgpt.png", "sha256": "94bc476995d84b7fc56fb9f5a6a5db8d7cb5a33c22c85f56694c73d38148cb52", "width": 1600, "height": 1761},
+ "read": "2026-12-30",
+ "could": "search the web, look into your other chats, run programs, and read, send or change things in the apps that you connected",
+ "card2": [["Memory", "recall other chats", "what do you know about ..."], ["Web search", "find and open pages", "search the web for ..."], ["Mail", "read, send, delete", "look in my mail for ..."], ["Cloud files", "read, change, share", "open the file ..."], ["Programs", "run code, change files", "run this code"]],
+ "best": [
+  {"title": "Start a temporary chat, Unpersonalized", "how": "Open a new chat, choose Temporary, then Unpersonalized if you see it. Do it before your first message.", "does": "It turns off memory, your standing instructions and plugins for this one chat.", "quote": "Unpersonalized turns off memory, custom instructions, and plugins for this chat", "page": "https://help.openai.com/en/articles/8914046-temporary-chat-faq"},
+  {"title": "Then ask what it sees", "how": "Write: “Which tools do you see? Is my mail among them?”", "does": "The page of the maker does not say what happens to apps such as your mail in that chat. We have not checked it.", "quote": null, "page": null}
+ ],
+ "stays": {"text": "Web search can still be there. The page of the maker says that ChatGPT may search the web by itself. We found no switch for one person that turns it off. So the web stays closed by words only.", "quote": "ChatGPT may search the web automatically when your question would benefit from current information", "page": "https://help.openai.com/en/articles/9237897"}
+}

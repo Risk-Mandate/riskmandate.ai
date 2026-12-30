@@ -748,6 +748,20 @@
       "unlisted": true
     },
     {
+      "name": "claude",
+      "label": "Just a chat, for Claude (beta)",
+      "file": "claude.html",
+      "group": "More",
+      "unlisted": true
+    },
+    {
+      "name": "chatgpt",
+      "label": "Just a chat, for ChatGPT (beta)",
+      "file": "chatgpt.html",
+      "group": "More",
+      "unlisted": true
+    },
+    {
       "name": "what-can-your-agent-do",
       "label": "Do you know what your agent can do? (beta)",
       "file": "what-can-your-agent-do.html",
