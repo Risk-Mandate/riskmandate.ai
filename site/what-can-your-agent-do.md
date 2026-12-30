@@ -32,9 +32,9 @@ On a phone, look for it in your downloads, and not in your photos.
 
 Interview me with this picture: what can you do here, and what do I want you to do?
 
-## Answer yes, ask me first, or never
+## Answer yes, ask me first, never, or not needed
 
-As here, but about what your own agent can reach. It takes about ten minutes, and you can stop when you like.
+As here, but about what your own agent can reach. Not needed is not never: if it is needed one day, your agent asks you. It takes about ten minutes, and you can stop when you like.
 
 ## Keep what you decided
 
@@ -102,7 +102,7 @@ To stop it: Turn the draft tool off in the connector.
 
 What could happen: Somebody gets a message that I never read.
 
-To stop it: Block every tool that sends: in Claude with Gmail these are send, reply and forward. To be asked each time, set each of them to Always ask, if your account has it. With Needs approval they can run without asking.
+To stop it: Block every tool that sends: in Claude with Gmail these are send, reply and forward.
 
 **Move or delete mail**
 
@@ -319,8 +319,8 @@ What can it change outside of your project?
 - It stops nothing by itself. What stops a tool is to switch it off, or a limit that your agent can’t change.
 - What your agent says about its reach is its own view. “Not known” is a good answer.
 - Nobody else checks what the two of you write down.
-- We have tried this version once with Claude, in a test of our own. We have not tried it in the apps that people use. [Tell us what it said that you did not expect.](mailto:agent@riskmandate.ai?subject=The%20starter%20picture)
+- This version is new, and nobody has tried it yet. One person tried an earlier one in ChatGPT on 30 December 2026. We changed what went wrong there: it had written “never” where nobody had said never. [Tell us what it said that you did not expect.](mailto:agent@riskmandate.ai?subject=The%20starter%20picture)
 
-The starter picture is a beta. Its SHA-256, to see if your copy is this one: `8fa792e0cf0308900a1ebcda51f5b2d7555df5d902ec75d71886ca574248423a` (PNG, 447 KB)
+The starter picture is a beta. Its SHA-256, to see if your copy is this one: `c7a1b119f8e705b1e10e6a8181fa7bf79d3270b87eb4bee5aa582696471554a5` (PNG, 452 KB)
 
 Code inside it: Apache 2.0. The rest: CC BY 4.0. The name and the logo of RiskMandate are not part of these licences.

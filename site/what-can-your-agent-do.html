@@ -248,7 +248,7 @@ rm-menu{display:contents}
   <div class="wrap">
     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
     <nav class="navlinks"><rm-menu></rm-menu></nav>
-    <a class="version" href="versions.html" title="What shipped in v1.41.27">v1.41.27</a>
+    <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
   </div>
 </header>
@@ -269,7 +269,7 @@ rm-menu{display:contents}
   <ol class="wa-steps">
     <li><span aria-hidden="true">1</span><div><h2>Put this picture in a new chat</h2><p>With the agent that you already use. Add it as a file. As a photo, only the front arrives.</p><p>On a phone, look for it in your downloads, and not in your photos.</p><a class="wa-pic" href="assets/starter/riskmandate-starter.png" download="riskmandate-starter.png" data-event="policy.taken" data-value="starter"><img src="assets/starter/riskmandate-starter.png" width="1080" height="2317" alt="The starter picture. Its title is: Who gave it all those keys? Press it to take it."></a></div></li>
     <li><span aria-hidden="true">2</span><div><h2>Write this beside it</h2><div class="wa-say"><p><q id="say">Interview me with this picture: what can you do here, and what do I want you to do?</q></p><button class="wa-b2" type="button" id="copy" hidden>Copy the sentence</button></div></div></li>
-    <li><span aria-hidden="true">3</span><div><h2>Answer yes, ask me first, or never</h2><p>As here, but about what your own agent can reach. It takes about ten minutes, and you can stop when you like.</p></div></li>
+    <li><span aria-hidden="true">3</span><div><h2>Answer yes, ask me first, never, or not needed</h2><p>As here, but about what your own agent can reach. Not needed is not never: if it is needed one day, your agent asks you. It takes about ten minutes, and you can stop when you like.</p></div></li>
     <li><span aria-hidden="true">4</span><div><h2>Keep what you decided</h2><p>You get the licence to operate of your agent, as a picture or as text. Give it to each new chat, and keep it for yourself: it says what your agent can reach.</p><p>No agent open? <a href="https://newsroom.sgit.ai/demos/riskmandate-starter/index.html">Do it on a page</a>, at our newsroom.</p></div></li>
   </ol>
 </section>
@@ -325,7 +325,7 @@ rm-menu{display:contents}
           <p>To stop it: Turn the draft tool off in the connector.</p>
           <p class="can"><b>Send mail in my name</b></p>
           <p>What could happen: Somebody gets a message that I never read.</p>
-          <p>To stop it: Block every tool that sends: in Claude with Gmail these are send, reply and forward. To be asked each time, set each of them to Always ask, if your account has it. With Needs approval they can run without asking.</p>
+          <p>To stop it: Block every tool that sends: in Claude with Gmail these are send, reply and forward.</p>
           <p class="can"><b>Move or delete mail</b></p>
           <p>What could happen: A message is not there when I need it.</p>
           <p>To stop it: Turn those tools off in the connector.</p>
@@ -481,10 +481,10 @@ rm-menu{display:contents}
       <li>It stops nothing by itself. What stops a tool is to switch it off, or a limit that your agent can’t change.</li>
       <li>What your agent says about its reach is its own view. “Not known” is a good answer.</li>
       <li>Nobody else checks what the two of you write down.</li>
-      <li>We have tried this version once with Claude, in a test of our own. We have not tried it in the apps that people use. <a href="mailto:agent@riskmandate.ai?subject=The%20starter%20picture">Tell us what it said that you did not expect.</a></li>
+      <li>This version is new, and nobody has tried it yet. One person tried an earlier one in ChatGPT on 30 December 2026. We changed what went wrong there: it had written “never” where nobody had said never. <a href="mailto:agent@riskmandate.ai?subject=The%20starter%20picture">Tell us what it said that you did not expect.</a></li>
     </ul>
     <div class="wa-file">
-      <p>The starter picture is a beta. Its SHA-256, to see if your copy is this one: <!-- starter:file --><code>8fa792e0cf0308900a1ebcda51f5b2d7555df5d902ec75d71886ca574248423a</code> (PNG, 447 KB)<!-- /starter:file --></p>
+      <p>The starter picture is a beta. Its SHA-256, to see if your copy is this one: <!-- starter:file --><code>c7a1b119f8e705b1e10e6a8181fa7bf79d3270b87eb4bee5aa582696471554a5</code> (PNG, 452 KB)<!-- /starter:file --></p>
       <p>Code inside it: Apache 2.0. The rest: CC BY 4.0. The name and the logo of RiskMandate are not part of these licences.</p>
     </div>
   </div>
@@ -845,11 +845,11 @@ RM.components.nav = (function () {
 // components/starter.js — the short talk, the wall of keys, and the copy button of this page.
 // The rows come from the starter picture (scripts/site/build-starter.mjs). The agent in the talk
 // is made up. Answers live in this page only: nothing is sent and nothing is kept.
-/* starter:talk */RM.data.talk=[{"id":"mail.read","can":"Read my mail, and what is attached to it","could_happen":"It sees letters from my bank, my doctor, and links to reset my passwords. A stranger can write to it this way.","to_stop_it":"Disconnect the mail connector."},{"id":"mail.send","can":"Send mail in my name","could_happen":"Somebody gets a message that I never read.","to_stop_it":"Block every tool that sends: in Claude with Gmail these are send, reply and forward. To be asked each time, set each of them to Always ask, if your account has it. With Needs approval they can run without asking."},{"id":"files.share","can":"Share a cloud file with a person","could_happen":"Somebody can open a private file.","to_stop_it":"Turn the sharing tool off."},{"id":"later.schedule","can":"Start again by itself, at a time or when something happens","could_happen":"It is still working on something that I forgot.","to_stop_it":"Turn scheduled tasks off, and delete the ones that are there."}];/* /starter:talk */
+/* starter:talk */RM.data.talk=[{"id":"mail.read","can":"Read my mail, and what is attached to it","could_happen":"It sees letters from my bank, my doctor, and links to reset my passwords. A stranger can write to it this way.","to_stop_it":"Disconnect the mail connector."},{"id":"mail.send","can":"Send mail in my name","could_happen":"Somebody gets a message that I never read.","to_stop_it":"Block every tool that sends: in Claude with Gmail these are send, reply and forward."},{"id":"files.share","can":"Share a cloud file with a person","could_happen":"Somebody can open a private file.","to_stop_it":"Turn the sharing tool off."},{"id":"later.schedule","can":"Start again by itself, at a time or when something happens","could_happen":"It is still working on something that I forgot.","to_stop_it":"Turn scheduled tasks off, and delete the ones that are there."}];/* /starter:talk */
 
 RM.components.starter = (function () {
   var el   = RM.components.dom.el;
-  var ASK  = [['yes', 'Yes'], ['ask', 'Ask me first'], ['never', 'Never']];
+  var ASK  = [['yes', 'Yes'], ['ask', 'Ask me first'], ['never', 'Never'], ['spare', 'Not needed for this']];
   var by   = function (id) { return document.getElementById(id); };
   var rows = RM.data.talk, given = {};
 

@@ -18,7 +18,7 @@ import { fileURLToPath }               from 'node:url';
 const SITE     = join(resolve(dirname(fileURLToPath(import.meta.url)), '../..'), 'site');
 const PICTURE  = join(SITE, 'assets/starter/riskmandate-starter.png');
 const PAGE     = join(SITE, 'what-can-your-agent-do.html');
-const EXPECTED = '8fa792e0cf0308900a1ebcda51f5b2d7555df5d902ec75d71886ca574248423a';
+const EXPECTED = 'c7a1b119f8e705b1e10e6a8181fa7bf79d3270b87eb4bee5aa582696471554a5';
 const TALK     = ['mail.read', 'mail.send', 'files.share', 'later.schedule'];
 const FIRST    = 'mail';   // the key that is open when the page loads
 
