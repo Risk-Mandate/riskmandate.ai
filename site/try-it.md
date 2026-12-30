@@ -94,7 +94,7 @@ One behaviour policy per deployment shape, each an encrypted vault whose read ke
 
 The four objects, the twenty-three primitives, the four barriers and the one test that separates a control from a rule in prose. One deployment worked end to end.
 
-Four levels: the pack as a download, a living vault you hold the keys to, that vault corrected for your deployment by a named professional, or the same with two sessions and a signature.
+Four ways to work with us, from a behaviour policy for one agent to a whole engagement. Each one starts with a conversation.
 
 The four steps and thirteen prompts themselves, with what each one is for and what a good answer looks like. Nothing is collected there either.
 

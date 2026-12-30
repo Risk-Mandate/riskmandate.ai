@@ -10,11 +10,13 @@ Source: https://riskmandate.ai/abp-vault-dropbox-mcp.html
 
 # The official Dropbox MCP server.
 
+**One thing here is wrong. Checked again on 30 December 2026.** This behaviour policy says that a boundary stands in the way of everything it can do. What it names is only the permission that you gave, and that stops nothing. The server can also send a document for signature, and invite people by email, which this page leaves out. If you are asked first depends on your assistant. This comes from Dropbox's pages. We did not try it in an account. [What is wrong, with every source](https://github.com/SovereignWebsite/Issues__RiskMandate/blob/a1c195356026012a5fffae7f2c5e87faeb7eb0ca/issues/rm-13/work/comparison.md)
+
 Dropbox's own MCP server, connected from an MCP client with a Dropbox app configured for scoped access and eight permissions: account_info.read, files.metadata.read, files.content.read, files.content.write, sharing.read, sharing.write, file_requests.read, file_requests.write. The rows are its published tool list read as capabilities. This is the template vault for that shape: the grant read from the vendor's own pages on 2026-09-15 and quoted, with 4 open questions it could not settle, the starting mandate written here to be argued with, and everything else derived. Every number on this page is decrypted from the vault as you read it.
 
 ## Open the vault. See what you get.
 
-Reading app · files · keys · history. Two frames, both the official SG/Vault interface opened read-only with the key printed at the bottom of this page, both reading the vault and not this site. The first is the vault's own app, which is what whoever is handed the policy sees. The second is the vault browser: every file in the tree, its history, and the same app one click away. Between them is what you are buying at every level — the app is the reading, the tree is the record.
+Reading app · files · keys · history. Two frames, both the official SG/Vault interface opened read-only with the key printed at the bottom of this page, both reading the vault and not this site. The first is the vault's own app, which is what whoever is handed the policy sees. The second is the vault browser: every file in the tree, its history, and the same app one click away. Between them is what you get — the app is the reading, the tree is the record.
 
 ### The app
 
@@ -64,6 +66,6 @@ Derived one-way from the vault's write key, which is not published and never wil
 
 sgit prints the same key with a prefix that declares its intent; the public form is the one shown. This page reads the vault at `dev.send.sgraph.ai` over plain cross-origin GETs and decrypts in your browser; the site never proxies it and holds no credential beyond the key you can see.
 
-## Run this? Buy the one for your deployment.
+## Run this? Have one made for your deployment.
 
-This template is free and public, and you are reading it with the key printed above. Yours is this vault with the mandate corrected, a name on the licence, and no public key on it — and it recomputes when the grant moves. Four levels at the store: the pack as a download, a working vault you hold the keys to, that vault corrected for your situation by a named professional, or the same with two sessions and their signature. The store owns the prices, the cart and the order; this page holds none of them.
+This template is free and public, and you are reading it with the key printed above. Yours is this vault with the mandate corrected, a name on the licence, and no public key on it — and it recomputes when the grant moves. There are four ways to work with us, from a behaviour policy for one agent to a whole engagement, and each one starts with a conversation.

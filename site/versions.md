@@ -9,6 +9,8 @@ they describe are not in this repository.
 
 Rendered at https://riskmandate.ai/versions.html · index at https://riskmandate.ai/versions/index.json
 
+- **v1.41.26** · 2026-12-30 — Two behaviour policies say what is wrong in them, and the retired pack is gone from eighteen pages
+  Notes: https://riskmandate.ai/versions/1.41.26.md · Source: `git:v1.41.26`
 - **v1.41.25** · 2026-12-30 — A page beside the site: one picture that you give to your own agent
   Notes: https://riskmandate.ai/versions/1.41.25.md · Source: `git:v1.41.25`
 - **v1.41.24** · 2026-11-19 — A measured template for Odoo 20 Community, built and waiting for its push

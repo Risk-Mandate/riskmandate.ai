@@ -146,7 +146,7 @@ Every vault carries `MAP-A-GRANT.md`, a prompt for an agent that already holds t
 
 ### For your deployment
 
-The templates describe a shape; your deployment has a mandate, an owner and an interval. Four levels, from the pack as a download to a named professional's signature on a corrected copy.
+The templates describe a shape; your deployment has a mandate, an owner and an interval. There are four ways to work with us, from a behaviour policy for one agent to a whole engagement.
 
 And then the document has somewhere to go.
 
@@ -167,8 +167,6 @@ One behaviour policy per deployment shape, each an encrypted vault whose read ke
 Where this is going. Eight dated answers, oldest first, and why every one of them needed a description of what the program does where it runs.
 
 The twenty-three primitives, the four barriers, the undo classes and the evidence tiers — versioned, and pinned into every vault.
-
-What arrives at each level, from the pack as a download to a named professional’s signature on a copy corrected for your deployment.
 
 ## The gap is already there. The document is the only new thing.
 

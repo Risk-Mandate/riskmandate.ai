@@ -6,6 +6,18 @@
       "text": "This behaviour policy describes 16 September 2026, and the makers' pages have changed since. In Auto, where new conversations usually start on the Pro, Max, Ultra and Team plans, Claude may send email without asking you first, unless an automated check flags it as risky. It can now read attachments too. To be asked each time, choose Manual, or set the tools that send to “Always ask”, where your account has it. To turn them off, choose “Blocked”. This comes from Anthropic's and Google's own pages. We did not try it in an account.",
       "link": "What changed, with every source and date",
       "href": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/3ea9749a7a997a5af4060da016b337b749b0995c/site/factory/dinis-cruz/cl-2/rm.conductor/readings/gmail-connector.comparison.md"
+    },
+    "claude-m365-connector": {
+      "title": "Two things here are wrong. Checked again on 30 December 2026.",
+      "text": "Claude can create, change, move and delete files in SharePoint and OneDrive. This behaviour policy says that it can not. A personal account can be connected too, on some plans. And in Auto, Claude may send email without asking you first, unless an automated check flags it as risky. To be asked, choose Manual. This comes from Anthropic's pages. We did not try it in an account.",
+      "link": "What is wrong, with every source",
+      "href": "https://github.com/SovereignWebsite/Issues__RiskMandate/blob/217219fd205cf7eed08df9689fc795efc1c994b0/issues/rm-15/work/comparison.md"
+    },
+    "dropbox-mcp": {
+      "title": "One thing here is wrong. Checked again on 30 December 2026.",
+      "text": "This behaviour policy says that a boundary stands in the way of everything it can do. What it names is only the permission that you gave, and that stops nothing. The server can also send a document for signature, and invite people by email, which this page leaves out. If you are asked first depends on your assistant. This comes from Dropbox's pages. We did not try it in an account.",
+      "link": "What is wrong, with every source",
+      "href": "https://github.com/SovereignWebsite/Issues__RiskMandate/blob/a1c195356026012a5fffae7f2c5e87faeb7eb0ca/issues/rm-13/work/comparison.md"
     }
   }
 }
