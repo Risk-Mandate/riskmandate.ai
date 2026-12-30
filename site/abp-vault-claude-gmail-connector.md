@@ -10,6 +10,8 @@ Source: https://riskmandate.ai/abp-vault-claude-gmail-connector.html
 
 # Claude, with the Gmail connector on one inbox.
 
+**This has changed. Checked again on 30 December 2026.** This behaviour policy describes 16 September 2026, and the makers' pages have changed since. In Auto, where new conversations usually start on the Pro, Max, Ultra and Team plans, Claude may send email without asking you first, unless an automated check flags it as risky. It can now read attachments too. To be asked each time, choose Manual, or set the tools that send to “Always ask”, where your account has it. To turn them off, choose “Blocked”. This comes from Anthropic's and Google's own pages. We did not try it in an account. [What changed, with every source and date](https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/3ea9749a7a997a5af4060da016b337b749b0995c/site/factory/dinis-cruz/cl-2/rm.conductor/readings/gmail-connector.comparison.md)
+
 The Gmail connector in Claude's directory: "MADE BY Google", connector URL https://gmailmcp.googleapis.com/mcp/v1, "ADDED March 2026", category Communication, sign-in required. It is one of three Google Workspace connectors (Gmail, Calendar, Drive) that Anthropic's help article says are "available for all users on Claude and Claude Desktop", toggled individually — so a deployment can run Gmail alone, which is this shape. This is the template vault for that shape: the grant read from the vendor's own pages on 2026-09-16 and quoted, with 6 open questions it could not settle, the starting mandate written here to be argued with, and everything else derived. Every number on this page is decrypted from the vault as you read it.
 
 ## Open the vault. See what you get.

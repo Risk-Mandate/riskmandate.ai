@@ -1,0 +1,11 @@
+{
+  "_what_this_is": "A dated note at the top of one behaviour-policy page, by its slug. Read by build-abp-pages.mjs. A note is written when the makers' pages have changed since the policy was made, and it goes when the policy is made again.",
+  "notes": {
+    "claude-gmail-connector": {
+      "title": "This has changed. Checked again on 30 December 2026.",
+      "text": "This behaviour policy describes 16 September 2026, and the makers' pages have changed since. In Auto, where new conversations usually start on the Pro, Max, Ultra and Team plans, Claude may send email without asking you first, unless an automated check flags it as risky. It can now read attachments too. To be asked each time, choose Manual, or set the tools that send to “Always ask”, where your account has it. To turn them off, choose “Blocked”. This comes from Anthropic's and Google's own pages. We did not try it in an account.",
+      "link": "What changed, with every source and date",
+      "href": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/3ea9749a7a997a5af4060da016b337b749b0995c/site/factory/dinis-cruz/cl-2/rm.conductor/readings/gmail-connector.comparison.md"
+    }
+  }
+}

@@ -27,6 +27,7 @@ const CHECK = process.argv.includes('--check');
 const ORIGIN = 'https://riskmandate.ai';
 
 const catalogue = JSON.parse(readFileSync(join(SITE, 'vaults', 'index.json'), 'utf8'));
+const NOTES  = JSON.parse(readFileSync(join(ROOT, 'scripts', 'site', 'abp-page-notes.json'), 'utf8')).notes;
 const donor  = readFileSync(join(SITE, 'lab-abp-requests.html'), 'utf8');
 const css    = readFileSync(join(HERE, 'abp.css'), 'utf8');
 const shared = readFileSync(join(HERE, 'abp-vaults.js'), 'utf8');
@@ -295,7 +296,8 @@ function vaultPage(v) {
 <main class="phero">
   <div class="wrap">
     <span class="eyebrow"><span class="d"></span> Agent Behaviour Policy · ${esc(v.shape)}</span>
-    <h1>${esc(v.title_lead || v.app)}<span class="it">${esc(v.title_tail ? ' ' + v.title_tail : '')}</span></h1>
+    <h1>${esc(v.title_lead || v.app)}<span class="it">${esc(v.title_tail ? ' ' + v.title_tail : '')}</span></h1>${NOTES[v.slug] ? `
+    <p class="notice" role="note" style="background:var(--card);color:var(--text);border:2px solid var(--gold);font-size:15px;margin-bottom:24px"><strong>${esc(NOTES[v.slug].title)}</strong> ${esc(NOTES[v.slug].text)} <a href="${esc(NOTES[v.slug].href)}">${esc(NOTES[v.slug].link)}</a></p>` : ''}
     <p class="sub">${esc(grant.description.split('. ').slice(0, 2).join('. '))}. This is the template vault for that shape: the grant ${grant.rows && grant.rows.measured ? 'measured on the thing itself' : grant.research_needed ? 'read from the vendor\'s own pages on ' + grant.profile_version + ' and quoted, with ' + grant.research_needed.length + ' open questions it could not settle' : 'derived from what the shape architecturally is and from published documentation'}, the starting mandate ${grant.research_needed ? 'written here to be argued with' : 'the model site published'}, and everything else derived. Every number on this page is decrypted from the vault as you read it.</p>
     <div class="cta-row">
       <button class="btn btn-green" data-to="live">See it live ↓</button>
