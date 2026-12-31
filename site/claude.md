@@ -70,7 +70,8 @@ What did you think that you got, and where did you stop? **Everybody can read th
 
 ## Then what next?
 
-- [Do you know what your agent can do?](/what-can-your-agent-do.html) A second picture: Claude asks you what you want, one thing at a time. About ten minutes.
+- [Do you know what your agent can do?](/what-can-your-agent-do.html) A second picture: Claude asks you what you want, one thing at a time. This takes a while.
 - [Just a chat, for ChatGPT](/chatgpt.html)
+- [All our pictures](/pictures.html), in one place
 
 Free to use and to change: CC BY 4.0. Not made by, and not checked by, Anthropic. The names of products belong to their owners.

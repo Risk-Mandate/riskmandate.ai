@@ -755,6 +755,13 @@
       "unlisted": true
     },
     {
+      "name": "pictures",
+      "label": "Pick a picture (beta)",
+      "file": "pictures.html",
+      "group": "More",
+      "unlisted": true
+    },
+    {
       "name": "claude",
       "label": "Just a chat, for Claude (beta)",
       "file": "claude.html",

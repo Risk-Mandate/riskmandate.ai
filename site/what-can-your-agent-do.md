@@ -2,7 +2,7 @@
 
 # Do you know what your agent can do? RiskMandate
 
-Give one picture to the agent that you already use, and it interviews you: what it can reach, and what you want it to do. About ten minutes, free, with no account. A beta.
+Give one picture to the agent that you already use, and it interviews you: what it can reach, and what you want it to do. It takes a while. Free, with no account. A beta.
 
 Source: https://riskmandate.ai/what-can-your-agent-do.html
 
@@ -34,7 +34,7 @@ Interview me with this picture: what can you do here, and what do I want you to 
 
 ## Answer yes, ask me first, never, or not needed
 
-As here, but about what your own agent can reach. Not needed is not never: if it is needed one day, your agent asks you. It takes about ten minutes, and you can stop when you like.
+As here, but about what your own agent can reach. Not needed is not never: if it is needed one day, your agent asks you. It takes a while, and you can stop when you like.
 
 ## Keep what you decided
 
@@ -312,7 +312,7 @@ Which files on your computer can it read?
 
 What can it change outside of your project?
 
-[See all the behaviour policies](agent-behaviour-policy.html)
+[See all the behaviour policies](agent-behaviour-policy.html) · [All our pictures, in one place](pictures.html)
 
 ## What the picture does not do
 

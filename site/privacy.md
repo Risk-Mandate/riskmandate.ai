@@ -39,7 +39,7 @@ At these three moments, and at no other:
 
 - **You open a page.**
 - **You leave it, or put it away.** This note also says for how many seconds the page was in front of you, and how far down you got.
-- **You take a picture**, with a button on [What can your agent do?](what-can-your-agent-do.html), [Just a chat, for Claude](claude.html), or [for ChatGPT](chatgpt.html). It says which one, and not what you do with it.
+- **You take a picture**, with a button on [Pick a picture](pictures.html), [What can your agent do?](what-can-your-agent-do.html), [Just a chat, for Claude](claude.html), or [for ChatGPT](chatgpt.html). It says which one, and not what you do with it.
 
 When this site counts another moment, this list changes in the same release. A test of ours fails when the two differ.
 

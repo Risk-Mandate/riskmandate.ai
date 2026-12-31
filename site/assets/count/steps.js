@@ -3,7 +3,7 @@
  * refuses a longer one without a word. The design is rm-34 of SovereignWebsite/Issues__RiskMandate. A button says its step in data-event and data-value. */
 (function () {
   'use strict'
-  var STEPS = { 'policy.taken': ['starter', 'chat-claude', 'chat-chatgpt'] }
+  var STEPS = { 'policy.taken': ['starter', 'chat-claude', 'chat-chatgpt', 'gmail'] }
   window.RMCount = { steps: STEPS }
   document.addEventListener('click', function (e) {
     var a = e.target && e.target.closest && e.target.closest('[data-event]'); if (!a || !e.isTrusted) return

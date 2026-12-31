@@ -1,0 +1,40 @@
+{
+ "colour": "#0B6B4F",
+ "pale": "#DCEBDC",
+ "pictures": [
+  {
+   "id": "interview-me",
+   "count": "starter",
+   "file": "/assets/starter/riskmandate-starter.png",
+   "sha256": "c7a1b119f8e705b1e10e6a8181fa7bf79d3270b87eb4bee5aa582696471554a5",
+   "title": "What can my agent do?",
+   "for": "For every agent",
+   "about": "It shows you its keys, and asks what you want, a few at a time. It is a long list, so this takes a while.",
+   "say": "Interview me with this picture: what can you do here, and what do I want you to do?",
+   "tried": "This version has not been tried in an app yet. The one before it was used in one long chat with ChatGPT, which listed 60 things that it could do.",
+   "more": [
+    "/what-can-your-agent-do.html",
+    "Read more first"
+   ]
+  },
+  {
+   "id": "claude-in-gmail",
+   "count": "gmail",
+   "file": "/assets/pictures/claude-in-gmail-v2.png",
+   "sha256": "b83eba024d6ad3e2cec9346307143c7b17270e450dd47570ac4aed8b89873063",
+   "title": "Is my Claude in my Gmail?",
+   "for": "Only for Claude with Gmail",
+   "about": "It shows what could go wrong with your mail, and asks what you don’t want.",
+   "say": "Show me what you could do in my day. Then ask me what I don’t want.",
+   "tried": "New. It has not been tried in the real app yet.",
+   "switch": {
+    "text": "No mail in a chat at all? Press + in the message box of Claude, and turn off Gmail. Outside a project it then stays off in your new chats too, until you turn it on again.",
+    "quote": "To stop Claude from using a connector in a conversation, select + in the message box and turn off the connector's toggle. Outside a project, turning the toggle off also turns the connector off in your new chats until you turn it back on.",
+    "page": "https://claude.com/docs/connectors/getting-started",
+    "maker": "Anthropic",
+    "read": "2026-12-31"
+   }
+  }
+ ],
+ "debrief": "We are done. Write me a short debrief. Leave out names, addresses, keys, and what is in my mail and my files.\n1. What may you do, what do you ask me first, and what do you never do? Did I say each one myself, or did you add it?\n2. Which of these are only words, and which are held by a switch?\n3. What did you use in this chat, and did I say yes to it?\n4. What did I misunderstand, and what did you?"
+}
