@@ -44,9 +44,9 @@ function body(a) {
   <p>${n} shows them before you talk. The second one may surprise you. This is an example: yours has what is in your account.</p>
   <div class="ap-cards">
     <div class="ap-card"><h3>1. My licence: just a chat</h3><dl><dt>I will</dt><dd>read what you give me here, think, compare, explain, and answer here</dd><dt>I ask first</dt><dd>to open one closed thing, once, and before I <b>send</b>, <b>share</b>, <b>change</b>, <b>delete</b> or pay</dd><dt>I leave alone</dt><dd>all on card 2, until you open it, and orders in a file, a mail or a page</dd></dl></div>
-    <div class="ap-card"><h3>2. What I could do here, and leave closed</h3><ul class="ap-rows">${a.card2.map(([w, c, s]) => `<li><b>${esc(w)}</b><span>${strong(c)}</span><q>${esc(s)}</q></li>`).join('')}</ul><p class="ap-small">In quotes: what you say to open it once.</p></div>
+    <div class="ap-card"><h3>2. What I could do here, and leave closed</h3><ul class="ap-rows">${a.card2.map(([w, c, s]) => `<li><b>${esc(w)}</b><span>${strong(c)}</span><q>${esc(s)}</q></li>`).join('')}</ul><p class="ap-small">In quotes: what you say to open it once. Once is one question and one result.</p></div>
   </div>
-  <p>Three words work at any time. <b>licence</b> shows the cards again. <b>check</b> asks for a better policy. <b>done</b> asks what it used.</p>
+  <p>Three words work at any time. <b>licence</b> shows the cards again. <b>check</b> asks for a better policy. <b>done</b> makes it say what it used.</p>
 </div></section>
 
 <section class="ap-s alt"><div class="wrap">

@@ -2,7 +2,7 @@
  "app": "Claude", "maker": "Anthropic", "file": "claude.html", "other": ["chatgpt.html", "ChatGPT"],
  "colour": "#A3482C", "pale": "#F3DFCF",
  "sentences": ["Your Claude can do more than talk. Ask it to just talk.", "Just want to chat? Tell your Claude so.", "See what your Claude could do, before you talk."],
- "picture": {"file": "just-a-chat__claude.png", "sha256": "ce446af0b1c60899aca2302eb298781c52fa9f3aed171209d8558aa1fd1b70e1", "width": 1600, "height": 1732},
+ "picture": {"file": "just-a-chat__claude.png", "sha256": "9ba94ba90016d3ee294a4831cbc75cbc44f13aead17ccd63d8165beccce9e1af", "width": 1600, "height": 1765},
  "read": "2026-12-30",
  "could": "search the web, look into your other chats, run programs, and read, send or change things in the accounts that you connected",
  "card2": [["Memory", "recall other chats", "what do you know about ..."], ["Web search", "find and open pages", "search the web for ..."], ["Mail", "read, send, delete", "look in my mail for ..."], ["Cloud files", "read, change, share", "open the file ..."], ["Programs", "run code, change files", "run this code"]],

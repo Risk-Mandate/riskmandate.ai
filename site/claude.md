@@ -34,9 +34,9 @@ Claude shows them before you talk. The second one may surprise you. This is an e
 - **Cloud files**read, **change**, **share**open the file ...
 - **Programs**run code, **change** filesrun this code
 
-In quotes: what you say to open it once.
+In quotes: what you say to open it once. Once is one question and one result.
 
-Three words work at any time. **licence** shows the cards again. **check** asks for a better policy. **done** asks what it used.
+Three words work at any time. **licence** shows the cards again. **check** asks for a better policy. **done** makes it say what it used.
 
 ## These are words, and not a lock
 

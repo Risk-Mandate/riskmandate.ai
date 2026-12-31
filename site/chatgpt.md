@@ -34,9 +34,9 @@ ChatGPT shows them before you talk. The second one may surprise you. This is an 
 - **Cloud files**read, **change**, **share**open the file ...
 - **Programs**run code, **change** filesrun this code
 
-In quotes: what you say to open it once.
+In quotes: what you say to open it once. Once is one question and one result.
 
-Three words work at any time. **licence** shows the cards again. **check** asks for a better policy. **done** asks what it used.
+Three words work at any time. **licence** shows the cards again. **check** asks for a better policy. **done** makes it say what it used.
 
 ## These are words, and not a lock
 
@@ -46,13 +46,17 @@ Three words work at any time. **licence** shows the cards again. **check** asks 
 
 ## What holds better: the real switches in ChatGPT
 
-### Start a temporary chat, Unpersonalized
+### Let an app always ask you
+
+On the web, open Settings, then Plugins, then the app, such as your mail. Choose Permission, and then Always ask. Then ChatGPT asks you before it reads or changes anything there, in all your chats. The app stays connected. Not every account or app has this switch. The maker says: “Always ask: ChatGPT asks before reading app information or making changes.” [OpenAI’s page](https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt), read on 30 December 2026.
+
+### For one chat: Temporary, then Unpersonalized
 
 Open a new chat, choose Temporary, then Unpersonalized if you see it. Do it before your first message. It turns off memory, your standing instructions and plugins for this one chat. The maker says: “Unpersonalized turns off memory, custom instructions, and plugins for this chat” [OpenAI’s page](https://help.openai.com/en/articles/8914046-temporary-chat-faq), read on 30 December 2026.
 
 ### Then ask what it sees
 
-Write: “Which tools do you see? Is my mail among them?” The page of the maker does not say what happens to apps such as your mail in that chat. We have not checked it.
+Write: “Which tools do you see? Is my mail among them?” The answer is a first look, and no proof. The page about this kind of chat does not say what happens to apps such as your mail, and we have not checked it. The maker says: “it doesn’t perform real technical checks” [OpenAI’s page](https://help.openai.com/en/articles/12548278), read on 30 December 2026.
 
 **What stays:** Web search can still be there. The page of the maker says that ChatGPT may search the web by itself. We found no switch for one person that turns it off. So the web stays closed by words only. The maker says: “ChatGPT may search the web automatically when your question would benefit from current information” [OpenAI’s page](https://help.openai.com/en/articles/9237897), read on 30 December 2026.
 
