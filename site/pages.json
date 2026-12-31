@@ -748,6 +748,13 @@
       "unlisted": true
     },
     {
+      "name": "see-inside",
+      "label": "See what is inside a picture (beta)",
+      "file": "see-inside.html",
+      "group": "More",
+      "unlisted": true
+    },
+    {
       "name": "claude",
       "label": "Just a chat, for Claude (beta)",
       "file": "claude.html",

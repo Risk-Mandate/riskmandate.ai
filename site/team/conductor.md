@@ -84,7 +84,7 @@ Aligned (12)
 
 Checks
 
-- **every turn, before a push:** generate.mjs, build-admin.mjs, npm run check: 51 tests and every generator's --check, the credential test on site/ and the console; every changed page at 390px and 1280px ([the tests, on GitHub](https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site)) _(setting)_
+- **every turn, before a push:** generate.mjs, build-admin.mjs, npm run check: 55 tests and every generator's --check, the credential test on site/ and the console; every changed page at 390px and 1280px ([the tests, on GitHub](https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site)) _(setting)_
 - **on every push to dev:** CI runs the same check; the deploy job needs it green _(setting)_
 - **every turn, at the end:** the backlog in T18 and the work file say what changed, what was not done and what needs the lead _(record)_
 - **on every build:** the team builder refuses a grant row without a barrier, an evidence tier, an undo class and a note; a mandate that wants and refuses the same row; and any credential-shaped string in the team files _(setting)_

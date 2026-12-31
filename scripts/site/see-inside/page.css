@@ -1,0 +1,5 @@
+
+/* see-inside/page.css: the page around the viewer */
+.sx{background:#FBF7EA;color:var(--text);padding:34px 0 60px}.sx .wrap{max-width:1160px}.sx h1{font-size:clamp(33px,5vw,60px);line-height:1.04;letter-spacing:-.035em;font-weight:800;color:var(--text)}.sx-lead{font-size:18px;line-height:1.55;color:var(--muted);margin-top:14px;max-width:44em;min-height:3.1em}
+#see{margin-top:24px;font-size:17px}.sx .si{--si-page:#FBF7EA;--si-panel:#FFFFFF;--si-row:#F7F6F2;--si-pale:#EBF5F0;--si-ink:#1A1917;--si-soft:#4A4845;--si-accent:#146A4A;--si-stage:#0D0D0C;--si-stage-card:#20231F;--si-stage-soft:#C9C6BC;--si-mark:#7FD0AB;--si-on-mark:#10221A}
+.sx-more{margin-top:44px;max-width:46em}.sx-more h2{font-size:24px;color:var(--text)}.sx-more p,.sx-more li{font-size:17px;line-height:1.6;color:var(--muted)}.sx-more p{margin-top:10px}.sx-more ul{padding-left:1.2em;margin:10px 0 0}.sx a{color:#146A4A;text-underline-offset:3px}

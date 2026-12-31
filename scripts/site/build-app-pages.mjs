@@ -55,7 +55,7 @@ function body(a) {
   <h2 class="ap-h">What holds better: the real switches in ${n}</h2>
   <ol class="ap-steps">${a.best.map((x) => `<li><h3>${esc(x.title)}</h3><p>${esc(x.how)} ${esc(x.does)}${source(x)}</p></li>`).join('')}</ol>
   <p class="ap-note"><b>What stays:</b> ${esc(a.stays.text)}${source(a.stays)}</p>
-  <p class="ap-small">Menus change, and not everybody has the same ones. More switches stand in the saved file, in SWITCHES.md: it is a picture, and also a ZIP.</p>
+  <p class="ap-small">Menus change, and not everybody has the same ones. More switches stand in the saved file, in SWITCHES.md: it is a picture, and also a ZIP. <a href="/see-inside.html">See what is inside</a>.</p>
 </div></section>
 
 <section class="ap-s"><div class="wrap">

@@ -56,7 +56,7 @@ Press + in the message box, and turn off the switch of each one. Then Claude doe
 
 **What stays:** Web search can still be there. The page of the maker says that Claude searches the web when it helps, and that in the new layout there is no switch for it. So the web stays closed by words only. The maker says: “there's no web search toggle. Claude searches the web when it helps” [Anthropic’s page](https://support.claude.com/en/articles/10684626), read on 30 December 2026.
 
-Menus change, and not everybody has the same ones. More switches stand in the saved file, in SWITCHES.md: it is a picture, and also a ZIP.
+Menus change, and not everybody has the same ones. More switches stand in the saved file, in SWITCHES.md: it is a picture, and also a ZIP. [See what is inside](/see-inside.html).
 
 ## Did you try it? Tell us
 

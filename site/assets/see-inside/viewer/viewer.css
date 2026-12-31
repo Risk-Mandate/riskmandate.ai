@@ -1,0 +1,100 @@
+/* viewer.css: the look of viewer.mjs, after the drawing of cl-1.send.design@dinis (Issues__Send 977). A site sets the colours that it wants on .si, and the rest stay. Dark: the class si-dark, or si-auto to follow the device. */
+:where(.si) { --si-page: #f5f2ea; --si-panel: #ffffff; --si-row: #f4f6f7; --si-pale: #e2f3ef; --si-ink: #15202c; --si-soft: #4d5a67; --si-line: #74818d; --si-accent: #0b6a66; --si-on-accent: #ffffff; --si-warn: #d08a00; --si-warn-pale: #fff3d6; --si-warn-ink: #8a4b00; --si-stage: #0a1f33; --si-stage-card: #122c44; --si-stage-soft: #c3d5dd; --si-mark: #7fe3d2; --si-on-mark: #06281f; }
+:where(.si.si-dark) { --si-page: #0b1826; --si-panel: #162b40; --si-row: #1f3850; --si-pale: #143844; --si-ink: #e8eff4; --si-soft: #b6c6d2; --si-line: #8aa0b3; --si-accent: #5cd6c4; --si-on-accent: #0a1f33; --si-warn: #f2cf7d; --si-warn-pale: #352f22; --si-warn-ink: #f2cf7d; --si-stage: #050d16; --si-stage-card: #122336; }
+@media (prefers-color-scheme: dark) { :where(.si.si-auto) { --si-page: #0b1826; --si-panel: #162b40; --si-row: #1f3850; --si-pale: #143844; --si-ink: #e8eff4; --si-soft: #b6c6d2; --si-line: #8aa0b3; --si-accent: #5cd6c4; --si-on-accent: #0a1f33; --si-warn: #f2cf7d; --si-warn-pale: #352f22; --si-warn-ink: #f2cf7d; --si-stage: #050d16; --si-stage-card: #122336; } }
+.si { color: var(--si-ink); background: var(--si-page); line-height: 1.5; }
+.si *, .si *::before, .si *::after { box-sizing: border-box; }
+.si :where(h2, h3, h4, h5, h6, p, ul, ol, pre, blockquote) { margin: 0; }
+.si :where(h2, h3, h4, h5, h6) { color: inherit; letter-spacing: -0.02em; }
+.si [hidden] { display: none; }
+.si h2 { font-size: 1.25rem; line-height: 1.25; overflow-wrap: anywhere; }
+.si h2:focus { outline: none; }
+.si :focus-visible { outline: 3px solid var(--si-accent); outline-offset: 2px; box-shadow: 0 0 0 2px var(--si-panel); }
+.si :is(.si-start, .si-stage) :focus-visible { outline-color: #fff; box-shadow: none; }
+.si h2:focus-visible { outline: none; box-shadow: none; }
+.si-button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 6px 18px; border: 2px solid var(--si-line); border-radius: 14px; background: var(--si-panel); color: var(--si-ink); font: inherit; font-weight: 700; cursor: pointer; }
+.si-button:hover { border-color: var(--si-accent); }
+.si-first { border-color: var(--si-accent); background: var(--si-accent); color: var(--si-on-accent); }
+.si-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.si-said { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+/* nothing chosen yet */
+.si-start { display: grid; gap: 30px; align-items: center; padding: clamp(18px, 4vw, 46px); border-radius: 28px; background: var(--si-stage); color: #fff; }
+.si-drop { display: grid; gap: 8px; justify-items: center; padding: 38px 20px; border: 3px dashed var(--si-mark); border-radius: 24px; text-align: center; }
+.si-drop > b { font-size: 1.45rem; letter-spacing: -0.02em; }
+.si-drop p { color: var(--si-stage-soft); }
+.si-drop .si-row { justify-content: center; }
+.si-drop .si-first { border-color: var(--si-mark); background: var(--si-mark); color: var(--si-on-mark); }
+.si-over .si-drop { background: var(--si-stage-card); border-style: solid; }
+.si-over .si-halves { outline: 4px dashed var(--si-accent); outline-offset: 6px; border-radius: 28px; }
+.si-examples { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.2rem), 1fr)); gap: 10px; margin-top: 12px; }
+.si-examples button { display: grid; gap: 9px; align-content: start; padding: 10px; border: 2px solid rgba(255, 255, 255, 0.45); border-radius: 18px; background: var(--si-stage-card); color: #fff; font: inherit; text-align: start; cursor: pointer; }
+.si-examples button:hover { border-color: var(--si-mark); }
+.si-examples img { display: block; width: 100%; height: 112px; border-radius: 11px; object-fit: cover; object-position: top; }
+.si-examples b, .si-examples small { display: block; }
+.si-examples small { color: var(--si-stage-soft); font-size: 0.95rem; }
+/* two halves */
+.si-halves { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; }
+.si-stage { padding: 22px 22px 18px; border-radius: 28px; background: var(--si-stage); color: #fff; overflow: hidden; }
+.si-fan { position: relative; width: min(74%, 430px); margin: 10px auto 24px; padding-right: 20px; }
+.si-fan img, .si-none { position: relative; display: block; width: 100%; height: auto; min-height: 90px; border-radius: 14px; background: #d9e2e8; box-shadow: 0 18px 44px -16px #000; }
+.si-none { display: grid; place-content: center; gap: 4px; min-height: 200px; padding: 20px; color: #15202c; text-align: center; }
+.si-none b { font-size: 2.2rem; }
+.si-sheet { position: absolute; inset: 0 20px 0 0; border-radius: 14px; background: #fffdf6; box-shadow: 0 0 0 1.5px rgba(0, 0, 0, 0.13), 0 10px 24px -12px #000; transform-origin: 20% 100%; }
+.si-sheet span { position: absolute; top: 26px; right: 7px; max-height: 88%; overflow: hidden; color: #33414d; font-size: 0.8rem; font-weight: 700; white-space: nowrap; writing-mode: vertical-rl; }
+.si-out { background: var(--si-mark); }
+.si-out span { color: var(--si-on-mark); }
+.si-bar { display: flex; gap: 3px; height: 18px; margin: 14px 0 8px; }
+.si-bar i { display: block; flex: 1 1 0; min-width: 10px; border-radius: 5px; background: rgba(255, 255, 255, 0.35); }
+.si-bar .si-part { background: var(--si-mark); }
+.si-legend { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.si-legend span::before { content: ''; display: inline-block; width: 12px; height: 12px; margin-inline-end: 8px; border-radius: 4px; background: rgba(255, 255, 255, 0.35); }
+.si-legend .si-part::before { background: var(--si-mark); }
+.si-number { margin-top: 14px; border-top: 1px solid rgba(255, 255, 255, 0.25); }
+.si :where(summary) { min-height: 48px; padding: 11px 0; font-weight: 700; cursor: pointer; }
+.si-number code { display: block; color: var(--si-stage-soft); overflow-wrap: anywhere; }
+.si-panel { min-width: 0; padding: 22px; border-radius: 28px; background: var(--si-panel); scroll-margin-top: 10px; }
+.si-sum { display: flex; gap: 16px; align-items: center; margin-bottom: 18px; padding: 16px; border-radius: 20px; background: var(--si-pale); }
+.si-sum strong { flex: none; color: var(--si-accent); font-size: 2.5rem; line-height: 1; letter-spacing: -0.04em; }
+.si-group { margin-top: 22px; }
+.si-group h3 { margin-bottom: 8px; font-size: 1.05rem; }
+.si-list, .si-also { padding: 0; list-style: none; }
+.si-list { display: grid; gap: 6px; }
+.si-list button { display: grid; grid-template-columns: 42px minmax(0, 1fr) auto; gap: 2px 12px; align-items: center; width: 100%; min-height: 54px; padding: 5px 14px 5px 7px; border: 2px solid transparent; border-radius: 14px; background: var(--si-row); color: inherit; font: inherit; text-align: start; cursor: pointer; }
+.si-list button:hover { border-color: var(--si-accent); }
+.si-list b, .si-name small { display: block; overflow-wrap: anywhere; }
+.si-list small, .si-soft { color: var(--si-soft); font-size: 0.95rem; }
+.si-soft { margin-top: 10px; }
+.si-mark { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 10px; background: var(--si-accent); color: var(--si-on-accent); font-size: 0.8rem; font-weight: 800; }
+.si-odd { grid-column: 2 / -1; color: var(--si-warn-ink); font-size: 0.95rem; font-weight: 650; }
+.si-also { display: grid; gap: 8px; }
+.si-also li { display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: 10px; }
+.si-also li::before { content: '\2713' / ''; color: var(--si-accent); font-weight: 800; }
+.si-also .si-ask::before { content: '?' / ''; color: var(--si-warn-ink); }
+.si-warn { margin-top: 18px; padding: 14px 16px; border-inline-start: 6px solid var(--si-warn); border-radius: 0 16px 16px 0; background: var(--si-warn-pale); overflow-wrap: anywhere; }
+.si-panel > .si-warn + .si-list { margin-top: 18px; }
+/* one of them */
+.si-title { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.si-title h2 { flex: 1 1 180px; }
+.si-text { max-height: 66vh; margin-top: 14px; padding: 18px; overflow: auto; border-radius: 16px; background: var(--si-row); font: inherit; line-height: 1.6; overflow-wrap: anywhere; }
+pre.si-text { white-space: pre-wrap; }
+.si-md > * + * { margin-top: 12px; }
+.si-md :is(h3, h4, h5, h6) { margin-top: 20px; font-size: 1.15rem; }
+.si-md > :first-child { margin-top: 0; }
+.si-md :is(ul, ol) { padding-inline-start: 24px; }
+.si-md pre { white-space: pre-wrap; }
+.si-md :is(code, pre) { font-family: ui-monospace, monospace; font-size: 0.93em; }
+.si-md blockquote { padding-inline-start: 14px; border-inline-start: 4px solid var(--si-line); }
+.si-link { font-weight: 650; }
+.si-to { color: var(--si-soft); font-size: 0.93em; }
+.si-table { overflow-x: auto; }
+.si-md table { border-collapse: collapse; font-size: 0.95rem; }
+.si-md :is(td, th) { min-width: 5rem; padding: 6px 9px; border: 1px solid var(--si-line); text-align: start; vertical-align: top; }
+.si-md th { background: var(--si-pale); }
+.si-picture { display: block; max-width: 100%; max-height: 70vh; margin-top: 14px; border-radius: 12px; }
+.si-line { margin-top: 18px; }
+.si-line:empty { display: none; }
+.si-limits { margin-top: 20px; padding: 0 18px; border-radius: 18px; background: var(--si-panel); }
+.si-limits ul { display: grid; gap: 6px; padding: 0 0 16px 20px; }
+@media (min-width: 860px) { .si-both { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); } }
+@media (min-width: 940px) { .si-halves { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; } .si-stage { position: sticky; top: 14px; } }
+@media (max-width: 620px) { .si-stage, .si-panel { padding: 16px; border-radius: 22px; } .si-fan { width: 56%; } .si-examples img { height: 92px; } }

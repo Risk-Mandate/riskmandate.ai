@@ -60,7 +60,7 @@ Write: “Which tools do you see? Is my mail among them?” The answer is a firs
 
 **What stays:** Web search can still be there. The page of the maker says that ChatGPT may search the web by itself. We found no switch for one person that turns it off. So the web stays closed by words only. The maker says: “ChatGPT may search the web automatically when your question would benefit from current information” [OpenAI’s page](https://help.openai.com/en/articles/9237897), read on 30 December 2026.
 
-Menus change, and not everybody has the same ones. More switches stand in the saved file, in SWITCHES.md: it is a picture, and also a ZIP.
+Menus change, and not everybody has the same ones. More switches stand in the saved file, in SWITCHES.md: it is a picture, and also a ZIP. [See what is inside](/see-inside.html).
 
 ## Did you try it? Tell us
 
