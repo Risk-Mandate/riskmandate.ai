@@ -136,6 +136,13 @@ rm-menu{display:contents}
 }
 
 /* web-summit-2026 — the mapping. Counts with their sources; nothing scored. */
+.phero h2{font-size:clamp(34px,5.2vw,60px);letter-spacing:-.04em;line-height:1.02;margin:26px 0 0;color:var(--fg);max-width:900px}
+/* the top: pick your AI */
+.pk-top{background:#FBF7EA;color:var(--text);padding:46px 0 44px}.pk-top h1{font-size:clamp(34px,5vw,60px);line-height:1.05;letter-spacing:-.035em;font-weight:800;margin:0}.pk-lead{font-size:clamp(18px,1.7vw,21px);line-height:1.5;color:var(--muted);margin-top:14px;max-width:38em}
+.pks{display:grid;gap:18px;margin-top:26px}.pk{display:flex;flex-direction:column;background:#fff;border:2px solid var(--k);border-radius:20px;overflow:hidden;color:var(--text);text-decoration:none}.pk-c{--k:#A3482C;--kp:#F3DFCF}.pk-g{--k:#0B6B4F;--kp:#DCEBDC}.pk-a{--k:#3B3A36}.pk-im{background:var(--kp);display:block}.pk-im img{display:block;width:100%;height:auto}.pk-in{padding:16px 18px 18px;display:grid;gap:8px;flex:1;align-content:end}.pk-h{font-size:28px;line-height:1.15;letter-spacing:-.02em;color:var(--k)}.pk-s,.pk-n{font-size:16px;line-height:1.5;color:var(--muted)}.pk-n{margin-top:16px}.pk-n b{color:var(--text)}
+.pk-go{display:grid;place-items:center;text-align:center;min-height:56px;padding:10px 18px;margin-top:6px;border-radius:14px;background:var(--k);color:#fff;font-size:19px;font-weight:800}.pk:hover .pk-go{filter:brightness(1.1)}.pk:focus-visible{outline:4px solid var(--k);outline-offset:3px}
+@media(min-width:900px){.pks{grid-template-columns:1fr 1fr .8fr}}
+@media(max-width:899px){.pk-top{padding:26px 0 30px}.pks{gap:14px;margin-top:20px}.pk{flex-direction:row;align-items:stretch}.pk-im{flex:0 0 36%;display:grid;place-items:center}.pk-in{align-content:center;padding:14px}.pk-go{display:none}.pk-h{font-size:23px}.pk-h:after{content:" \2192"}}
 .phero .meta a,.phero .sub a{color:var(--green-2)}.phero .meta a.btn-green{color:#fff}
 .ws-nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:34px}
 .ws-num{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:18px 18px 16px}
@@ -194,17 +201,30 @@ rm-menu{display:contents}
   <div class="wrap">
     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
     <nav class="navlinks"><rm-menu></rm-menu></nav>
-    <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+    <a class="version" href="/versions.html" title="What shipped in v1.41.34">v1.41.34</a>
     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
   </div>
 </header>
 
 
 
-<main class="phero">
+<main>
+<section class="pk-top" aria-labelledby="chat">
   <div class="wrap">
-    <span class="eyebrow"><span class="d"></span> From one agent to hundreds</span>
-    <h1>We can control <span class="it">your agents.</span></h1>
+    <h1 id="chat">Just want to chat? Tell your AI so.</h1>
+    <p class="pk-lead">It may read your mail, open your files and search the web. One picture asks it to leave all of that alone, until you say so.</p>
+    <div class="pks">
+      <a class="pk pk-c" href="/claude.html"><span class="pk-im"><img src="/assets/just-a-chat/claude-scene.webp" width="872" height="320" alt=""></span><span class="pk-in"><b class="pk-h">Claude</b><span class="pk-s">One switch, one picture, one sentence.</span><span class="pk-go">Just a chat, for Claude</span></span></a>
+      <a class="pk pk-g" href="/chatgpt.html"><span class="pk-im"><img src="/assets/just-a-chat/chatgpt-scene.webp" width="872" height="320" alt=""></span><span class="pk-in"><b class="pk-h">ChatGPT</b><span class="pk-s">One switch, one picture, one sentence.</span><span class="pk-go">Just a chat, for ChatGPT</span></span></a>
+      <a class="pk pk-a" href="/what-can-your-agent-do.html"><span class="pk-in"><b class="pk-h">Another one</b><span class="pk-s">A picture for every agent. It asks you what you want, one thing at a time.</span><span class="pk-go">What can it do?</span></span></a>
+    </div>
+    <p class="pk-n"><b>Words, and not a lock.</b> The pages for Claude and ChatGPT begin with the real switch.</p>
+  </div>
+</section>
+<section class="phero" id="teams">
+  <div class="wrap">
+    <span class="eyebrow"><span class="d"></span> You run agents at work?</span>
+    <h2>We can control <span class="it">your agents.</span></h2>
     <p class="sub" style="margin-bottom:20px">If you run AI agents, we can tell you what each one can actually do, write down what you authorised it to do, and put something in the way of the difference. We do it on our own team every day: at Web Summit in November, more than a hundred agents (<a href="https://web-summit.sgit.ai/team/everything/">the team&rsquo;s own count</a>), most with an Agent Behaviour Policy (ABP) of its own: 94 of the 109 on the team&rsquo;s circuit on 10 November (<a href="https://web-summit.sgit.ai/meetings/2026-11-10-1600/show/">the stand deck</a>).</p>
     <p class="meta" style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-green" href="/contact.html">Talk to us about your agents</a><a class="btn btn-ghost" href="/agent-behaviour-policy.html">See sixteen free examples</a></p>
     <div class="ws-nums">
@@ -214,6 +234,7 @@ rm-menu{display:contents}
       <div class="ws-num"><b>1</b><span>rule that failed and became a barrier the agent cannot remove</span><small>evidence: <a href="https://web-summit.sgit.ai/abp/in-action/">the in-action record</a>, 2 to 6 Nov · <a href="/web-summit-2026/#s03">how counted</a></small></div>
     </div>
   </div>
+</section>
 </main>
 
 <section class="psection" id="model">

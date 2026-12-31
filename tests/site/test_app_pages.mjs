@@ -25,7 +25,8 @@ test('a fact about a product has its source and its day, and we promise nothing 
   for (const a of apps) {
     const s = readFileSync(join(SITE, a.file), 'utf8'), main = plain(s.match(/<main[\s\S]*<\/main>/)[0]);
     assert.match(a.read, /^\d{4}-\d{2}-\d{2}$/);
-    for (const x of [...a.best, a.stays]) if (x.quote) { assert.match(x.page, /^https:\/\//); assert.ok(s.includes(`href="${x.page}"`), x.page); }
+    assert.ok(a.first.quote, `${a.file}: the first switch needs its source`); assert.ok(main.indexOf(a.first.title) > 0 && main.indexOf(a.first.title) < main.indexOf('Copy the picture, and paste it there'), 'the real switch comes before the picture');
+    for (const x of [a.first, ...a.best, a.stays]) if (x.quote) { assert.match(x.page, /^https:\/\//); assert.ok(s.includes(`href="${x.page}"`), x.page); }
     assert.ok(a.stays.quote, `${a.file}: what stays on needs a source`);
     assert.doesNotMatch(main, /\b(safe|safer|secure|protected|guarantee[ds]?|compliant)\b/i, `${a.file} promises too much`);
     assert.match(main, /words, and not a lock/); assert.match(main, /Everybody can read that page/);

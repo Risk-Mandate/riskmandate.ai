@@ -8,7 +8,13 @@ Source: https://riskmandate.ai/
 
 ---
 
-# We can control your agents.
+# Just want to chat? Tell your AI so.
+
+It may read your mail, open your files and search the web. One picture asks it to leave all of that alone, until you say so.
+
+**Words, and not a lock.** The pages for Claude and ChatGPT begin with the real switch.
+
+## We can control your agents.
 
 If you run AI agents, we can tell you what each one can actually do, write down what you authorised it to do, and put something in the way of the difference. We do it on our own team every day: at Web Summit in November, more than a hundred agents ([the team’s own count](https://web-summit.sgit.ai/team/everything/)), most with an Agent Behaviour Policy (ABP) of its own: 94 of the 109 on the team’s circuit on 10 November ([the stand deck](https://web-summit.sgit.ai/meetings/2026-11-10-1600/show/)).
 

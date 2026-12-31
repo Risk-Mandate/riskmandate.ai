@@ -9,6 +9,8 @@ they describe are not in this repository.
 
 Rendered at https://riskmandate.ai/versions.html · index at https://riskmandate.ai/versions/index.json
 
+- **v1.41.34** · 2026-12-31 — The home page begins with a choice, and the pages with the real switch
+  Notes: https://riskmandate.ai/versions/1.41.34.md · Source: `git:v1.41.34`
 - **v1.41.33** · 2026-12-31 — Sentences that were not true any more
   Notes: https://riskmandate.ai/versions/1.41.33.md · Source: `git:v1.41.33`
 - **v1.41.32** · 2026-12-31 — The site counts how its pages are used, and the privacy page says what, and how to stop it

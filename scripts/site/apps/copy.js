@@ -4,9 +4,9 @@
   if (!pic || !tip || !said) return;
   function sign(ok) {
     clearTimeout(back); pic.classList.toggle('ok', ok);
-    tip.textContent = ok ? 'Copied. Paste it in a new chat' : 'Not copied. Press Save the file';
-    said.textContent = ok ? 'The picture is copied.' : 'Your browser did not let us copy the picture. Save the file, and add it to the chat with +.';
-    back = setTimeout(function () { pic.classList.remove('ok'); tip.textContent = 'Click to copy'; }, 4000);
+    tip.textContent = ok ? 'Copied. Paste it in your new chat' : 'Not copied. Press Save the file';
+    said.textContent = ok ? 'The picture is copied. Paste it, and come back for the words.' : 'Your browser did not let us copy the picture. Save the file, and add it to the chat with +.';
+    back = setTimeout(function () { pic.classList.remove('ok'); tip.textContent = 'Copy the picture'; }, 4000);
   }
   pic.addEventListener('click', function () {
     Promise.resolve().then(function () {

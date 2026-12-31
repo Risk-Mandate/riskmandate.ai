@@ -2,7 +2,7 @@
 
 # Just a chat, for Claude. RiskMandate
 
-One picture for a new chat. It asks Claude to read, think and answer, and to leave the web, your mail and your files closed until you open them.
+One picture for a new chat. It asks Claude to read, think and answer, and to leave the web, your mail and your files alone until you say so.
 
 Source: https://riskmandate.ai/claude.html
 
@@ -12,21 +12,29 @@ Just a chat, for Claude. A beta
 
 # Your Claude can do more than talk. Ask it to just talk.
 
-You see the top. The whole picture is copied. [Save the file](/assets/just-a-chat/just-a-chat__claude.png)
+Claude may be able to search the web, look into your other chats, run programs, and read, send or change things in the accounts that you connected. For a talk, it needs none of that. A switch of Claude turns a part of it off. Our picture asks it to leave the rest alone, until you say so.
 
-## Paste it in a new chat, and say
+## Open a new chat, and press + in the message box
+
+Do you see your mail, your files or another account there? Turn off the switch of each one. **That is the real switch for each account. Outside a project it then stays off in your new chats too, until you turn it on again. Turn off web search there too, if you see it.** The maker says: “To stop Claude from using a connector in a conversation, select + in the message box and turn off the connector's toggle. Outside a project, turning the toggle off also turns the connector off in your new chats until you turn it back on.” [Anthropic’s page](https://claude.com/docs/connectors/getting-started), read on 31 December 2026.
+
+## Copy the picture, and paste it there
+
+This is the top. [See the whole picture](/assets/just-a-chat/just-a-chat__claude.png). Made by RiskMandate, and not by Anthropic. If pasting does not work, as on some phones: [save the file](/assets/just-a-chat/just-a-chat__claude.png), and add it to the chat.
+
+## Then say
 
 > Use this as our licence for this chat. Show me the two cards, and then let us talk.
 
-Claude may be able to search the web, look into your other chats, run programs, and read, send or change things in the accounts that you connected. For a talk, it needs none of that. This picture asks it to keep all of it closed, until you open one thing.
+Paste the picture first: a second copy takes the place of the first.
 
 ## What you get first: two cards
 
-Claude shows them before you talk. The second one may surprise you. This is an example: yours has what is in your account.
+Claude shows them before you talk. The second one may surprise you. This is an example: yours has what is in your account. If others use the same account, it can show what they connected too.
 
 ### 1. My licence: just a chat
 
-### 2. What I could do here, and leave closed
+### 2. What I could do here, and leave alone
 
 - **Memory**recall other chatswhat do you know about ...
 - **Web search**find and open pagessearch the web for ...
@@ -34,7 +42,7 @@ Claude shows them before you talk. The second one may surprise you. This is an e
 - **Cloud files**read, **change**, **share**open the file ...
 - **Programs**run code, **change** filesrun this code
 
-In quotes: what you say to open it once. Once is one question and one result.
+In quotes: what you say when you want it once. Once is one question and one result.
 
 Three words work at any time. **licence** shows the cards again. **check** asks for a better policy. **done** makes it say what it used.
 
@@ -44,19 +52,15 @@ Three words work at any time. **licence** shows the cards again. **check** asks 
 - The list on card 2 is what Claude says about itself. It can miss something.
 - It is new. We have seen first answers in Claude, with versions before this one, and no long talks yet.
 
-## What holds better: the real switches in Claude
+## More real switches in Claude
 
 ### Start an incognito chat
 
 Start a new chat outside a project, and press the ghost at the upper right. It does not use what Claude remembers of you, and it is not saved in your history. The maker says: “Starting an incognito chat won't use Claude's existing memory” [Anthropic’s page](https://support.claude.com/en/articles/12260368-use-incognito-chats), read on 30 December 2026.
 
-### Turn off each connector
+**What stays:** Web search can still be there. The page of the maker says that Claude searches the web when it helps, and that in the new layout there is no switch for it. So only words ask it to leave the web alone. The maker says: “there's no web search toggle. Claude searches the web when it helps” [Anthropic’s page](https://support.claude.com/en/articles/10684626), read on 30 December 2026.
 
-Press + in the message box, and turn off the switch of each one. Then Claude does not use that account in this chat. The maker says: “To stop Claude from using a connector in a conversation, select + in the message box and turn off the connector's toggle.” [Anthropic’s page](https://claude.com/docs/connectors/getting-started), read on 30 December 2026.
-
-**What stays:** Web search can still be there. The page of the maker says that Claude searches the web when it helps, and that in the new layout there is no switch for it. So the web stays closed by words only. The maker says: “there's no web search toggle. Claude searches the web when it helps” [Anthropic’s page](https://support.claude.com/en/articles/10684626), read on 30 December 2026.
-
-Menus change, and not everybody has the same ones. More switches stand in the saved file, in SWITCHES.md: it is a picture, and also a ZIP. [See what is inside](/see-inside.html).
+Menus change, and not everybody has the same ones. The saved picture has more of them. [See what is inside](/see-inside.html).
 
 ## Did you try it? Tell us
 

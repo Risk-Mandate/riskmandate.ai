@@ -21,9 +21,9 @@ test('no answer can leave the starter page', () => {
   assert.doesNotMatch(page.slice(page.indexOf('<main'), page.indexOf('</main>')), /<form\b|<iframe\b/);
 });
 
-test('the starter page is on the site, and not in the menu or on the home page yet', () => {
-  // The lead's decision of 30 December 2026. When it changes, change this test with it.
+test('the starter page is on the site and on the home page, and not in the menu', () => {
+  // The lead's decision of 30 December 2026, and of 31 December 2026 for the home page: drawing A, with the third card.
   const entry = JSON.parse(readFileSync(join(ROOT, 'site/pages.json'), 'utf8')).pages.find((p) => p.file === PAGE);
   assert.ok(entry?.unlisted && !entry.private, 'the starter page is not public and unlisted');
-  assert.ok(!readFileSync(join(ROOT, 'site/index.html'), 'utf8').includes(PAGE), 'the home page names the starter page');
+  const home = readFileSync(join(ROOT, 'site/index.html'), 'utf8'); for (const f of ['claude.html', 'chatgpt.html', PAGE]) assert.ok(home.slice(0, home.indexOf('id="teams"')).includes(`href="/${f}"`), `the top of the home page does not lead to ${f}`);
 });
