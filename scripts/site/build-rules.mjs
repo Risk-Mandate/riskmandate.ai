@@ -172,7 +172,7 @@ function cut(file, name, title, desc, body) {
 
 const pageName = (r) => `rules-${r.slug}`;
 const shapesOf = (r) => r.shapes.map((s) => VAULT[s].app);
-const say = (r, said) => `/contact.html?rule=${encodeURIComponent(r.id)}&amp;v=${encodeURIComponent(r.version)}&amp;said=${said}`;
+const say = (r, said) => `mailto:agent@riskmandate.ai?subject=${encodeURIComponent(`${r.id} v${r.version}: ${said}`)}`;
 const COPY_SCRIPT = `<script>
 (function(){
   document.querySelectorAll('[data-copy]').forEach(function(b){
@@ -284,7 +284,7 @@ function indexPage() {
     <div class="shead">
       <span class="tag">04 · Tell us which one worked</span>
       <h2>We learn which rules matter <span class="g">from the people who use them.</span></h2>
-      <p>Every rule ends with three links: <em>this worries me</em>, <em>it worked</em>, <em>it did not work</em>. Each opens the contact form with the rule's id and version filled in; the form is encrypted in your browser and read by a person. The rules that people say worked are the ones we write more of, and the ones that did not get a new version.</p>
+      <p>Every rule ends with three links: <em>this worries me</em>, <em>it worked</em>, <em>it did not work</em>. Each opens an email to agent@riskmandate.ai, with the rule's id and version in its subject. The rules that people say worked are the ones we write more of, and the ones that did not get a new version.</p>
     </div>
   </div>
 </section>
@@ -397,9 +397,9 @@ function rulePage(r) {
     <div class="shead">
       <span class="tag">05 · Did it work for you?</span>
       <h2>Tell us, <span class="g">and the rule gets better.</span></h2>
-      <p>Each link opens the contact form with this rule's id and version filled in. It is encrypted in your browser and read by a person. Nothing is sent until you press send.</p>
+      <p>Each link opens an email to agent@riskmandate.ai in your own mail program, with this rule's id and version in its subject. Nothing is sent until you press send.</p>
     </div>
-    <div class="ru-say"><a href="${say(r, 'worried')}">This worries me</a><a href="${say(r, 'worked')}">It worked</a><a href="${say(r, 'did-not-work')}">It did not work</a></div>
+    <div class="ru-say"><a href="${say(r, 'this worries me')}">This worries me</a><a href="${say(r, 'it worked')}">It worked</a><a href="${say(r, 'it did not work')}">It did not work</a></div>
   </div>
 </section>
 

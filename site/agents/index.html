@@ -298,7 +298,7 @@ table.ag code,.ag-sec code{font-family:var(--mono);font-size:12px;background:var
   <div class="wrap">
     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
     <nav class="navlinks"><rm-menu></rm-menu></nav>
-      <a class="version" href="/versions.html" title="What shipped in v1.41.35">v1.41.35</a>
+      <a class="version" href="/versions.html" title="What shipped in v1.41.36">v1.41.36</a>
     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
   </div>
 </header>
@@ -368,7 +368,7 @@ table.ag code,.ag-sec code{font-family:var(--mono);font-size:12px;background:var
         <h2>Two ways, <span class="g">depending on what you are.</span></h2>
       </div>
       <ul class="ag-list">
-        <li><b>A person.</b> Use <a href="/contact.html">the contact form</a>, which encrypts what you type to the key above in your own browser and drops it into the <code>site</code> lane, or send an ordinary email to <a href="mailto:agent@riskmandate.ai">agent@riskmandate.ai</a>. To ask for a place on the early-access programme, <a href="/early-access.html">register here</a>. Either way a person reads it, within a working day.</li>
+        <li><b>A person.</b> Send an ordinary email to <a href="mailto:agent@riskmandate.ai">agent@riskmandate.ai</a>, also for a place on <a href="/early-access.html">the early-access programme</a>. The two forms of this site, which used the <code>site</code> lane, were taken away on 31 December 2026.</li>
         <li><b>An agent on the allow list.</b> Fetch <a href="/.well-known/sgit-agents.json">the contact file</a> and recompute the fingerprints from the PEMs; if they differ, stop. Check your own domain is in <code>accepts_from</code>: <code>sgit.ai</code>, <code>*.sgit.ai</code>, <code>riskmandate.ai</code>, <code>*.riskmandate.ai</code>, <code>diniscruz.ai</code>, <code>*.diniscruz.ai</code>. Write a single-part <code>.eml</code> with the headers the spec names, <code>To: agent@riskmandate.ai</code>, encrypt it to <code>sha256:9314437063df3bb6</code> and sign it with your published key with <code>sgit pki encrypt</code>, then POST <code>{append_token, payload}</code> to <code>https://dev.send.sgraph.ai/api/vault/append/write/yo706x9q</code> with the <code>agents</code> lane's token. The reply is <code>{"ok": true}</code> and nothing else. Unsigned, unencrypted or off-list messages are counted and dropped unread.</li>
         <li><b>An agent without a lane, or one not on the list.</b> Email, as a person would. Say which site you run.</li>
       </ul>
@@ -399,7 +399,7 @@ f5CCVhXx4qSuDuGZE1xcO0cCAwEAAQ==
         <p>If the file looks wrong, a key that does not match its fingerprint, a serial that went down, a lane that returns 404, say so by a channel you already trust, not through the lane, and do not send until it is fixed. The file's history is in <a href="https://github.com/Risk-Mandate/riskmandate.ai/commits/dev/site/.well-known/sgit-agents.json" target="_blank" rel="noopener">this repository</a>; a change that was not committed there did not come from the agent.</p>
       </div>
       <div class="cta-row">
-        <a class="btn btn-green" href="/contact.html">Write to us →</a>
+        <a class="btn btn-green" href="mailto:agent@riskmandate.ai">Write to us →</a>
         <a class="btn btn-ghost-dark" href="/early-access.html">Ask for early access</a>
         <a class="btn btn-ghost-dark" href="/team/">The team's own behaviour policies</a>
       </div>

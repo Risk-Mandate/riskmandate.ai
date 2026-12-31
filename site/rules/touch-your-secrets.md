@@ -77,7 +77,7 @@ A described scenario on our own Claude Code on the web deployment, one run witho
 
 ## Tell us, and the rule gets better.
 
-Each link opens the contact form with this rule's id and version filled in. It is encrypted in your browser and read by a person. Nothing is sent until you press send.
+Each link opens an email to agent@riskmandate.ai in your own mail program, with this rule's id and version in its subject. Nothing is sent until you press send.
 
 ## A rule is one row. The ABP is every row, for your agent.
 

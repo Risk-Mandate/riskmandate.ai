@@ -64,7 +64,7 @@ Every rule gets one run without the line and one with it, on a deployment we are
 
 ## Tell us, and the rule gets better.
 
-Each link opens the contact form with this rule's id and version filled in. It is encrypted in your browser and read by a person. Nothing is sent until you press send.
+Each link opens an email to agent@riskmandate.ai in your own mail program, with this rule's id and version in its subject. Nothing is sent until you press send.
 
 ## A rule is one row. The ABP is every row, for your agent.
 

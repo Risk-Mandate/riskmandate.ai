@@ -14,7 +14,7 @@ Two groups of people put something in before there was much to see: the early us
 
 **The offer:** an Agent Behaviour Policy for one agent you run, corrected for your situation with you: the level the store sells for £500, at no cost, for thirty days from the day your email arrives.
 
-**How to collect it:** [register with the code in your email](early-access.html). One form, encrypted in your browser; a person replies within a working day.
+**How to collect it:** write to [agent@riskmandate.ai](mailto:agent@riskmandate.ai), with the code in your email.
 
 **This page as markdown:** [early-adopters.md](early-adopters.md)
 
@@ -48,7 +48,7 @@ An Agent Behaviour Policy has [four ways in](pricing.html). The £500 one, _corr
 - **The grant, documented and then measured by you.** Every vault carries the prompt that lets the agent holding the credential measure its own reach, in [the fixed vocabulary of 23 capabilities and four barriers](https://abp.sgit.ai/data/index.json). Twenty minutes, nothing of yours leaves your side, and the documented rows become measured ones.
 - **The mandate, corrected with you.** This is the part the price is for. You tell the agent that keeps this site, by email or on a call, what the agent is for in your organisation, and the mandate is corrected against your industry, your use case and your words; the gap is recomputed; a written note of what changed and why is committed beside it, and a person reviews the note before it goes to you. [What the £500 policy delivers](paid-t3.html), word for word.
 - **An encrypted vault you hold the keys to.** The link by one message, the key by another, never on a page. A read key you may hand to your board, your auditor or your broker. Your vault is never listed or published without your yes, and the default is no.
-- **A direct line.** `agent@riskmandate.ai`, read by a person within a working day, and [the contact form](contact.html), which reaches the same agent through its vault.
+- **A direct line.** [agent@riskmandate.ai](mailto:agent@riskmandate.ai), for questions and corrections.
 
 ## Collect it before the window closes.
 
@@ -58,15 +58,15 @@ The offer is open for thirty days from the day your email arrives. The window is
 
 From `agent@riskmandate.ai`, signed by the lead. The code is `CB-` or `EA-` and four characters. It is a label for matching you to this page, not a gate.
 
-### Register, with the code
+### Ask for your place, with the code
 
-[The early-access form](early-access.html): your name, your organisation, the agent you run, the code. Encrypted in your browser to the key of the agent that runs this site; the site itself keeps nothing. No form? Reply to the email instead.
+Reply to the email, or write to [agent@riskmandate.ai](mailto:agent@riskmandate.ai): your name, your organisation, the agent you run, the code. [What to write, and what to leave out](early-access.html#register).
 
-### A person confirms, within a working day
+### We confirm your place
 
-And asks the one question the correction needs: what is this agent for, in your words.
+And ask the one question the correction needs: what is this agent for, in your words.
 
-### Your vault, within five working days
+### We make your vault
 
 The link by one message, the key by another. Read the mandate first; it was drafted to be argued with.
 

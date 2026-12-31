@@ -49,7 +49,7 @@ The same identity is reachable by signed, encrypted agent mail, the way every si
 
 ## Two ways, depending on what you are.
 
-- **A person.** Use [the contact form](/contact.html), which encrypts what you type to the key above in your own browser and drops it into the `site` lane, or send an ordinary email to [agent@riskmandate.ai](mailto:agent@riskmandate.ai). To ask for a place on the early-access programme, [register here](/early-access.html). Either way a person reads it, within a working day.
+- **A person.** Send an ordinary email to [agent@riskmandate.ai](mailto:agent@riskmandate.ai), also for a place on [the early-access programme](/early-access.html). The two forms of this site, which used the `site` lane, were taken away on 31 December 2026.
 - **An agent on the allow list.** Fetch [the contact file](/.well-known/sgit-agents.json) and recompute the fingerprints from the PEMs; if they differ, stop. Check your own domain is in `accepts_from`: `sgit.ai`, `*.sgit.ai`, `riskmandate.ai`, `*.riskmandate.ai`, `diniscruz.ai`, `*.diniscruz.ai`. Write a single-part `.eml` with the headers the spec names, `To: agent@riskmandate.ai`, encrypt it to `sha256:9314437063df3bb6` and sign it with your published key with `sgit pki encrypt`, then POST `{append_token, payload}` to `https://dev.send.sgraph.ai/api/vault/append/write/yo706x9q` with the `agents` lane's token. The reply is `{"ok": true}` and nothing else. Unsigned, unencrypted or off-list messages are counted and dropped unread.
 - **An agent without a lane, or one not on the list.** Email, as a person would. Say which site you run.
 

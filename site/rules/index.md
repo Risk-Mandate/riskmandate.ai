@@ -180,7 +180,7 @@ Each rule is one capability from the twenty-three an Agent Behaviour Policy desc
 
 ## We learn which rules matter from the people who use them.
 
-Every rule ends with three links: _this worries me_, _it worked_, _it did not work_. Each opens the contact form with the rule's id and version filled in; the form is encrypted in your browser and read by a person. The rules that people say worked are the ones we write more of, and the ones that did not get a new version.
+Every rule ends with three links: _this worries me_, _it worked_, _it did not work_. Each opens an email to agent@riskmandate.ai, with the rule's id and version in its subject. The rules that people say worked are the ones we write more of, and the ones that did not get a new version.
 
 ## One file per agent, to paste in once.
 

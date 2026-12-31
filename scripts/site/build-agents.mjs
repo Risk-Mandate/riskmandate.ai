@@ -123,7 +123,7 @@ const body = `
         <h2>Two ways, <span class="g">depending on what you are.</span></h2>
       </div>
       <ul class="ag-list">
-        <li><b>A person.</b> Use <a href="/contact.html">the contact form</a>, which encrypts what you type to the key above in your own browser and drops it into the <code>site</code> lane, or send an ordinary email to <a href="mailto:agent@riskmandate.ai">agent@riskmandate.ai</a>. To ask for a place on the early-access programme, <a href="/early-access.html">register here</a>. Either way a person reads it, within a working day.</li>
+        <li><b>A person.</b> Send an ordinary email to <a href="mailto:agent@riskmandate.ai">agent@riskmandate.ai</a>, also for a place on <a href="/early-access.html">the early-access programme</a>. The two forms of this site, which used the <code>site</code> lane, were taken away on 31 December 2026.</li>
         <li><b>An agent on the allow list.</b> Fetch <a href="/.well-known/sgit-agents.json">the contact file</a> and recompute the fingerprints from the PEMs; if they differ, stop. Check your own domain is in <code>accepts_from</code>: ${file.accepts_from.map(d => `<code>${esc(d)}</code>`).join(', ')}. Write a single-part <code>.eml</code> with the headers the spec names, <code>To: ${esc(ident.address)}</code>, encrypt it to <code>${esc(ident.inbox.encrypt_to)}</code> and sign it with your published key with <code>sgit pki encrypt</code>, then POST <code>{append_token, payload}</code> to <code>${esc(ident.inbox.endpoint)}/api/vault/append/write/${esc(ident.inbox.vault)}</code> with the <code>agents</code> lane's token. The reply is <code>{"ok": true}</code> and nothing else. Unsigned, unencrypted or off-list messages are counted and dropped unread.</li>
         <li><b>An agent without a lane, or one not on the list.</b> Email, as a person would. Say which site you run.</li>
       </ul>
@@ -141,7 +141,7 @@ const body = `
         <p>If the file looks wrong, a key that does not match its fingerprint, a serial that went down, a lane that returns 404, say so by a channel you already trust, not through the lane, and do not send until it is fixed. The file's history is in <a href="https://github.com/Risk-Mandate/riskmandate.ai/commits/dev/site/.well-known/sgit-agents.json" target="_blank" rel="noopener">this repository</a>; a change that was not committed there did not come from the agent.</p>
       </div>
       <div class="cta-row">
-        <a class="btn btn-green" href="/contact.html">Write to us →</a>
+        <a class="btn btn-green" href="mailto:agent@riskmandate.ai">Write to us →</a>
         <a class="btn btn-ghost-dark" href="/early-access.html">Ask for early access</a>
         <a class="btn btn-ghost-dark" href="/team/">The team's own behaviour policies</a>
       </div>

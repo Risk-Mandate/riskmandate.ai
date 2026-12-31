@@ -47,9 +47,10 @@ COMMS_KEY=… SGSEND_TOKEN=… node scripts/intake/configure.mjs --vault comms-r
 One thing learned on 30 September: `configure` answers 404 on a vault that has never been pushed;
 after the first commit and push it answers `configured`.
 
-## The browser side
+## The browser side, until 31 December 2026
 
-`site/contact.html` and `site/early-access.html` inline two scripts: `SgEnvelope` (sgit's hybrid
+The two forms are gone since 31 December 2026, and no page for visitors uses the `site` lane any more. This is how it was.
+`site/contact.html` and `site/early-access.html` had two scripts inline: `SgEnvelope` (sgit's hybrid
 envelope v2 built with Web Crypto: AES-256-GCM, RSA-OAEP SHA-256, `{v,w,i,c}` base64, the `.enc`
 text base64'd once more for the lane) and the form logic. The page fetches the contact file at
 submit time, checks the key against its fingerprint, encrypts, and POSTs to `append/write`. If

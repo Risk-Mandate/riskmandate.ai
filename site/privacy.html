@@ -167,7 +167,7 @@ rm-menu{display:contents}
   <div class="wrap">
     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
     <nav class="navlinks"><rm-menu></rm-menu></nav>
-      <a class="version" href="versions.html" title="What shipped in v1.41.35">v1.41.35</a>
+      <a class="version" href="versions.html" title="What shipped in v1.41.36">v1.41.36</a>
     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
   </div>
 </header>
@@ -201,7 +201,7 @@ rm-menu{display:contents}
           <tr><td>Browser storage</td><td><b class="yes">Three things.</b> The random code of the count, under <code>sg.obs.vid</code>, for up to 30 days. If you press Pause, that you pressed it, under <code>sg.obs.off</code>. And the behaviour-policy pages remember how wide you dragged the side panel, under <code>rm-abp-panel-w</code>. That one stays in your browser, and it is a number. Clearing site data removes all three.</td></tr>
           <tr><td>Fonts and scripts from somebody else&rsquo;s server</td><td><b class="no">None.</b> The typeface is served from this site, and so is every script: most are in the page they belong to, and the count is three files in <a href="/assets/count/steps.js"><code>/assets/count/</code></a>.</td></tr>
           <tr><td>An account, a sign-up or a newsletter</td><td><b class="no">None.</b> There is nothing to create and no list to join.</td></tr>
-          <tr><td>Forms that post to a server</td><td><strong>Two, and they post ciphertext.</strong> <a href="contact.html">Contact</a> and <a href="early-access.html">early access</a> encrypt what you type, in your browser, to the site agent's public key, and post the result to the vault host (<code>dev.send.sgraph.ai</code>) as a write-only append. That host sees a size, a time and your IP address, the same as any web server, and cannot read the message. If the encryption or the post fails, the page offers the same text as an ordinary email instead. The form on <a href="agent-behaviour-policy-next.html">which behaviour policy next</a> still opens your own mail client.</td></tr>
+          <tr><td>Forms that post to a server</td><td><b class="no">None,</b> on the pages for visitors. <a href="contact.html">Contact</a> and <a href="early-access.html">early access</a> show our mail address. The form on <a href="agent-behaviour-policy-next.html">which behaviour policy next</a> opens your own mail client.</td></tr>
         </tbody>
       </table>
       <p class="src">Two things do happen that are not ours, and it would be dishonest to leave them out. <b>The site is hosted on GitHub Pages</b>, so GitHub&rsquo;s servers see the ordinary request information any web server sees, including your IP address, and handle it under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement" target="_blank" rel="noopener">GitHub&rsquo;s privacy statement</a>. We can not see GitHub&rsquo;s logs. What we can see ourselves is <a href="#counting">our own count</a>, and nothing else. And <b>a page that embeds a live vault</b> &mdash; the demos, and the reading app on a behaviour-policy page &mdash; loads that vault from <code>vault.sgraph.ai</code>, so opening those pages contacts SGraph the way opening any embedded page contacts its host. Everything in the vault is decrypted in your browser.</p>
@@ -260,7 +260,7 @@ rm-menu{display:contents}
       <p><strong>Copy the code before you press Pause.</strong> Pause deletes it in your browser at once. A code that is gone can not be found again, by you or by us. After you sent it, do press Pause, or your browser goes on. After 30 days a browser makes a new code. That is another one for us, so send that one too if you want it out.</p>
       <div class="sw"><p id="mycode" role="status">Your code is shown here when your browser runs our scripts.</p><button type="button" id="showcode" hidden>Show the code of this browser</button><button type="button" id="copycode" hidden>Copy it</button></div>
       <h3>Where we do not count</h3>
-      <p>On <a href="contact.html">Contact</a>, <a href="early-access.html">early access</a> and <a href="agent-behaviour-policy-next.html">which behaviour policy next</a>, because you can write your name there. After a payment. And on the pages that say that they send nothing.</p>
+      <p>On <a href="contact.html">Contact</a>, <a href="early-access.html">early access</a> and <a href="agent-behaviour-policy-next.html">which behaviour policy next</a>, because those pages are about writing to us. After a payment. And on the pages that say that they send nothing.</p>
       <details id="before"><summary>What this page said before <span data-since>31 December 2026</span></summary>
         <p>From 23 September 2026, this site counted nothing. These are the passages that changed. <a href="https://github.com/Risk-Mandate/riskmandate.ai/blob/f4691d03b2f918d99fe669705858fa319ea73c4b/site/privacy.md" target="_blank" rel="noopener">The whole page of the last day</a> is in the public record.</p>
         <blockquote>Nothing on riskmandate.ai is measured, tracked or stored about you. There is no analytics, no tag manager, no advertising pixel and no cookie set by this site. That is a claim you do not have to take on trust: every page is plain HTML in a public repository, and your browser’s network tab is the audit.</blockquote>
@@ -285,16 +285,15 @@ rm-menu{display:contents}
   <section class="psection alt" id="forms">
     <div class="wrap">
       <div class="shead">
-        <span class="tag">The two forms</span>
-        <h2>Encrypted here, <span class="g">opened only in the agent's vault.</span></h2>
-        <p>The contact form and the early-access registration are the only two forms on this site that send what you write without your mail client. We do not count on those two pages, so no note of the count can be put beside what you wrote. Both work the same way, and both are described in full on <a href="/agents/">the agents page</a>.</p>
+        <span class="tag">The two forms, until 31 December 2026</span>
+        <h2>They are gone. <span class="g">This is where your message went.</span></h2>
+        <p>Until 31 December 2026, the contact page and the early-access page each had a form. Both pages show our mail address now. If you used one of the forms, this is what happened to what you wrote.</p>
       </div>
       <ul class="plist">
-        <li><strong>What leaves your browser:</strong> a message encrypted to the key published in <a href="/.well-known/sgit-agents.json">the site agent's contact file</a>, with Web Crypto, in your browser. The page checks the key against its fingerprint first.</li>
-        <li><strong>Where it goes:</strong> one POST to the vault host, <code>dev.send.sgraph.ai</code>, into a write-only lane on the agent's private comms vault. The host stores the ciphertext and answers <code>ok</code>. It cannot read the message, and the lane's token cannot list or read anything.</li>
-        <li><strong>Who reads it:</strong> the agent that holds the vault decrypts it at its next session and files it; a person reads it and replies from <code>agent@riskmandate.ai</code>. What you wrote stays in that vault. Ask and it is deleted.</li>
-        <li><strong>What this site keeps:</strong> nothing. There is no server, no database and no copy; the page forgets the message when you leave it.</li>
-        <li><strong>If it fails:</strong> the same text is offered as a <code>mailto:</code> link, and then everything under <em>an email is an email</em> below applies.</li>
+        <li><strong>What left your browser:</strong> a message encrypted to the key published in <a href="/.well-known/sgit-agents.json">the site agent's contact file</a>. The page checked the key against its fingerprint first.</li>
+        <li><strong>Where it went:</strong> to the vault host, <code>dev.send.sgraph.ai</code>, into a write-only lane on the agent's private vault. The host saw a size, a time and your IP address. It can not read the message.</li>
+        <li><strong>Who can read it:</strong> whoever holds the key of that vault. The page promised that a person reads it within a working day. We do not promise that any more.</li>
+        <li><strong>If you heard nothing, or want it deleted,</strong> write to <a href="mailto:agent@riskmandate.ai">agent@riskmandate.ai</a>.</li>
       </ul>
     </div>
   </section>

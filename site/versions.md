@@ -9,6 +9,8 @@ they describe are not in this repository.
 
 Rendered at https://riskmandate.ai/versions.html · index at https://riskmandate.ai/versions/index.json
 
+- **v1.41.36** · 2026-12-31 — Write to us by mail
+  Notes: https://riskmandate.ai/versions/1.41.36.md · Source: `git:v1.41.36`
 - **v1.41.35** · 2026-12-31 — All our pictures, in one place
   Notes: https://riskmandate.ai/versions/1.41.35.md · Source: `git:v1.41.35`
 - **v1.41.34** · 2026-12-31 — The home page begins with a choice, and the pages with the real switch
