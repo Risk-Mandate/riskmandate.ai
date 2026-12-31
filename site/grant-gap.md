@@ -10,7 +10,7 @@ Source: https://riskmandate.ai/grant-gap.html
 
 # Know the risk.Name the owner.Own the mandate.
 
-Every exception, approval, and agent action becomes a mandate with an owner, a blast radius, and an expiry date. Move at machine speed without losing human accountability.
+Our aim: every exception, approval and agent action has a mandate with an owner, a blast radius and an expiry date. Move at machine speed without losing human accountability.
 
 ## Payments agent production access
 
@@ -71,7 +71,7 @@ Every mandate carries an interval. When it ends, the same decision lands back on
 
 ## Between your systems and your people — never in the request path.
 
-RiskMandate reads what exists and models it. No runtime decisions, no enforcement point, nothing in line that can slow an agent down or break it. That is a design property, not a configuration option — and it is why the security review is a short conversation.
+We work from what you and your agent send us. Reading your systems automatically is a design, and not built. A behaviour policy makes no decisions while your agent runs, so it can not slow it down or break it. Controls that do stand in the way, such as hooks, are a step of their own, and you choose them.
 
 ## Four places the gap is widest.
 

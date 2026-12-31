@@ -43,7 +43,7 @@ Everything else on this page is argument and design. These are the parts that ex
 
 ## Cover is being withdrawn. Evidence buys it back.
 
-Exclusions are attaching at renewal faster than teams can respond. Affirmative cover exists, but every carrier writing it asks the same question — and most teams cannot answer it in writing.
+Exclusions are attaching at renewal faster than teams can respond. Affirmative cover exists, and an underwriter is likely to ask what your agents can reach, and what holds them.
 
 Whether a program can be insured at all, and the dated record of every time it was — the maker, one defect, a smart contract, a model's output, an agent in one deployment — is on [Can you insure a program?](insure-a-program.html)
 
@@ -67,7 +67,7 @@ If the state has always been like this, the fair question is what is different n
 
 The standard liability forms much of one large market runs on acquired a generative-AI exclusion, announced 21 October 2025 and effective on that date, and several carriers have filed their own — one of them absolute. The market replacing that cover prices on a description of what the agent is permitted to do. Something a business thought it had is being withdrawn on a date, and the thing replacing it asks a question most cannot currently answer.
 
-A national consumer regulator published that if an agent a business uses does something illegal, the business is responsible — and that businesses should be clear about what tasks an agent is allowed to perform, what data it can access, and what constraints apply. That is a regulator describing this document without naming it. It is current, and it is domestic.
+The UK’s Competition and Markets Authority wrote on 9 March 2026: “Ultimately, you will be responsible if an AI agent does something illegal” ([its guidance](https://www.gov.uk/government/publications/complying-with-consumer-law-when-using-ai-agents/complying-with-consumer-law-when-using-ai-agents), read on 31 December 2026). So a business needs to know what its agent can do.
 
 Both are cited by date rather than characterised, and both are somebody else's publication. If your agent does something you did not authorise, the question you will be asked is what you _did_ authorise — and that is the document this site exists to produce.
 
@@ -131,7 +131,7 @@ Carrier-neutral by design. We score the risk; you set appetite and price.
 
 ## Every risk gets an owner and an expiry.
 
-A finding sitting in a backlog is not a decision, and an underwriter cannot price it. RiskMandate puts each risk through one of three doors, assigned to a named person for a stated interval. When the interval ends, the decision comes back.
+A finding sitting in a backlog is not a decision, and an underwriter cannot price it. In our design, each risk goes through one of three doors, assigned to a named person for a stated interval. When the interval ends, the decision comes back.
 
 ### Own it
 
@@ -155,11 +155,11 @@ Written before there was anything to sell, and left as they were. They are not i
 
 ## What people ask first.
 
-No. We are not a carrier, a broker or an MGA, and we do not sell or place cover. RiskMandate measures insurability and produces the evidence that underwriters price against. Your broker and carrier relationships stay exactly as they are.
+No. We are not a carrier, a broker or an MGA, and we do not sell or place cover. RiskMandate writes Agent Behaviour Policies. Measuring insurability is a design, and no insurer has agreed to price against it. Your broker and carrier relationships stay exactly as they are.
 
-Never. All connectors are read-only and out of band. A governance layer that can take your agents down is a new source of the risk it was bought to measure.
+Not with the Index: in its design, all connectors are read-only and out of band. A governance layer that can take your agents down is a new source of the risk it was bought to measure.
 
-No, and it is not meant to. We connect to what you already run — identity providers, cloud IAM, agent posture and access-governance tools — and translate their output into exposure an underwriter can read. If you have no controls at all, we will tell you that before you buy anything.
+No, and it is not meant to. The design is to connect to what you already run (identity providers, cloud IAM, agent posture and access-governance tools) and to translate it into words that an underwriter can read. None of that is built yet. If you have no controls at all, we will tell you that before you buy anything.
 
 In the design, it is a weighted composite of five dimensions, each derived from environment telemetry rather than a questionnaire. Every score decomposes to the evidence behind it, and the methodology is published. Weights are set by underwriting judgement today and re-fit as loss experience accumulates.
 

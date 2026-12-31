@@ -197,8 +197,7 @@ The same board is drawn inside the vault by a page that reads the same file, so 
 
 ## What this section does not have yet.
 
-- **The studio has not replied yet.** The vault exists, the mailboxes are in it, and the first six messages wait in two mailrooms; nothing has come back, so the board above shows the publisher’s side only. A story the studio drew that the site does not have, _While I was there_, is written up and waiting on the lead’s yes.
-- **Models other than ChatGPT’s.** The three drawn pieces are from one model. The storyboards are written so that the same prompt can go to another; none has yet.
+- **Models other than ChatGPT’s.** The four drawn stories are all from ChatGPT image models. The storyboards are written so that the same prompt can go to another; none has yet.
 - **The one who signs.** The site’s main idea, accepting a risk for a stated interval, has no character. One is proposed above.
 - **A story with the two questions asked at the board.** _Nobody decided_ ends there; a story that starts there is not written.
 - **Voice.** A storyboard could be read aloud by a voice model; nothing here is recorded.

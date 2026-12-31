@@ -46,7 +46,7 @@ Other people's data, and the mandate nobody wrote down. Three capabilities, all 
 
 ### [GitHub Actions](abp-vault-github-actions.html)
 
-A hosted runner under a service account: persistence, and reach beyond the turn. Eight of eight rows measured, the only fully measured shape besides the web container.
+A hosted runner under a service account: persistence, and reach beyond the turn. Eight of eight rows measured, the only fully measured shape.
 
 ### [A scheduled job](abp-vault-scheduled-job.html)
 

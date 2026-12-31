@@ -96,7 +96,7 @@ Identity & posture tooling
 
 RiskMandate
 
-- Computes the plug profile
+- The plug profile: a design, not built yet
 - Every altitude, one graph
 - Evidence, not scores
 - Accepted, owned, funded, expiring
@@ -120,7 +120,7 @@ Where the value shows up
 
 We'll build this with your figures in a working session — no modelled ROI slide, because you'd be right not to trust ours.
 
-Pricing is open-source core, consumption-metered platform, and custom enterprise.
+Today there are four ways in, from £500 to £20,000, and each one starts with a conversation.
 
 ## What people ask in the first meeting.
 
@@ -134,7 +134,7 @@ No. Digital twins model the capability primitives — assets and flows — rathe
 
 ### Who decides what an acceptable plug profile looks like?
 
-You do — and that is the point. The Act requires residual risk to be judged acceptable without ever defining the word, so the threshold is yours to set and yours to evidence. We compute the profile; the line it is measured against is a business decision. See [accepted is not acceptable](acceptable.html).
+You do — and that is the point. The EU AI Act, in Article 9(5), requires residual risk to be judged acceptable without ever defining the word, so the threshold is yours to set and yours to evidence. We compute the profile; the line it is measured against is a business decision. See [accepted is not acceptable](acceptable.html).
 
 ### How is this different from the risk register we already have?
 
@@ -146,7 +146,7 @@ It's used to test whether our model of your agents is accurate — to find blind
 
 ### Can we self-host?
 
-Yes. The core is open source and self-hostable, on a zero-knowledge vault on your own infrastructure — your keys, your data. Enterprise adds sovereign regional deployment.
+Yes. The core is open source and self-hostable, on a zero-knowledge vault on your own infrastructure — your keys, your data.
 
 ### Where do I read the underlying thinking?
 
@@ -154,4 +154,4 @@ The [library](library.html) has the recorded talks, the full proposition deck, a
 
 ## See the plug profile for one of yours.
 
-Choose an agent you already run. We'll walk the graph and show you who can stop it, how fast, what it breaks, and the part that can't be undone.
+Choose an agent you already run. Talk with us about who can stop it, how fast, what that breaks, and the part that can't be undone.

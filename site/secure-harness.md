@@ -32,7 +32,7 @@ Not inline, still: “The enterprise story has no product in the request path.�
 - **The hash, from outside.** You supply `sha256:…`, and the enforcer refuses anything else. “A prompt-injected agent cannot widen what it cannot rename.”
 - **An enforcer the agent does not include.** The kernel, or a separate process. “Who enforces decides the barrier kind.”
 
-A launcher outside every domain checks the hash, gives each part its own Linux user and certificate, and destroys the certificate authority's key. The kernel holds the capability rows: what a process may read, write, run and connect to. Five doors hold the behaviour rows, each the only way to one resource: files, network, keys, shell and model. The permission prompt goes last: “yes to what the policy allows, silence for what it refuses, and a question only for what it cannot hold.”
+This is the design. A launcher outside every domain checks the hash, gives each part its own Linux user and certificate, and destroys the certificate authority's key. The kernel holds the capability rows: what a process may read, write, run and connect to. Five doors hold the behaviour rows, each the only way to one resource: files, network, keys, shell and model. The doors for files and network run today, as early versions. The permission prompt goes last: “yes to what the policy allows, silence for what it refuses, and a question only for what it cannot hold.”
 
 ## From the gap to the kernel, in four animations.
 
@@ -44,7 +44,7 @@ _**1 · The ABP.** One example, Claude Code on your own machine with confirmatio
 
 ### The ABP
 
-One agent, one deployment: reach, mandate, gap and the barrier on each row. Available now, from the pack to a reviewed and signed policy. [The levels](pricing.html).
+One agent, one deployment: reach, mandate, gap and the barrier on each row. Available now, with four ways in, from £500 to £20,000. Each one starts with a conversation. [The levels](pricing.html).
 
 ### Lines and hooks
 

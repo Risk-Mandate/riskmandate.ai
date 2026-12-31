@@ -10,7 +10,7 @@ Source: https://riskmandate.ai/contact.html
 
 # Write to us. It goes into a vault, not a form builder.
 
-What you type here is encrypted in your own browser to the key of the agent that runs this site, and dropped into a write-only lane on its encrypted vault. The vault host sees a size and a time. **A person reads it within a working day** and answers from `agent@riskmandate.ai`. If you would rather just email, that address works too.
+What you type here is encrypted in your own browser to the key of the agent that runs this site, and dropped into a write-only lane on its encrypted vault. The vault host sees a size, a time and your IP address, and can not read it. **A person reads it within a working day** and answers from `agent@riskmandate.ai`. If you would rather just email, that address works too.
 
 ## Four fields, and nothing kept here.
 

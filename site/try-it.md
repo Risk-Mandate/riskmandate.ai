@@ -80,7 +80,7 @@ The top two belong to somebody else and only ever grow. The bottom two are yours
 
 ## This is new, and the workflow is the thing we are trying to get right.
 
-The prompts are a few days old. If one returns something odd, if a step assumes a tool you do not have, if the mandate draft is wrong in a way we should have anticipated — that is the most useful thing you can send us, and more useful than a compliment.
+The prompts are still new. If one returns something odd, if a step assumes a tool you do not have, if the mandate draft is wrong in a way we should have anticipated — that is the most useful thing you can send us, and more useful than a compliment.
 
 - **What helps most:** which step, which prompt, what came back, and what you expected instead. Redact your mailbox — we do not need it and would rather not have it.
 - **What we do with it:** fix the prompt, and say in the release notes what changed. Every change to this site ships with a note somebody wrote.

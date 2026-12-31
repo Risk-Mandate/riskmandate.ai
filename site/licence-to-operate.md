@@ -38,7 +38,7 @@ A named person authorises that policy, for an interval, with conditions and thei
 
 ### Insurable
 
-The record an underwriter will accept, scored and dated, with the residual risk owned.
+The record that we hope an underwriter will accept, scored and dated, with the residual risk owned. None has agreed to yet.
 
 ## A file in the pack, not a certificate.
 

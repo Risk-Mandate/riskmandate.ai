@@ -64,7 +64,7 @@ The ABP never sits between an agent and what it is doing, and we are never in th
 
 “What does this touch, and who already cares?”
 
-The policy is a graph and the documents are projections of it. Behaviours are addressable nodes; each grant row is an edge carrying its door, its evidence and its barrier. From there the edges go outward: every published vault already carries the EU AI Act articles, GDPR articles and ATT&CK techniques its consequences touch, by id and title, where a link means _touched_ and never _complies_.
+The behaviour policy is a graph and the documents are projections of it. Behaviours are addressable nodes; each grant row is an edge carrying its door, its evidence and its barrier. From there the edges go outward: every published vault already carries the EU AI Act articles, GDPR articles and ATT&CK techniques its consequences touch, by id and title, where a link means _touched_ and never _complies_.
 
 The same mechanism is what connects a gap to a risk, and a risk upward through the register to the board, and sideways to your internal policies and documents. One graph, several readers, and it is why one record can answer a questionnaire somebody else already wrote.
 
@@ -72,7 +72,7 @@ The same mechanism is what connects a gap to a risk, and a risk upward through t
 
 “How do we know this is what was true, and when?”
 
-Every policy lives in an encrypted vault you hold the keys to, with every version kept, the record of what was asked and answered, the sign-off with a name and a date, and a validity statement that says what voids it: a release, a setting, a connector enabled. If the risk changed, the deployment changed, and the history shows which came first.
+A behaviour policy made for you lives in an encrypted vault you hold the keys to, with every version kept, the record of what was asked and answered, and a validity statement that says what voids it: a release, a setting, a connector enabled. From £1,500, a security professional signs it off, with a name and a date. If the risk changed, the deployment changed, and the history shows which came first.
 
 Where this goes: the same vault, or one of yours, holds the execution logs and the evidence beside the policy, so provenance is not a separate system somebody has to keep in step.
 

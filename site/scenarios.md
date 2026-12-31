@@ -32,4 +32,4 @@ An hour means revoke now. Six months means an explicit, visible, expiring deferr
 
 ## You just did the product.
 
-Every card ended the same way: an owned, time-boxed acceptance with a record behind it. That's the whole mechanic — mapped to your agents, underwritten to your board.
+Every card ended the same way: an owned, time-boxed acceptance with a record behind it. That's the whole idea. It is a published approach, and not yet a running product.

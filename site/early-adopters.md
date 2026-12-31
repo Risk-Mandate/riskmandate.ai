@@ -52,7 +52,7 @@ An Agent Behaviour Policy has [four ways in](pricing.html). The £500 one, _corr
 
 ## Collect it before the window closes.
 
-The offer is open for thirty days from the day your email arrives. The window is there because every vault is made by hand and corrected in a conversation, and a batch has to be a batch. After thirty days the early-access programme is still open on its own terms, and the store still sells the level.
+The offer is open for thirty days from the day your email arrives. The window is there because every vault is made by hand and corrected in a conversation, and a batch has to be a batch. After thirty days the early-access programme is still open on its own terms, and the £500 level starts with a conversation.
 
 ### Your email arrives, with a code
 

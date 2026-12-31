@@ -32,7 +32,7 @@ Every row of every record names the page it was read off and the date it was rea
 - **What does not:** a biography we composed, a score, a ranking, a star rating, a queue position, or a claim about somebody else's work.
 - **How somebody joins:** they send the page they already publish, the sentence they want at the top in their own words, the languages they can run a session in, and their declaration of interests. We build the page, they correct it, and it goes up when they say so — which is what the placeholder entry on this list is for.
 
-This list is the source of truth for the person who does the work. [reviewers.json](reviewers.json) publishes the same data as a manifest, so the store can build its chooser from it rather than keeping a second copy of a real person's biography. Generated from `site/reviewers/<slug>.json` by `scripts/site/build-reviewer-pages.mjs`.
+This list is the source of truth for the person who does the work. [reviewers.json](reviewers.json) publishes the same data as a manifest, so the store can build its chooser from it rather than keeping a second copy of a real person's biography.
 
 ## Would you put your name on one of these?
 

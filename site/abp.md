@@ -72,7 +72,7 @@ The same behaviour policy is dangerous in one deployment and harmless in another
 
 A policy cannot be dangerous. A deployment can.
 
-So there is no rating on a behaviour policy, no traffic light and no risk level — not on this page, not in the data. Risk is a function of the policy, the assets, the consequences and the date, and the policy is the one input that does not move.
+So there is no rating on a behaviour policy, no traffic light and no risk level — not on this page, not in the data. Risk is a function of the behaviour policy, the assets, the consequences and the date, and the behaviour policy is the one input that does not move.
 
 - **The Insurability Index scores the deployment, never the behaviour policy.** The Index knows the assets, so it can score; the policy does not, so it cannot. That is not a product preference — it is where the information is.
 - **Every behaviour policy carries a validity statement.** _This describes the deployment shape as at this date. If the risk changed, the deployment changed — not this document._
@@ -93,7 +93,7 @@ A read-only model of the environment the agent is actually in: the assets, the t
 
 ### The Index, and the acceptance
 
-The two combined, dated, with a named owner and an expiry — so the decision comes back. This is what RiskMandate is, and it is the only one of the three with a score on it.
+The two combined, dated, with a named owner and an expiry — so the decision comes back. This is where RiskMandate means to go. It is a design, and the only one of the three with a score. What we offer today carries no score.
 
 The people who sell do not sign, which is why the label and the prescription are separate products rather than two sections of one.
 

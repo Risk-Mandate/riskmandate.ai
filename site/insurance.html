@@ -586,7 +586,7 @@ a.ch:hover{border-color:var(--green)}
   <div class="wrap">
     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
     <nav class="navlinks"><rm-menu></rm-menu></nav>
-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
+      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
   </div>
 </header>
@@ -647,7 +647,7 @@ a.ch:hover{border-color:var(--green)}
       <div class="shead">
         <span class="tag">The problem</span>
         <h2>Cover is being withdrawn. <span class="g">Evidence buys it back.</span></h2>
-        <p>Exclusions are attaching at renewal faster than teams can respond. Affirmative cover exists, but every carrier writing it asks the same question — and most teams cannot answer it in writing.</p>
+        <p>Exclusions are attaching at renewal faster than teams can respond. Affirmative cover exists, and an underwriter is likely to ask what your agents can reach, and what holds them.</p>
         <p>Whether a program can be insured at all, and the dated record of every time it was — the maker, one defect, a smart contract, a model's output, an agent in one deployment — is on <a href="insure-a-program.html">Can you insure a program?</a></p>
       </div>
       <div class="ins-metrics">
@@ -692,7 +692,7 @@ a.ch:hover{border-color:var(--green)}
         <div>
           <span class="dk">9 March 2026</span>
           <span class="dt">Responsibility was assigned</span>
-          <p class="dd">A national consumer regulator published that if an agent a business uses does something illegal, the business is responsible — and that businesses should be clear about what tasks an agent is allowed to perform, what data it can access, and what constraints apply. That is a regulator describing this document without naming it. It is current, and it is domestic.</p>
+          <p class="dd">The UK&rsquo;s Competition and Markets Authority wrote on 9 March 2026: &ldquo;Ultimately, you will be responsible if an AI agent does something illegal&rdquo; (<a href="https://www.gov.uk/government/publications/complying-with-consumer-law-when-using-ai-agents/complying-with-consumer-law-when-using-ai-agents" target="_blank" rel="noopener">its guidance</a>, read on 31 December 2026). So a business needs to know what its agent can do.</p>
         </div>
       </div>
       <p class="ins-note">Both are cited by date rather than characterised, and both are somebody else's publication. If your agent does something you did not authorise, the question you will be asked is what you <em>did</em> authorise — and that is the document this site exists to produce.</p>
@@ -803,7 +803,7 @@ a.ch:hover{border-color:var(--green)}
       <div class="shead">
         <span class="tag">The mechanic &middot; step three</span>
         <h2>Every risk gets an owner <span class="g">and an expiry.</span></h2>
-        <p>A finding sitting in a backlog is not a decision, and an underwriter cannot price it. RiskMandate puts each risk through one of three doors, assigned to a named person for a stated interval. When the interval ends, the decision comes back.</p>
+        <p>A finding sitting in a backlog is not a decision, and an underwriter cannot price it. In our design, each risk goes through one of three doors, assigned to a named person for a stated interval. When the interval ends, the decision comes back.</p>
       </div>
       <div>
         <div class="doors">
@@ -844,9 +844,9 @@ a.ch:hover{border-color:var(--green)}
         <h2>What people <span class="g">ask first.</span></h2>
       </div>
       <div class="faq">
-        <details open><summary>Is RiskMandate an insurance policy?</summary><p>No. We are not a carrier, a broker or an MGA, and we do not sell or place cover. RiskMandate measures insurability and produces the evidence that underwriters price against. Your broker and carrier relationships stay exactly as they are.</p></details>
-        <details><summary>Do you sit in the runtime path?</summary><p>Never. All connectors are read-only and out of band. A governance layer that can take your agents down is a new source of the risk it was bought to measure.</p></details>
-        <details><summary>Does this replace our agent security tooling?</summary><p>No, and it is not meant to. We connect to what you already run — identity providers, cloud IAM, agent posture and access-governance tools — and translate their output into exposure an underwriter can read. If you have no controls at all, we will tell you that before you buy anything.</p></details>
+        <details open><summary>Is RiskMandate an insurance policy?</summary><p>No. We are not a carrier, a broker or an MGA, and we do not sell or place cover. RiskMandate writes Agent Behaviour Policies. Measuring insurability is a design, and no insurer has agreed to price against it. Your broker and carrier relationships stay exactly as they are.</p></details>
+        <details><summary>Do you sit in the runtime path?</summary><p>Not with the Index: in its design, all connectors are read-only and out of band. A governance layer that can take your agents down is a new source of the risk it was bought to measure.</p></details>
+        <details><summary>Does this replace our agent security tooling?</summary><p>No, and it is not meant to. The design is to connect to what you already run (identity providers, cloud IAM, agent posture and access-governance tools) and to translate it into words that an underwriter can read. None of that is built yet. If you have no controls at all, we will tell you that before you buy anything.</p></details>
         <details><summary>How is the Index calculated, and can we see the working?</summary><p>In the design, it is a weighted composite of five dimensions, each derived from environment telemetry rather than a questionnaire. Every score decomposes to the evidence behind it, and the methodology is published. Weights are set by underwriting judgement today and re-fit as loss experience accumulates.</p></details>
         <details><summary>How long does a first assessment take?</summary><p>Nobody has had one yet: the Index is a design. The aim is connector setup inside a day and a first Index and gap list inside two weeks, shorter than most renewal windows.</p></details>
         <details><summary>Where does our data go?</summary><p>Metadata about agent scope and permissions, not the contents of what your agents process. Self-hosted and sovereign deployments are part of the design, for where the data cannot leave your boundary; none runs today.</p></details>

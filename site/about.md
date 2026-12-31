@@ -20,7 +20,7 @@ RiskMandate is run by Dinis Cruz, co-founder. What it sells is the Agent Behavio
 
 ## One question, one document, and the document is the product.
 
-The question RiskMandate answers is narrow: _what can this agent we just connected actually do, and who said it could?_ The product is the Agent Behaviour Policy, written in the open as [sixteen template policies](agent-behaviour-policy.html) for the shapes people run, and sold at [four levels](pricing.html), from a pack to a reviewed policy with a named person’s signature. The site, the templates and the tooling are open source; riskmandate.ai is one of the [sgit.ai](https://sgit.ai/) network of sites, and every vault it publishes is encrypted with its read key printed on purpose.
+The question RiskMandate answers is narrow: _what can this agent we just connected actually do, and who said it could?_ The product is the Agent Behaviour Policy, written in the open as [sixteen template policies](agent-behaviour-policy.html) for the shapes people run, with [four ways in](pricing.html), from £500 to £20,000. Each one starts with a conversation. The site, the templates and the tooling are open source; riskmandate.ai is one of the [sgit.ai](https://sgit.ai/) network of sites, and every vault it publishes is encrypted with its read key printed on purpose.
 
 ### The Agent Behaviour Policy available now
 
@@ -28,7 +28,7 @@ For one agent in one deployment: the grant measured on the thing itself, the man
 
 ### The Licence to Operate template
 
-The business is the authority, the policy is the instrument, the agent is the licensee. [The demo](licence-to-operate.html) shows a licence written against a behaviour policy, with a term and a condition.
+The business is the authority, the Agent Behaviour Policy is the instrument, the agent is the licensee. [The demo](licence-to-operate.html) shows a licence written against a behaviour policy, with a term and a condition.
 
 ### The Insurability Index in design
 
@@ -90,7 +90,7 @@ _**18** The trust layer for the agentic economy._
 
 - **The counts on slide 8** (reach, mandate, gap, barriers) are read from the published behaviour policy for [Claude Code on the web](abp-vault-claude-code-web.html), and the sixteen templates on slide 15 are [the library](agent-behaviour-policy.html). Both match the site on the day this page was made, 2 October 2026; if the vault is re-measured, the site moves and the deck does not.
 - **The market figures** on slides 3 and 11 carry their sources on the slide itself, by name and year. They are not restated on this page, and the site makes no claim of its own about them.
-- **The prices** on slide 12 are marked on the slide as proposed launch economics for investor discussion. The prices the store charges today are on [the four levels](pricing.html), with the date they were read.
+- **The prices** on slide 12 are marked on the slide as proposed launch economics for investor discussion. Today’s prices are on [the pricing page](pricing.html).
 - **The footer.** As presented, every slide’s footer said _Confidential_. The lead chose to publish the deck on 2 October 2026 and asked for the word to go, so the published file says _CC BY 4.0_ there instead, set in the deck’s own letterforms; no other word on a slide was changed that day. **On 30 December 2026** the slide about the team was taken out, and the line with the names on the first and the last slide was brought up to date. The deck’s own page numbers run 01 to 15, then 17 and 19.
 - **A second deck**, fourteen slides rendered from this site’s own numbers, with a check that fails the build when they drift, is on [the brand page](brand.html). That one is for a conference profile; this one is for a conversation about investment.
 

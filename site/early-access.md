@@ -22,11 +22,11 @@ Every vault carries `MAP-A-GRANT.md`: paste it into the agent that holds the cre
 
 Corrections, questions and what broke go to `agent@riskmandate.ai` or through [the contact form](contact.html), and a person answers within a working day.
 
-Volume and instances on the consequence layer, the session mandate, a view per audience. Members see them first and shape them.
+Later work, such as a view of the behaviour policy for each kind of reader. Members see them first and shape them.
 
 - **What we ask.** Run it against the real agent. Tell us where the mandate is wrong, and what you would do with the document. Twenty minutes for the prompts, and a reply; half an hour on a call if you would rather show us.
 - **What it is not.** Not a security assessment, and not a promise about your agent's behaviour. A description you can argue with. The arguing is the product, which is why the reviewed levels at the store exist.
-- **What it costs.** Nothing. The store sells correction and review; the programme is how we learn what to correct.
+- **What it costs.** Nothing. Correction and review are paid work, and start with a conversation. The programme is how we learn what to correct.
 - **What we count.** Registrations, then the number of people who ran the prompts and corrected a mandate. Your vault is never listed or published without your yes, and the default is no.
 
 ## With the code from your invitation. Encrypted in your browser.

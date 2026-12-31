@@ -200,7 +200,7 @@ Ten risk categories for machine-learning systems; the 2023 list, marked in draft
 
 ### [OWASP MCP Top 10](https://owasp.org/projects/mcp-top-10)
 
-Ten risk categories for MCP systems; a 2025 beta, next release announced for October 2026.
+Ten risk categories for MCP systems; a 2025 beta. When we read it in September 2026, the next release was announced for October 2026.
 
 - MCP01:2025 Token Mismanagement & Secret Exposure
 - MCP02:2025 Privilege Escalation via Scope Creep

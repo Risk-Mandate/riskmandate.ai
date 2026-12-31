@@ -10,7 +10,7 @@ Source: https://riskmandate.ai/questions.html
 
 # The questions people actually ask, including the awkward ones.
 
-Most of these were put to us by somebody outside this company, in public, and are reproduced as the question rather than as a prompt for a pitch. Two were not asked at all — one because everything else here assumes it, one because we expect it and would rather answer before we are pitching. Every entry says which it is. Several of the answers are partly _no_, and those are the ones worth reading.
+Two of these five were put to us by somebody outside this company, in public, and are reproduced as the question rather than as a prompt for a pitch. Three were not put to us: one because everything else here assumes it, one because we expect it, and one because a healthcare team asked it of sgit. Every entry says which it is. Several of the answers are partly _no_, and those are the ones worth reading.
 
 ## Grant, mandate, delta — and why the verbs matter more.
 
@@ -216,7 +216,7 @@ An FAQ is a list of questions somebody wished they had been asked. This is the o
 
 - **We never name the asker.** Every question here is paraphrased and dated, and the person who asked it is not identified. They asked in a conversation, not for a marketing page, and the answer is useful without the name attached.
 - **And every entry says whether it was actually asked.** Three of the five were not put to us: the definitions, because everything else here leans on them; the inventory comparison, because it is the first objection anybody with a working asset register will have and we would rather write the answer before we are in a room selling something; and the regulated-data question, which a healthcare team put to sgit rather than to us. Both say so on their own line, because a page claiming to answer real questions has to be checkable on that claim.
-- **If the answer is that we do not do the thing, that is the first line.** Not a caveat at the bottom, not a redirect to something adjacent that we do. Both answers currently on this page contain a _no_, and in both cases it is in a red panel near the top.
+- **If the answer is that we do not do the thing, that is the first line.** Not a caveat at the bottom, not a redirect to something adjacent that we do. Where an answer on this page contains a _no_, the no has a red panel of its own near the top.
 - **Every answer points at where it can be checked.** The reasoning lives in [the Lab](lab.html), with sources and dates; this page gives the direct answer and the link. Where a claim is ours rather than a citation, it says so.
 - **An answer that outgrows a section gets its own page**, and this one keeps the summary and the link. Nothing is duplicated, and nothing is quietly rewritten — if an answer changes because we were wrong, the change is noted with its date.
 

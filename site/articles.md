@@ -48,7 +48,7 @@ An introduction to the Agent Behaviour Policy: the three answers people give tod
 
 A connector asks _Claude wants to use Add labels to message from Gmail_ and offers Deny, Always allow and Allow once. It does not say which label, on which message, in which thread, or whether the agent was asked by the person or by an email it had just read. One of the three buttons removes the question permanently, and it is pressed by the account the prompt exists to protect. What the screen carries, what Google had already authorised before it appeared, and why the person clicking it ends up accountable for a decision they were not given enough to make.
 
-## Being written, in no fixed order.
+## Planned, in no fixed order.
 
 Listed so the queue is visible rather than implied. None of these exists yet; each one already has its record behind it in a behaviour policy, which is the only reason it is on the list.
 

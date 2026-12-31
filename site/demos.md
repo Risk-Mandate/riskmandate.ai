@@ -14,4 +14,4 @@ Each demo below is a real application inside an encrypted vault, opened with a d
 
 ## The demos use invented estates. Yours is more interesting.
 
-Pick one agent already in production. We will state its mandate, map the grant behind it, and show you the gap — with a number on it.
+Pick one agent that is already in production. A behaviour policy for it starts at £500, and the first step is a conversation.

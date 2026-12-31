@@ -24,9 +24,9 @@ Written so that you can tell, at any point, whose move it is. The clock on deliv
 
 [Sixteen behaviour policies](agent-behaviour-policy.html) are published in full with their read keys. Open the one closest to your setup and decide whether the document is worth an hour of your team's time. If it is not, nothing else on this page matters.
 
-### You buy the level, and pick who reviews it
+### You write to us, and pick who reviews it
 
-The purchase happens at the store, which holds the cart, the order reference and the money. £300 is taken on the order and £1,200 is invoiced when the work is in your hands. The reviewer is your choice from the published list, not ours.
+It starts with a conversation, because no payment link has been issued yet. £300 is due on the order, and £1,200 is invoiced when the work is in your hands. The reviewer is your choice from the published list, not ours.
 
 ### A person replies within a day
 
@@ -72,9 +72,9 @@ A file committed to your vault carrying the professional's name and the day they
 
 | What | The commitment | Read from |
 | --- | --- | --- |
-| Price | £1,500, one price, one standing payment link | store.sgit.ai/d/t4, 22 September 2026 |
+| Price | £1,500, one price. No payment link has been issued yet | store.sgit.ai/d/t4, 22 September 2026 |
 | Paid | £300 on the order, £1,200 invoiced when the work is in your hands | store.sgit.ai/d/t4, 22 September 2026 |
-| First reply | Within 24 hours of the payment landing, from a person | [pricing.html](pricing.html), this site |
+| First reply | Within 24 hours of your first message, from a person | [pricing.html](pricing.html), this site |
 | Delivery | 1 to 5 days, from your reply rather than from your payment | store.sgit.ai/d/t4, 22 September 2026 |
 | Your time | Two half-hours, plus whatever reading you choose to do | this page, and it is the whole ask |
 | Done means | Both sessions held, the record of what was asked and answered committed, and the sign-off file committed with the professional's name and the date | [pricing.html](pricing.html), this site |

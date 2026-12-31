@@ -61,7 +61,7 @@ The payment link's success address is a page per level that says what happens no
 | £1,500 | Both sessions held, the record of what was asked and answered committed, and the sign-off file committed with the professional's name and the date | Three files in the tree, and the sessions dated in the record | [The £1,500 way in →](paid-t4.html) |
 | £5,000 and £20,000 | The deliverables named in the engagement letter are delivered and committed | The letter, agreed with you before any work starts, names each one | [Talk to us →](contact.html) |
 
-Every way in is a follow-up from a person within 24 hours of the payment or the first message: the prompt step, the first meeting, the engagement letter. If the record says we cannot keep that, the number moves here first. How the store's payment links reach those pages is written down for the store team on [the after-payment debrief](after-payment.html).
+Every way in starts with a follow-up from a person within 24 hours of your first message: the prompt step, the first meeting, the engagement letter. If the record says we cannot keep that, the number moves here first.
 
 ## The library is the argument. The instance is yours.
 

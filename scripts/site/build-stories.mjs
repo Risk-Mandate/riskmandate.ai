@@ -299,8 +299,7 @@ ${stories.some((s) => s.status === 'drawn' && (s.drawn.notes || []).length) ? `<
       <h2>What this section does not have yet.</h2>
     </div>
     <ul class="st-list">
-      <li><b>The studio has not replied yet.</b> The vault exists, the mailboxes are in it, and the first six messages wait in two mailrooms; nothing has come back, so the board above shows the publisher&rsquo;s side only. A story the studio drew that the site does not have, <em>While I was there</em>, is written up and waiting on the lead&rsquo;s yes.</li>
-      <li><b>Models other than ChatGPT&rsquo;s.</b> The three drawn pieces are from one model. The storyboards are written so that the same prompt can go to another; none has yet.</li>
+      <li><b>Models other than ChatGPT&rsquo;s.</b> The four drawn stories are all from ChatGPT image models. The storyboards are written so that the same prompt can go to another; none has yet.</li>
       <li><b>The one who signs.</b> The site&rsquo;s main idea, accepting a risk for a stated interval, has no character. One is proposed above.</li>
       <li><b>A story with the two questions asked at the board.</b> <em>Nobody decided</em> ends there; a story that starts there is not written.</li>
       <li><b>Voice.</b> A storyboard could be read aloud by a voice model; nothing here is recorded.</li>

@@ -125,7 +125,7 @@
       "shape": "github/actions-runner/ci",
       "family": "ci",
       "glyph": "GA",
-      "blurb": "A hosted runner under a service account: persistence, and reach beyond the turn. Eight of eight rows measured, the only fully measured shape besides the web container.",
+      "blurb": "A hosted runner under a service account: persistence, and reach beyond the turn. Eight of eight rows measured, the only fully measured shape.",
       "logo": "githubactions",
       "brand": "#2088FF",
       "group": "Automation & CI"

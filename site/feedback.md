@@ -30,7 +30,7 @@ It asks explicitly whether we may quote you and whether we may follow up. You re
 
 ### It will admit what it does not know
 
-Most of RiskMandate is proposed rather than shipped, and the interviewer is told to say so instead of guessing. If it invents something, that is a bug — tell us.
+Some of what you saw is proposed and not built yet, and the interviewer is told to say so instead of guessing. If it invents something, that is a bug — tell us.
 
 ### Twenty minutes, or ten
 

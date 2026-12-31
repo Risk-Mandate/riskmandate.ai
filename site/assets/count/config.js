@@ -29,6 +29,6 @@ window.SG_OBS_CONFIG = {
  "country": false,
  "event_cap": 20,
  "retain": "forever",
- "version": "1.41.32",
+ "version": "1.41.33",
  "privacy_url": "/privacy.html"
 }

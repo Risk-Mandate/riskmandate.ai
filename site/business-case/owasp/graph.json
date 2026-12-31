@@ -316,7 +316,7 @@
    "url": "https://owasp.org/projects/mcp-top-10",
    "level": "Production",
    "type": "Documentation",
-   "what": "Ten risk categories for MCP systems; a 2025 beta, next release announced for October 2026.",
+   "what": "Ten risk categories for MCP systems; a 2025 beta. When we read it in September 2026, the next release was announced for October 2026.",
    "disputed": true
   },
   {

@@ -10,7 +10,7 @@ Source: https://riskmandate.ai/uk-support.html
 
 # A UK startup with a product. Now it needs users.
 
-RiskMandate is a London company, and the product is ready. What we need now is traction: people using it, rooms to show it in, and introductions to the people who would buy it. The UK has a great deal of support for companies at exactly this point, spread across departments, agencies, trade bodies, banks and conferences. This page is every door we found, read on the official page and dated, with what we have done about each one, including nothing.
+RiskMandate is based in London, and trades for now through The Cyber Boardroom. The behaviour policies are ready. What we need now is traction: people using it, rooms to show it in, and introductions to the people who would buy it. The UK has a great deal of support for companies at exactly this point, spread across departments, agencies, trade bodies, banks and conferences. This page is every door we found, read on the official page and dated, with what we have done about each one, including nothing.
 
 ## One page, three readers.
 
@@ -56,7 +56,7 @@ Competition guidance, Sovereign AI R&D Procurement Scheme, linked from [sovereig
 
 ## Dates, nearest first.
 
-Everything in the register with a deadline before the end of the year. Each one links to its row.
+These were the deadlines between September and December 2026, as read on 24 September. All of them have passed. Each one links to its row.
 
 - 27 SepIAPP UK Intensive and AI Governance Global, London, April 2027: proposals close. [Events](#events)
 - 28 SeptechUK, one year on from the AI assurance roadmap, London, free. [Events](#events)
@@ -86,7 +86,7 @@ R&D contracts of £250,000 to £10 million, most expected at £1 million to £3 
 
 **For us.** Challenge 3, _Enabling safe AI agent adoption_, asks for a risk management approach for CISOs "for specific agents in specific contexts". That is what an Agent Behaviour Policy is. It would also make government the first customer, on systems we would be contracted to run.
 
-**Next.** Expression of interest by about 17 November 2026 for the 1 December batch; batch 3 is 1 February 2027. Guidance PDF linked from the site, read 24 September 2026.
+**Next.** Batch 3 is 1 February 2027. The expression of interest has to be in at least two weeks before. Guidance PDF linked from the site, read 24 September 2026.
 
 ### [Sovereign AI Fund](https://www.sovereignai.gov.uk/)
 
@@ -124,7 +124,7 @@ A grant of £100,000 to £900,000 to the UK partner.
 
 **For us.** Only with a Singapore partner, such as an insurer or a company deploying agents.
 
-**Next.** Closes 16 December 2026, 11am.
+**Next.** Closed on 16 December 2026.
 
 ### [Contracts for Innovation (formerly SBRI)](https://apply-for-innovation-funding.service.gov.uk/competition/search)
 
@@ -394,7 +394,7 @@ A speaking slot.
 
 **Who it is for.** Anyone who submits a talk.
 
-**For us.** The nearest stage time on the calendar.
+**For us.** A stage to speak on. The one of 2026 is over.
 
 ### [DTX London](https://www.dtxevents.io/london)
 
@@ -418,7 +418,7 @@ Startup exhibition, pitch competition.
 
 **Who it is for.** Startups by application.
 
-**For us.** We are going. The exhibitor listing, the logo for the exhibitor board and the deck were sent in September 2026.
+**For us.** We exhibited there in November 2026.
 
 ### [#RISK Expo Europe](https://www.riskexpoeurope.com/)
 
@@ -598,7 +598,7 @@ Prizes of £70,000, £20,000 and £10,000.
 
 **Who it is for.** UK limited companies incorporated within five years with revenue up to £1 million; a 60-second video; membership of the free NatWest community.
 
-**For us.** The only open prize round found.
+**For us.** The only open prize round found on 24 September 2026. It has closed since.
 
 **Next.** Closes 16 October 2026, 5pm; final 19 November.
 
@@ -763,8 +763,8 @@ Mentoring and visa help.
 Chosen for who is in the room rather than for the size of the prize. The lead decides; the register’s status column changes when something is sent.
 
 - **The Sovereign AI procurement challenge.** Its text describes the product, and it would make government the first customer.
-- **BSides London and OWASP London.** A talk on the method, not the product, in front of the people who run agents.
-- **IAPP AI Governance Global.** The AI governance audience in London, with proposals closing first.
+- **OWASP London.** A talk on the method, not the product, in front of the people who run agents. BSides London 2026 is over.
+- **IAPP AI Governance Global.** The AI governance audience in London, in April 2027. Proposals closed on 27 September 2026.
 - **CYBERUK 2027.** A £1,500 pod, a pitch to the NCSC, and a theme of securing the AI era.
 - **Lloyd’s Lab and the FinTech Innovation Lab.** The two structured routes to underwriters. Both windows are yet to open, so the step is to ask when.
 - **The Institute of Risk Management and Airmic.** Risk managers sign acceptances; the IRM cyber group already ran a session on agentic AI risk.

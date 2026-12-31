@@ -818,7 +818,7 @@ function indexPage() {
     <div class="wrap">
       <div class="shead">
         <span class="tag">The cases</span>
-        <h2>${published.length} written so far, <span class="g">ours first.</span></h2>
+        <h2>${ours.length + open.length + vendors.length} listed here, <span class="g">ours first.</span></h2>
         <p>Our own product first, so the method is tested on us. Then open-source projects, OWASP&rsquo;s first, which anybody can deploy and nobody has to pay for, but which cost something to adopt and more to customise; each case says what. Cases about commercial products are drafted from their own documentation and sent to the company before they are listed.</p>
       </div>
       <p class="bc-h">Our own</p>

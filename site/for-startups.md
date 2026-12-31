@@ -20,7 +20,7 @@ A questionnaire asks whether an agent is restricted. The honest answer for most 
 
 ## One document per agent, not one per buyer.
 
-The behaviour policy is context-free: the same document wherever the agent runs, so it is written once and sent to every buyer who asks rather than rewritten per questionnaire. When a connector or a credential changes, the grant changes and the delta recomputes against both, pinned to the versions it was computed from.
+A behaviour policy is written for one agent in one deployment. So you can send the same one to every buyer who asks, until that deployment changes. When a connector or a credential changes, the grant changes and the delta recomputes against both, pinned to the versions it was computed from.
 
 Status, plainly: this is the part that exists and runs. What does not yet exist is a packaged buyer-facing export, and we are not going to describe it as though it does.
 

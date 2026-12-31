@@ -56,9 +56,9 @@ Do this in RAMM **→** satisfy a requirement in framework X.
 
 ## Each query is both an assurance check and a maturity probe.
 
-### Using RiskMandate raises your RAMM level.
+### How RiskMandate and RAMM belong together.
 
-RiskMandate is the graph-native acceptance workflow, so it produces exactly the owned, evidenced, interval-bound, appetite-linked, board-propagated acceptance nodes that the higher levels require. Adopting the product isn't a claim of maturity — it's a mechanism for it. RAMM is the standard the improvement is measured against.
+RiskMandate has published an approach to accepting a risk: with an owner, evidence and an end date. It is designed to give the records that the higher levels ask for, and it is not a running system. RAMM is a first draft of a model to measure how well an organisation does this.
 
 ## A first draft, to be refined into normative statements.
 

@@ -12,7 +12,7 @@ Source: https://riskmandate.ai/partners.html
 
 A large, well-funded field is solving the hard problem of seeing what agents do — their behaviour, their decisions, the control plane. RiskMandate doesn't compete there. We sit on top: the layer that turns those findings into owned, accepted business risk — which is what actually gets fixes funded.
 
-## We don't detect. We don't remediate. We make the business own the risk.
+## We don't detect. We help the business own the risk.
 
 Detection tells you what is happening. RiskMandate makes the business own it — and ownership is what drives the funding and energy to actually fix things.
 

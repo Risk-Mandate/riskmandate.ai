@@ -46,7 +46,7 @@ Nexus Mutual, a discretionary mutual, opened Smart Contract Cover in June 2019, 
 
 ### The courts, on whether a program is a product
 
-Product liability law “is geared to the tangible world” ([_Winter v. G.P. Putnam's Sons_](https://law.resource.org/pub/us/case/reporter/F2/938/938.F2d.1033.89-16308.html), 9th Cir. 1991). An algorithmic risk tool “is neither ‘tangible personal property’ nor remotely ‘analogous to’ it” ([_Rodgers v. Christie_](https://www2.ca3.uscourts.gov/opinarch/192616np.pdf), 3rd Cir. 2020). Then a chatbot app was “a product for the purposes of Plaintiff's claims” arising “from defects in the Character A.I. app rather than ideas or expressions within the app” ([_Garcia v. Character Technologies_](https://www.mcguirewoods.com/client-resources/alerts/2026/3/can-social-media-or-ai-be-a-defective-product/), M.D. Fla., 21 May 2025; settled January 2026). In the EU the question is closed by statute: [Directive (EU) 2024/2853](https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng) defines a product to include “software”, operating systems, applications and AI systems however supplied, and applies to products placed on the market from 9 December 2026. [The UK Law Commission is reviewing](https://www.osborneclarke.com/insights/uk-product-liability-law-commission-reviews-consumer-protection-act-1987) “whether software qualifies as a product when supplied in an intangible format”, consultation due October 2026.
+Product liability law “is geared to the tangible world” ([_Winter v. G.P. Putnam's Sons_](https://law.resource.org/pub/us/case/reporter/F2/938/938.F2d.1033.89-16308.html), 9th Cir. 1991). An algorithmic risk tool “is neither ‘tangible personal property’ nor remotely ‘analogous to’ it” ([_Rodgers v. Christie_](https://www2.ca3.uscourts.gov/opinarch/192616np.pdf), 3rd Cir. 2020). Then a chatbot app was “a product for the purposes of Plaintiff's claims” arising “from defects in the Character A.I. app rather than ideas or expressions within the app” ([_Garcia v. Character Technologies_](https://www.mcguirewoods.com/client-resources/alerts/2026/3/can-social-media-or-ai-be-a-defective-product/), M.D. Fla., 21 May 2025; settled January 2026). In the EU the question is closed by statute: [Directive (EU) 2024/2853](https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng) defines a product to include “software”, operating systems, applications and AI systems however supplied, and applies to products placed on the market from 9 December 2026. [The UK Law Commission has been reviewing](https://www.osborneclarke.com/insights/uk-product-liability-law-commission-reviews-consumer-protection-act-1987) “whether software qualifies as a product when supplied in an intangible format”. When we read it, a consultation was expected for October 2026.
 
 ### A warranty on an AI model, sold to the buyer
 
@@ -91,7 +91,7 @@ The same report lists what an underwriter must ask about the agentic system, bey
 | Least-privilege scoping of tools and data | The same capability through two paths is one row with two doors, so a connector's real reach is written down, not its label. [Sixteen template vaults](agent-behaviour-policy.html) show what that looks like for named shapes. |
 | Observability, logs, incident records | The behaviour policy lives in an encrypted vault with every version kept, a read key the underwriter can hold, and the evidence tier on every number. |
 
-So the honest answer to _can you insure an agent in its deployment_ is: yes, two carriers have started to, and the thing they price on is a description of that deployment which most businesses cannot yet produce. The first job is producing it.
+So the honest answer to _can you insure an agent in its deployment_ is: yes, it has started. One agent deployment was announced as insured in February 2026, after testing and a certification. The first job is a description of what the agent can do where it runs.
 
 ## Make agents insurable, starting from the bottom.
 
@@ -101,7 +101,7 @@ RiskMandate is not a carrier, a broker or an MGA, and does not sell or place cov
 
 the building block
 
-One agent, in one deployment: everything it can reach, what you authorised, the gap, and what stands in the way of each thing. [Sixteen template vaults](agent-behaviour-policy.html), free to read with their keys published; four levels at the store, from a downloaded pack to a professional's signature. And a prompt, `MAP-A-GRANT.md`, that lets the agent holding a credential measure its own grant, so the description can be created by anyone, not only by us.
+One agent, in one deployment: everything it can reach, what you authorised, the gap, and what stands in the way of each thing. [Sixteen template vaults](agent-behaviour-policy.html), free to read with their keys published; four ways in, from £500 to £20,000, and each one starts with a conversation. And a prompt, `MAP-A-GRANT.md`, that lets the agent holding a credential measure its own grant, so the description can be created by anyone, not only by us.
 
 ### Licence to Operate
 

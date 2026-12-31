@@ -120,7 +120,7 @@ function reviewerPage(p) {
     <p class="sub">${esc(p.one_line)}</p>
     <div class="cta-row">
       ${ph ? `<a class="btn btn-green" href="reviewers.html">Who actually runs it &rarr;</a>`
-           : `<a class="btn btn-green" href="${STORE}/d/t4/" target="_blank" rel="noopener">The offer, at the store &nearr;</a>`}
+           : `<a class="btn btn-green" href="mailto:agent@riskmandate.ai">Talk to us</a>`}
       <a class="btn btn-ghost" href="abp-reviewed.html">What the review is</a>
     </div>
   </div>
@@ -215,7 +215,7 @@ function indexPage() {
     <p class="sub">The reviewed level is somebody's time rather than a pipeline: two half-hour sessions with your team, a behaviour policy built from what they hear, and a sign-off file committed with their name and the date. This is who does it, what they have done, and where every line of that comes from.</p>
     <div class="cta-row">
       <a class="btn btn-green" href="abp-reviewed.html">What the review is &rarr;</a>
-      <a class="btn btn-ghost" href="${STORE}/d/t4/" target="_blank" rel="noopener">The offer, at the store &nearr;</a>
+      <a class="btn btn-ghost" href="mailto:agent@riskmandate.ai">Talk to us</a>
     </div>
   </div>
 </main>
@@ -253,7 +253,7 @@ function indexPage() {
         <li><strong>What does not:</strong> a biography we composed, a score, a ranking, a star rating, a queue position, or a claim about somebody else's work.</li>
         <li><strong>How somebody joins:</strong> they send the page they already publish, the sentence they want at the top in their own words, the languages they can run a session in, and their declaration of interests. We build the page, they correct it, and it goes up when they say so &mdash; which is what the placeholder entry on this list is for.</li>
       </ul>
-      <p class="src">This list is the source of truth for the person who does the work. <a href="reviewers.json">reviewers.json</a> publishes the same data as a manifest, so the store can build its chooser from it rather than keeping a second copy of a real person's biography. Generated from <code>site/reviewers/&lt;slug&gt;.json</code> by <code>scripts/site/build-reviewer-pages.mjs</code>.</p>
+      <p class="src">This list is the source of truth for the person who does the work. <a href="reviewers.json">reviewers.json</a> publishes the same data as a manifest, so the store can build its chooser from it rather than keeping a second copy of a real person's biography.</p>
     </div>
   </section>
 

@@ -36,7 +36,7 @@ No case can be computed until somebody has answered the questions truthfully abo
 
 The model is the RiskGraph Explorer’s, from one of our [live demos](demos.html), copied into this site with its provenance. It is small on purpose: sixteen questions, readable in one sitting, so an argument about a case is an argument about an answer, not about a formula. Nothing on these pages is a score, and no case is a statement that a product works; it is a statement of what changes in the register if it does what its documentation says.
 
-## 21 written so far, ours first.
+## 20 listed here, ours first.
 
 Our own product first, so the method is tested on us. Then open-source projects, OWASP’s first, which anybody can deploy and nobody has to pay for, but which cost something to adopt and more to customise; each case says what. Cases about commercial products are drafted from their own documentation and sent to the company before they are listed.
 
@@ -54,7 +54,7 @@ The patterns, as facts. Some stay inside OWASP with a company alongside: DefectD
 
 ## 14 categories, computed the same way.
 
-Twelve kinds of product that could sit around an agent, each computed against the typical deployment with its own questions answered as they would be without it. Every row is our reading of what the category does, not any vendor’s claim, and the change is conservative on purpose: where a category could move an answer to _partly_ or _fully_, the row says _partly_.
+Fourteen kinds of product that could sit around an agent, each computed against the typical deployment with its own questions answered as they would be without it. Every row is our reading of what the category does, not any vendor’s claim, and the change is conservative on purpose: where a category could move an answer to _partly_ or _fully_, the row says _partly_.
 
 Two patterns are worth reading off the table. Most categories retire one or two entries each, so the case for any single product is narrow and exact rather than broad, and a register gets small by combining them. And every category adds something: a service in the request path, a store of prompts, a credential with wide reach. The case is only honest with that column in it.
 
