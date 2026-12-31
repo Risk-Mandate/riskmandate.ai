@@ -9,6 +9,8 @@ they describe are not in this repository.
 
 Rendered at https://riskmandate.ai/versions.html · index at https://riskmandate.ai/versions/index.json
 
+- **v1.41.32** · 2026-12-31 — The site counts how its pages are used, and the privacy page says what, and how to stop it
+  Notes: https://riskmandate.ai/versions/1.41.32.md · Source: `git:v1.41.32`
 - **v1.41.31** · 2026-12-31 — See what is inside a picture, in your browser
   Notes: https://riskmandate.ai/versions/1.41.31.md · Source: `git:v1.41.31`
 - **v1.41.30** · 2026-12-31 — Just a chat, version 8: once is one question and one result

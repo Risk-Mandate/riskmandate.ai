@@ -23,6 +23,7 @@
 import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
 import { dirname, join, resolve }                               from 'node:path';
 import { fileURLToPath }                                        from 'node:url';
+import { withCount } from './count.mjs';
 import { loadModel, compute }                                   from './business-case/engine.mjs';
 
 const ROOT  = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
@@ -1056,7 +1057,8 @@ const outputs = { 'business-cases.html': indexPage() };
 for (const c of cases) outputs[`business-case-${c.slug}.html`] = casePage(c);
 if (GRAPH) outputs['owasp-graph.html'] = owaspPage();
 const stale = [];
-for (const [file, want] of Object.entries(outputs)) {
+for (const [file, made] of Object.entries(outputs)) {
+  const want = withCount(file, made);   // the counter, or no counter on the pages that must not have it
   const path = join(SITE, file);
   const have = existsSync(path) ? readFileSync(path, 'utf8') : null;
   if (have === want) continue;

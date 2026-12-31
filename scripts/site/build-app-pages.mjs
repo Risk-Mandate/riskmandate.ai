@@ -27,8 +27,8 @@ function body(a) {
     <h1>${esc(a.sentences[FIRST].split('. ')[0])}. <span>${esc(a.sentences[FIRST].split('. ').slice(1).join('. '))}</span></h1>
   </div>
   <div class="ap-pic">
-    <button type="button" class="ap-im" id="picture" data-src="${img}"><img src="/assets/just-a-chat/${slug}-top.webp" width="960" height="639" alt="Copy the picture Just a chat, for ${n}"><span class="ap-tip" id="tip">Click to copy</span></button>
-    <p class="ap-small">You see the top. The whole picture is copied. <a href="${img}" download>Save the file</a></p>
+    <button type="button" class="ap-im" id="picture" data-event="policy.taken" data-value="chat-${slug}" data-src="${img}"><img src="/assets/just-a-chat/${slug}-top.webp" width="960" height="639" alt="Copy the picture Just a chat, for ${n}"><span class="ap-tip" id="tip">Click to copy</span></button>
+    <p class="ap-small">You see the top. The whole picture is copied. <a href="${img}" download data-event="policy.taken" data-value="chat-${slug}">Save the file</a></p>
   </div>
   <div class="ap-do">
     <h2>Paste it in a new chat, and say</h2>
@@ -97,6 +97,7 @@ for (const a of apps) {
   const png = readFileSync(join(SITE, 'assets/just-a-chat', a.picture.file)), name = a.file.replace('.html', '');
   if (createHash('sha256').update(png).digest('hex') !== a.picture.sha256) fail(`${a.picture.file} is not the picture that its data names`);
   for (const f of [`${name}-top.webp`, `${name}-share.jpg`]) if (!existsSync(join(SITE, 'assets/just-a-chat', f))) fail(`${f} is missing`);
+  for (const c of [a.colour, a.pale]) if (!/^#[0-9a-f]{6}$/i.test(c)) fail(`${a.file}: ${c} is not a colour`);
   for (const x of [...a.best, a.stays]) if (x.quote && !/^https:\/\//.test(x.page)) fail(`${a.file}: a quote without its page`);
   const p = join(SITE, a.file), want = cut(a), have = existsSync(p) ? readFileSync(p, 'utf8') : null;
   if (have !== want) { stale.push(a.file); if (!CHECK) writeFileSync(p, want); }

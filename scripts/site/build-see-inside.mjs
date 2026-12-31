@@ -32,7 +32,7 @@ const BODY = `<main class="sx"><div class="wrap">
   </div>
 </div></main>`;
 
-const donor = readFileSync(join(SITE, 'pricing.html'), 'utf8'), abs = (html) => html.replace(/\b(href|src)="(?!(?:https?:|mailto:|data:|#|\/))([^"]+)"/g, '$1="/$2"');
+const donor = readFileSync(join(SITE, 'pricing.html'), 'utf8').replace(/<!-- count -->[\s\S]*?<!-- \/count -->\n?/g, ''), abs = (html) => html.replace(/\b(href|src)="(?!(?:https?:|mailto:|data:|#|\/))([^"]+)"/g, '$1="/$2"');
 function page() {
   let head = donor.slice(0, donor.indexOf('<body'));
   const put = (re, to) => { if (!re.test(head)) fail(`the head of pricing.html has no ${re}`); head = head.replace(re, to); };

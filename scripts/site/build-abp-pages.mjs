@@ -19,6 +19,7 @@ import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { dirname, join, resolve }                                 from 'node:path';
 import { fileURLToPath }                                          from 'node:url';
+import { withCount }                                              from './count.mjs';
 
 const ROOT  = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const SITE  = join(ROOT, 'site');
@@ -466,7 +467,8 @@ for (const v of built) {
 }
 
 let stale = [];
-for (const [file, html] of Object.entries(outputs)) {
+for (const [file, made] of Object.entries(outputs)) {
+  const html = withCount(file, made);   // the counter, or no counter on the pages that must not have it
   const p = join(SITE, file);
   if (CHECK) { if (!existsSync(p) || readFileSync(p, 'utf8') !== html) stale.push(file); continue; }
   writeFileSync(p, html);

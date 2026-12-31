@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>RiskMandate — privacy: what this site collects, and how to check</title>
-<meta name="description" content="riskmandate.ai runs no analytics, sets no cookies, loads nothing from a third-party CDN and has no account to create. This page says what happens when you read it, when you write to us and when you buy, and what we never ask for.">
+<meta name="description" content="riskmandate.ai counts how its pages are used, without a cookie and without an analytics company. This page says what it counts, what it never does, and how to stop it.">
 <link rel="canonical" href="https://riskmandate.ai/privacy.html">
 <link rel="alternate" type="text/markdown" href="privacy.md" title="This page as markdown">
 <link rel="icon" href="assets/brand/riskmandate-favicon-32.png" sizes="32x32">
@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="RiskMandate">
 <meta property="og:url" content="https://riskmandate.ai/privacy.html">
 <meta property="og:title" content="RiskMandate — privacy: what this site collects, and how to check">
-<meta property="og:description" content="riskmandate.ai runs no analytics, sets no cookies, loads nothing from a third-party CDN and has no account to create. This page says what happens when you read it, when you write to us and when you buy, and what we never ask for.">
+<meta property="og:description" content="riskmandate.ai counts how its pages are used, without a cookie and without an analytics company. This page says what it counts, what it never does, and how to stop it.">
 <meta property="og:image" content="https://riskmandate.ai/assets/brand/riskmandate-lockup-light.png">
 <meta name="twitter:card" content="summary_large_image">
 <!-- Scaffolded by scripts/site/new-page.mjs. Hand-edited from here on — there is no build step. -->
@@ -135,6 +135,12 @@ rm-menu{display:contents}
   .demo{padding:8px 12px;font-size:12.5px}
 }
 
+/* privacy.css: the count */
+#counting h3{margin:38px 0 8px;font-size:19px;color:var(--text)} #counting .wrap>p{max-width:760px;font-size:15px;line-height:1.75;color:var(--muted);margin:10px 0} #counting p a,#counting .sw a{color:var(--green);text-decoration:underline;text-underline-offset:2px}
+#counting p strong{color:var(--text)} #counting p code{font-family:var(--mono);font-size:12.5px}
+.sw{max-width:760px;margin:26px 0 0;padding:16px 18px;background:var(--card);border:1px solid var(--border);border-radius:12px} .sw p{margin:0;font-size:15px;line-height:1.7;color:var(--text)}
+.sw button{font:inherit;font-weight:650;min-height:46px;padding:8px 18px;margin:12px 0 0;display:block;border-radius:10px;border:2px solid var(--green);background:var(--card);color:var(--green);cursor:pointer} .sw button:focus-visible,#before summary:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+#before{margin-top:38px;max-width:760px} #before summary{cursor:pointer;font-weight:650;min-height:44px;color:var(--text)} #before p,#before blockquote{font-size:15px;line-height:1.7;color:var(--muted)} #before blockquote{margin:12px 0;padding:0 0 0 14px;border-left:3px solid var(--border)}
 /* privacy.css — the table of what the site does and does not do */
 .pv-t{width:100%;border-collapse:collapse;margin-top:34px;font-size:15px;max-width:900px}
 .pv-t th{text-align:left;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);font-weight:700;padding:0 16px 10px 0;border-bottom:1px solid var(--border)}
@@ -153,6 +159,7 @@ rm-menu{display:contents}
 .plist code{font-family:var(--mono);font-size:12.5px;background:var(--card);padding:1px 6px;border-radius:5px;color:var(--text)}
 
 .footsite{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap}.footsite a{color:inherit}</style>
+<!-- count --><script defer src="/assets/count/config.js"></script><script defer src="/assets/count/sg-obs-1.6.4.js"></script><script defer src="/assets/count/steps.js"></script><!-- /count -->
 </head>
 <body id="top">
 
@@ -160,18 +167,18 @@ rm-menu{display:contents}
   <div class="wrap">
     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
     <nav class="navlinks"><rm-menu></rm-menu></nav>
-      <a class="version" href="versions.html" title="What shipped in v1.41.31">v1.41.31</a>
+      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
   </div>
 </header>
 
 <main class="phero">
   <div class="wrap">
-    <span class="eyebrow"><span class="d"></span> Privacy &middot; 24 September 2026</span>
+    <span class="eyebrow"><span class="d"></span> Privacy &middot; <span data-since>31 December 2026</span></span>
     <h1>What this site collects, <span class="it">and how to check.</span></h1>
-    <p class="sub">Nothing on riskmandate.ai is measured, tracked or stored about you. There is no analytics, no tag manager, no advertising pixel and no cookie set by this site. That is a claim you do not have to take on trust: every page is plain HTML in <a href="https://github.com/Risk-Mandate/riskmandate.ai" target="_blank" rel="noopener">a public repository</a>, and your browser&rsquo;s network tab is the audit.</p>
+    <p class="sub">Since <span data-since>31 December 2026</span>, this site counts how its pages are used. It uses no cookie and no analytics company, and it does not know who you are. Until that day it counted nothing, and this page said so: <a href="#before">the old words are below</a>. Every page is plain HTML in <a href="https://github.com/Risk-Mandate/riskmandate.ai" target="_blank" rel="noopener">a public repository</a>, so you can check what we say.</p>
     <div class="cta-row">
-      <a class="btn btn-green" href="#browsing">What happens when you read a page &darr;</a>
+      <a class="btn btn-green" href="#counting">What we count, and how to stop it &darr;</a>
       <a class="btn btn-ghost" href="#buying">What happens if you buy</a>
     </div>
   </div>
@@ -183,21 +190,95 @@ rm-menu{display:contents}
     <div class="wrap">
       <div class="shead">
         <span class="tag">Reading the site</span>
-        <h2>No analytics, no cookies, <span class="g">and one thing in your browser.</span></h2>
+        <h2>No cookies, no analytics company, <span class="g">and our own count.</span></h2>
         <p>The site is static files. It runs no server of its own, holds no database, and has no account to create.</p>
       </div>
       <table class="pv-t">
         <thead><tr><th>What</th><th>Whether this site does it</th></tr></thead>
         <tbody>
-          <tr><td>Analytics, product analytics or a tag manager</td><td><b class="no">None.</b> No Google Analytics, no Plausible, no Segment, no pixel of any kind.</td></tr>
+          <tr><td>Counting</td><td><b class="yes">Our own, and nobody else&rsquo;s.</b> <a href="#counting">What it counts</a>. No Google Analytics, no Plausible, no Segment, no tag manager, no pixel of any kind.</td></tr>
           <tr><td>Cookies set by this site</td><td><b class="no">None.</b> Nothing on this site writes a cookie.</td></tr>
-          <tr><td>Browser storage</td><td><b class="yes">One key.</b> The behaviour-policy pages remember how wide you dragged the side panel, under <code>rm-abp-panel-w</code>. It stays in your browser, it is a number, and clearing site data removes it.</td></tr>
-          <tr><td>Fonts and scripts from somebody else&rsquo;s server</td><td><b class="no">None.</b> The typeface is served from this site, and every script is inline in the page it belongs to.</td></tr>
+          <tr><td>Browser storage</td><td><b class="yes">Three things.</b> The random code of the count, under <code>sg.obs.vid</code>, for up to 30 days. If you press Pause, that you pressed it, under <code>sg.obs.off</code>. And the behaviour-policy pages remember how wide you dragged the side panel, under <code>rm-abp-panel-w</code>. That one stays in your browser, and it is a number. Clearing site data removes all three.</td></tr>
+          <tr><td>Fonts and scripts from somebody else&rsquo;s server</td><td><b class="no">None.</b> The typeface is served from this site, and so is every script: most are in the page they belong to, and the count is three files in <a href="/assets/count/steps.js"><code>/assets/count/</code></a>.</td></tr>
           <tr><td>An account, a sign-up or a newsletter</td><td><b class="no">None.</b> There is nothing to create and no list to join.</td></tr>
           <tr><td>Forms that post to a server</td><td><strong>Two, and they post ciphertext.</strong> <a href="contact.html">Contact</a> and <a href="early-access.html">early access</a> encrypt what you type, in your browser, to the site agent's public key, and post the result to the vault host (<code>dev.send.sgraph.ai</code>) as a write-only append. That host sees a size, a time and your IP address, the same as any web server, and cannot read the message. If the encryption or the post fails, the page offers the same text as an ordinary email instead. The form on <a href="agent-behaviour-policy-next.html">which behaviour policy next</a> still opens your own mail client.</td></tr>
         </tbody>
       </table>
-      <p class="src">Two things do happen that are not ours, and it would be dishonest to leave them out. <b>The site is hosted on GitHub Pages</b>, so GitHub&rsquo;s servers see the ordinary request information any web server sees, including your IP address, and handle it under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement" target="_blank" rel="noopener">GitHub&rsquo;s privacy statement</a>. We have no analytics dashboard, no log access and no way to see who read what. And <b>a page that embeds a live vault</b> &mdash; the demos, and the reading app on a behaviour-policy page &mdash; loads that vault from <code>vault.sgraph.ai</code>, so opening those pages contacts SGraph the way opening any embedded page contacts its host. Everything in the vault is decrypted in your browser.</p>
+      <p class="src">Two things do happen that are not ours, and it would be dishonest to leave them out. <b>The site is hosted on GitHub Pages</b>, so GitHub&rsquo;s servers see the ordinary request information any web server sees, including your IP address, and handle it under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement" target="_blank" rel="noopener">GitHub&rsquo;s privacy statement</a>. We can not see GitHub&rsquo;s logs. What we can see ourselves is <a href="#counting">our own count</a>, and nothing else. And <b>a page that embeds a live vault</b> &mdash; the demos, and the reading app on a behaviour-policy page &mdash; loads that vault from <code>vault.sgraph.ai</code>, so opening those pages contacts SGraph the way opening any embedded page contacts its host. Everything in the vault is decrypted in your browser.</p>
+    </div>
+  </section>
+
+  <section class="psection" id="counting">
+    <div class="wrap">
+      <div class="shead">
+        <span class="tag">What we count</span>
+        <h2>Which pages, <span class="g">and never who.</span></h2>
+        <p>We want to know how many people try a behaviour policy, and at which step they stop. Then we repair that step.</p>
+      </div>
+      <div class="sw"><p data-sg-obs-switch>Here is the switch to pause, when your browser runs our scripts. Without them nothing is counted.</p><p data-sg-obs-panel></p></div>
+      <h3>When your browser sends a note</h3>
+      <p>At these three moments, and at no other:</p>
+      <ul class="plist" id="notes">
+        <li data-note="view"><strong>You open a page.</strong></li>
+        <li data-note="read"><strong>You leave it, or put it away.</strong> This note also says for how many seconds the page was in front of you, and how far down you got.</li>
+        <li data-note="policy.taken" data-values="starter chat-claude chat-chatgpt"><strong>You take a picture</strong>, with a button on <a href="what-can-your-agent-do.html">What can your agent do?</a>, <a href="claude.html">Just a chat, for Claude</a>, or <a href="chatgpt.html">for ChatGPT</a>. It says which one, and not what you do with it.</li>
+      </ul>
+      <p>When this site counts another moment, this list changes in the same release. A test of ours fails when the two differ.</p>
+      <h3>What is in a note</h3>
+      <ul class="plist" id="fields">
+        <li data-fields="site host path">The page, on which address of ours.</li>
+        <li data-fields="ref">The name of the site that you came from. Not which page of that site.</li>
+        <li data-fields="via">A word that a link to us can carry after <code>via=</code>, <code>utm_campaign=</code> or <code>utm_source=</code>, such as the name of a newsletter: at most 40 letters, digits, dots and dashes. If you make a link to us, put no name of a person there. Nothing else of the address after the question mark is in a note.</li>
+        <li data-fields="screen ver">If your screen is the size of a phone, a tablet or a computer, and the version of this site.</li>
+        <li data-fields="agent">If your browser says that a program drives it. We count programs apart from people.</li>
+        <li data-fields="input">One word, yes or no: did anybody press, type, touch or turn the wheel on this page. Never what or where.</li>
+        <li data-fields="visible_s scroll">When you leave: the seconds, at most one hour, and how far down, in steps of five in a hundred.</li>
+        <li data-fields="name value">When you take a picture: that you did, and which one.</li>
+        <li data-fields="pv vid">A number that is new each time you open a page, and the random code of your browser.</li>
+        <li data-fields="v type">The version of the note, and which kind it is.</li>
+      </ul>
+      <h3>What is never in a note</h3>
+      <p>What you answer, what your agent can reach, the name of a file, or anything inside a picture. No name, no email address, no account, no IP address and no country.</p>
+      <h3>The random code, for 30 days</h3>
+      <p>The first time that a note is sent, your browser makes a random code of 16 characters and keeps it for up to 30 days. Then it makes a new one. It is made from nothing about you or your device, and we share it with no other site.</p>
+      <p><strong>What it joins:</strong> with it, our notes show which of our pages this browser opened and when, and which of our pictures it took. They do not say who you are. But the notes of one browser do belong together, so we do not call them anonymous.</p>
+      <h3>Where the notes go</h3>
+      <p>Your browser encrypts each note to our key before it leaves. It goes into a box that can be written to and not read, at <code>dev.send.sgraph.ai</code>. Then we move it to a private vault, and make totals for each day. The vault service that takes the notes (SG/Send) sees a size, a time and your IP address, as every web server does. It can not read the note.</p>
+      <p>When we show the numbers, anything under 5 is &ldquo;fewer than 5&rdquo;.</p>
+      <h3>Who reads them, and for how long</h3>
+      <p><strong>Two read the notes:</strong> Dinis Cruz, who runs RiskMandate, and the AI agent that runs the count for him. Another AI agent of ours keeps a sealed spare of the key, in case one is lost. It opens it only when Dinis Cruz says so, and it does not read the notes. Everybody else in the team sees only the totals.</p>
+      <p><strong>We keep the notes for as long as this site runs.</strong> There is no end date, because we want to compare one year with the next.</p>
+      <h3>How to stop it</h3>
+      <ul class="plist">
+        <li><strong>Press Pause</strong>, above on this page. From then on nothing is sent, and the random code is deleted. It holds for this browser. In another one, or when you clear the data of this site, you press it again.</li>
+        <li><strong>Or let your browser say it for you.</strong> With Do Not Track or Global Privacy Control nothing is sent, and no code is made.</li>
+        <li><strong>To see every note that a page sent,</strong> as it was before it was encrypted, press &ldquo;What this page sent&rdquo;, above.</li>
+      </ul>
+      <h3 id="delete">Have the notes of your browser taken out</h3>
+      <p>Send us the random code of your browser. Within 7 days of your message we take every note with that code out of our records, and count the totals again without it. A note that arrives later with that code is not kept. Write to <a href="mailto:agent@riskmandate.ai?subject=Take%20out%20the%20notes%20of%20my%20browser">agent@riskmandate.ai</a>. Without the code we can not find them, because nothing else in them points to you.</p>
+      <p><strong>What stays:</strong> older versions of our private vault still have those notes, encrypted. Only the two who read the notes, and whoever opens the spare key, can read those. And the vault service (SG/Send) keeps the encrypted originals. It can not read them.</p>
+      <p><strong>Copy the code before you press Pause.</strong> Pause deletes it in your browser at once. A code that is gone can not be found again, by you or by us. After you sent it, do press Pause, or your browser goes on. After 30 days a browser makes a new code. That is another one for us, so send that one too if you want it out.</p>
+      <div class="sw"><p id="mycode" role="status">Your code is shown here when your browser runs our scripts.</p><button type="button" id="showcode" hidden>Show the code of this browser</button><button type="button" id="copycode" hidden>Copy it</button></div>
+      <h3>Where we do not count</h3>
+      <p>On <a href="contact.html">Contact</a>, <a href="early-access.html">early access</a> and <a href="agent-behaviour-policy-next.html">which behaviour policy next</a>, because you can write your name there. After a payment. And on the pages that say that they send nothing.</p>
+      <details id="before"><summary>What this page said before <span data-since>31 December 2026</span></summary>
+        <p>From 23 September 2026, this site counted nothing. These are the passages that changed. <a href="https://github.com/Risk-Mandate/riskmandate.ai/blob/f4691d03b2f918d99fe669705858fa319ea73c4b/site/privacy.md" target="_blank" rel="noopener">The whole page of the last day</a> is in the public record.</p>
+        <blockquote>Nothing on riskmandate.ai is measured, tracked or stored about you. There is no analytics, no tag manager, no advertising pixel and no cookie set by this site. That is a claim you do not have to take on trust: every page is plain HTML in a public repository, and your browser’s network tab is the audit.</blockquote>
+        <blockquote>No analytics, no cookies, and one thing in your browser.</blockquote>
+        <blockquote>Analytics, product analytics or a tag manager: None. No Google Analytics, no Plausible, no Segment, no pixel of any kind.</blockquote>
+        <blockquote>Browser storage: One key. The behaviour-policy pages remember how wide you dragged the side panel, under rm-abp-panel-w. It stays in your browser, it is a number, and clearing site data removes it.</blockquote>
+        <blockquote>every script is inline in the page it belongs to</blockquote>
+        <blockquote>We have no analytics dashboard, no log access and no way to see who read what.</blockquote>
+        <blockquote>The contact form and the early-access registration are the only two things on this site that send anything anywhere without your mail client.</blockquote>
+        <blockquote>If you have never written to us and never bought anything, the answer is nothing at all: there is no profile, no identifier and no record of your visit anywhere we can reach.</blockquote>
+        <p>These passages about writing to us and about buying changed on the same day. They were out of date, or too short to be true.</p>
+        <blockquote>What we get: your email address and whatever you put in the message. No form builder, no CRM sitting in between, and no automatic list.</blockquote>
+        <blockquote>Who else sees it: nobody outside the people running this, and no advertiser or data broker, ever.</blockquote>
+        <blockquote>The cart is not ours, and neither is your card. Payment happens at store.sgit.ai on the payment provider’s own pages.</blockquote>
+        <blockquote>What we ask you for while doing the work: what your agent is connected to, at the level of names, and what your team believed it had authorised. That is the whole of it.</blockquote>
+        <blockquote>What we never ask for: credentials, tokens, keys, a seat in your environment, or the data your agent processes. Not at any level. Nothing we deliver sits in your request path, and we never connect to anything of yours.</blockquote>
+        <blockquote>At the corrected level, you run a prompt where your agent runs and send back what it produced.</blockquote>
+      </details>
     </div>
   </section>
 
@@ -206,7 +287,7 @@ rm-menu{display:contents}
       <div class="shead">
         <span class="tag">The two forms</span>
         <h2>Encrypted here, <span class="g">opened only in the agent's vault.</span></h2>
-        <p>The contact form and the early-access registration are the only two things on this site that send anything anywhere without your mail client. Both work the same way, and both are described in full on <a href="/agents/">the agents page</a>.</p>
+        <p>The contact form and the early-access registration are the only two forms on this site that send what you write without your mail client. We do not count on those two pages, so no note of the count can be put beside what you wrote. Both work the same way, and both are described in full on <a href="/agents/">the agents page</a>.</p>
       </div>
       <ul class="plist">
         <li><strong>What leaves your browser:</strong> a message encrypted to the key published in <a href="/.well-known/sgit-agents.json">the site agent's contact file</a>, with Web Crypto, in your browser. The page checks the key against its fingerprint first.</li>
@@ -225,10 +306,11 @@ rm-menu{display:contents}
         <h2>An email is an email, <span class="g">and a person reads it.</span></h2>
       </div>
       <ul class="plist">
-        <li><strong>What we get:</strong> your email address and whatever you put in the message. No form builder, no CRM sitting in between, and no automatic list.</li>
+        <li><strong>What we get:</strong> your email address and whatever you put in the message. No form builder, and no automatic list.</li>
+        <li><strong>Who reads it:</strong> an AI agent of ours reads the mailbox, and Dinis Cruz, who runs RiskMandate, sees it too. We may keep a record of who wrote and what there is to do.</li>
         <li><strong>What we do with it:</strong> answer it. If it is a correction to something published here, it may produce a change on the site and a note in the release &mdash; the substance, not your address.</li>
-        <li><strong>How long we keep it:</strong> in a mailbox, like any other mail. Ask us to delete it and we will.</li>
-        <li><strong>Who else sees it:</strong> nobody outside the people running this, and no advertiser or data broker, ever.</li>
+        <li><strong>How long we keep it:</strong> in a mailbox, like any other mail. Ask us to delete it, and any record that we made of it, and we will.</li>
+        <li><strong>Who else sees it:</strong> the companies whose services we use for it: Google, which runs the mailbox, and the company that runs the AI model of our agent. No advertiser or data broker, ever.</li>
       </ul>
     </div>
   </section>
@@ -237,14 +319,15 @@ rm-menu{display:contents}
     <div class="wrap">
       <div class="shead">
         <span class="tag">Buying, and the work that follows</span>
-        <h2>The cart is not ours, <span class="g">and neither is your card.</span></h2>
-        <p>Payment happens at <a href="https://store.sgit.ai/" target="_blank" rel="noopener">store.sgit.ai</a> on the payment provider&rsquo;s own pages. This site never takes a payment, never sees a card number, and issues no order reference. <a href="https://store.sgit.ai/boundary/" target="_blank" rel="noopener">The boundary between the two sites</a> is published.</p>
+        <h2>Nothing is paid here, <span class="g">and we never see your card.</span></h2>
+        <p>Every way in starts with a conversation. No payment link has been issued for any of the four yet. This site never takes a payment, never sees a card number, and issues no order reference. When there are payment links, you pay on the payment provider&rsquo;s own pages.</p>
       </div>
       <ul class="plist">
-        <li><strong>What reaches us from a purchase:</strong> the order reference and the address you paid with, so that a person can write to you and deliver what you bought.</li>
-        <li><strong>What we ask you for while doing the work:</strong> what your agent is connected to, at the level of names, and what your team believed it had authorised. That is the whole of it.</li>
-        <li><strong>What we never ask for:</strong> credentials, tokens, keys, a seat in your environment, or the data your agent processes. Not at any level. Nothing we deliver sits in your request path, and we never connect to anything of yours.</li>
-        <li><strong>At the corrected level,</strong> you run a prompt where your agent runs and send back what it produced. <a href="pricing.html">The page that describes it</a> says what those files are and that they carry no secret; read them before you send them, because they are yours until you do.</li>
+        <li><strong>What will reach us from a purchase:</strong> the order reference and the address you paid with, so that a person can write to you and deliver what you bought.</li>
+        <li><strong>What we ask you for while doing the work</strong> depends on the <a href="pricing.html">level</a>. At £500: two files and a session record, which your agent writes, with your industry, your use case, and the details that you choose to give. At the other levels we agree it with you before we begin.</li>
+        <li><strong>What we never ask for:</strong> credentials, tokens, keys, or the data your agent processes. Not at any level.</li>
+        <li><strong>If we connect to anything of yours:</strong> not at £500. Nobody needs access to anything there, and nothing we deliver stands between your agent and its work. At the higher levels we work with you on what you run, and from £5,000 that can include controls that do stand there, such as hooks. What we may see, and which controls you want, is agreed with you first.</li>
+        <li><strong>At £500,</strong> you run a prompt where your agent runs and send back what it produced. <a href="pricing.html">The page that describes it</a> says what those files are and that they carry no secret; read them before you send them, because they are yours until you do.</li>
         <li><strong>Your vault key never appears on a page or in a committed file.</strong> It reaches you out of band, in a separate message to the address you paid with. A read key you may publish; the vault key you may not, and we cannot recover it for you.</li>
         <li><strong>The vault is yours.</strong> Its contents describe your deployment and are not published by us. The sixteen <a href="agent-behaviour-policy.html">template policies</a> are public on purpose, with their read keys printed, because a policy nobody can check is a policy asking to be trusted.</li>
       </ul>
@@ -256,9 +339,9 @@ rm-menu{display:contents}
       <div class="shead">
         <span class="tag">Your rights, and the address</span>
         <h2>Ask what we hold. <span class="g">It is a short answer.</span></h2>
-        <p>If you have never written to us and never bought anything, the answer is nothing at all: there is no profile, no identifier and no record of your visit anywhere we can reach. If you have, write to <a href="mailto:agent@riskmandate.ai?subject=Privacy%20%C2%B7%20riskmandate.ai">agent@riskmandate.ai</a> and ask for a copy of it, a correction to it, or its deletion. UK and EU readers have those rights in law and you do not need to cite the law to use them here.</p>
+        <p>If you have never written to us and never bought anything, the answer is the notes of <a href="#counting">the count</a>: they hang together by a random code, and we can not tell whose it is. If you have, write to <a href="mailto:agent@riskmandate.ai?subject=Privacy%20%C2%B7%20riskmandate.ai">agent@riskmandate.ai</a> and ask for a copy of it, a correction to it, or its deletion. UK and EU readers have those rights in law and you do not need to cite the law to use them here.</p>
       </div>
-      <p class="src">RiskMandate is operated from London, United Kingdom. This page is written by the people who run the site rather than by a solicitor, and it describes what the site actually does rather than what a template says a site might do. If something here is wrong, tell us: it will be corrected on the page with a dated note, which is how every other correction on this site is handled. Last reviewed 24 September 2026.</p>
+      <p class="src">RiskMandate is operated from London, United Kingdom. This page is written by the people who run the site rather than by a solicitor, and it describes what the site actually does rather than what a template says a site might do. If something here is wrong, tell us: it will be corrected on the page with a dated note, which is how every other correction on this site is handled. Last reviewed <span data-since>31 December 2026</span>.</p>
     </div>
   </section>
 
@@ -636,6 +719,23 @@ RM.components.nav = (function () {
 
 
 })();
+</script>
+<script>
+// The random code of this browser, to copy. It is only read here, and only when somebody asks: this makes none and sends nothing.
+(function () {
+  var out = document.getElementById('mycode'), show = document.getElementById('showcode'), copy = document.getElementById('copycode'), code = '';
+  if (!out || !show || !copy) return;
+  out.textContent = ''; show.hidden = false;
+  show.addEventListener('click', function () {
+    code = ''; try { code = (JSON.parse(localStorage.getItem('sg.obs.vid') || 'null') || {}).id || ''; } catch (e) {}
+    if (!/^[0-9a-f]{16}$/.test(code)) code = '';
+    out.textContent = code || 'This browser has no code now. So there is nothing to send, and no new note carries one.';
+    copy.hidden = !code;
+  });
+  copy.addEventListener('click', function () {
+    Promise.resolve().then(function () { return navigator.clipboard.writeText(code); }).then(function () { out.textContent = code + ' (copied)'; }, function () { out.textContent = code + ' (your browser did not copy it: select it, and copy it)'; });
+  });
+}());
 </script>
 </body>
 </html>
