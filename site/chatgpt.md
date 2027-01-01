@@ -76,6 +76,7 @@ What did you think that you got, and where did you stop? **Everybody can read th
 
 - [Do you know what your agent can do?](/what-can-your-agent-do.html) A second picture: ChatGPT asks you what you want, one thing at a time. This takes a while.
 - [Just a chat, for Claude](/claude.html)
+- [Claude Code or Codex?](/coding.html) One line to type, and no picture
 - [All our pictures](/pictures.html), in one place
 
 Free to use and to change: CC BY 4.0. Not made by, and not checked by, OpenAI. The names of products belong to their owners.

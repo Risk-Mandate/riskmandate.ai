@@ -4,7 +4,7 @@
 
 Carriers are filing to exclude AI from cover, and the way back is evidence an underwriter will accept. RiskMandate measures what your agents can actually reach, evidences the controls that contain them, prices the exposure, and produces that record. Underneath the insurance framing is a risk model: a grant is what a credential technically permits, a mandate is what the holder is authorised and expected to do, and the gap between them is exposure nobody ever accepted. A deployed agent already has access, so a real risk cannot be denied — only accepted, by a named owner, for an interval, with an expiry that brings the decision back. RiskMandate is read-only and never in the request path: it defines the mandate and measures the gap; it does not enforce it. It is built on SG/Vault — zero-knowledge, PKI, provenance, no database — so you hold the keys.
 
-Site version v1.41.40. The version record is at https://riskmandate.ai/versions.html and its
+Site version v1.41.41. The version record is at https://riskmandate.ai/versions.html and its
 index at https://riskmandate.ai/versions/index.json.
 
 ## Core concepts
@@ -131,6 +131,7 @@ library, the scenarios — is in the page, not the twin.
 - [See what is inside a picture. RiskMandate](https://riskmandate.ai/see-inside.html) · [md](https://riskmandate.ai/see-inside.md): A saved picture can carry files that you do not see. Look at them here before you give it to an agent. It is read in your browser, and sent nowhere.
 - [Pick a picture, and give it to your AI. RiskMandate](https://riskmandate.ai/pictures.html) · [md](https://riskmandate.ai/pictures.md): Our pictures, in one place. Copy one, paste it in a new chat, and your AI asks what you want it to do, and what not.
 - [Just a chat, for Claude. RiskMandate](https://riskmandate.ai/claude.html) · [md](https://riskmandate.ai/claude.md): One picture for a new chat. It asks Claude to read, think and answer, and to leave the web, your mail and your files alone until you say so.
+- [Just talking with a coding agent? RiskMandate](https://riskmandate.ai/coding.html) · [md](https://riskmandate.ai/coding.md): The one line to type in Claude Code or Codex when you only want to talk, with the words of the makers, and what stays open.
 - [Just a chat, for ChatGPT. RiskMandate](https://riskmandate.ai/chatgpt.html) · [md](https://riskmandate.ai/chatgpt.md): One picture for a new chat. It asks ChatGPT to read, think and answer, and to leave the web, your mail and your files alone until you say so.
 - [Do you know what your agent can do? RiskMandate](https://riskmandate.ai/what-can-your-agent-do.html) · [md](https://riskmandate.ai/what-can-your-agent-do.md): Give one picture to the agent that you already use, and it interviews you: what it can reach, and what you want it to do. It takes a while. Free, with no account. A beta.
 - [RiskMandate — Partners](https://riskmandate.ai/partners.html) · [md](https://riskmandate.ai/partners.md): RiskMandate is the risk-acceptance and accountability layer for the agent-detection ecosystem. We complement detection and remediation — we don't compete with them.

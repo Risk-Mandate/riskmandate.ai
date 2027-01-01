@@ -64,7 +64,7 @@ function body(a) {
   <p>What did you think that you got, and where did you stop? <b>Everybody can read that page.</b> So leave out names, mail addresses, pictures of your account, and the second card.</p>
   <p><a class="ap-b" href="${FEEDBACK}" target="_blank" rel="noopener">Tell us on GitHub</a></p>
   <h2 class="ap-h">Then what next?</h2>
-  <ul class="ap-next"><li><a href="/what-can-your-agent-do.html">Do you know what your agent can do?</a> A second picture: ${n} asks you what you want, one thing at a time. This takes a while.</li><li><a href="/${esc(a.other[0])}">Just a chat, for ${esc(a.other[1])}</a></li><li><a href="/pictures.html">All our pictures</a>, in one place</li></ul>
+  <ul class="ap-next"><li><a href="/what-can-your-agent-do.html">Do you know what your agent can do?</a> A second picture: ${n} asks you what you want, one thing at a time. This takes a while.</li><li><a href="/${esc(a.other[0])}">Just a chat, for ${esc(a.other[1])}</a></li><li><a href="/coding.html">Claude Code or Codex?</a> One line to type, and no picture</li><li><a href="/pictures.html">All our pictures</a>, in one place</li></ul>
   <p class="ap-small">Free to use and to change: CC BY 4.0. Not made by, and not checked by, ${esc(a.maker)}. The names of products belong to their owners.</p>
 </div></section>
 

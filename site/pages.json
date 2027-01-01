@@ -769,6 +769,13 @@
       "unlisted": true
     },
     {
+      "name": "coding",
+      "label": "Just talking with a coding agent (beta)",
+      "file": "coding.html",
+      "group": "More",
+      "unlisted": true
+    },
+    {
       "name": "chatgpt",
       "label": "Just a chat, for ChatGPT (beta)",
       "file": "chatgpt.html",
