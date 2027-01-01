@@ -10,6 +10,8 @@ Source: https://riskmandate.ai/article-union-of-every-session.html
 
 # In this session, the agent holds the union of everything it has ever been allowed to do.
 
+**This has changed. Checked again on 30 December 2026.** This article describes September 2026. In Auto, where new conversations usually start on the Pro, Max, Ultra and Team plans, Claude may send email without asking you first, unless an automated check flags it as risky. To be asked each time, choose Manual, or set the tools that send to “Always ask”, where your account has it. [What changed, on the page about Gmail](abp-vault-claude-gmail-connector.html).
+
 Open a new chat, ask it to read your inbox, and nothing in that sentence authorises sending mail, changing labels or creating a filter. The session does anyway. **A session that only reads still holds everything you ever allowed** — because a conversation is not an authorisation boundary, and there is no screen anywhere that shows a person the union they are running with.
 
 **Shape:** Claude with the Gmail connector, the deployment described in [that shape's behaviour policy](abp-vault-claude-gmail-connector.html).
@@ -84,8 +86,8 @@ None of that tooling has arrived here. What a deployer has today, for an agent s
 
 - **One grant per account and application**, which a session cannot narrow.
 - **One approval state per tool**, with no stated lifetime.
-- **No expiry.** An approval given in March for one message is still in force in September, and no screen says when it was given.
-- **No record.** Nothing shows which approvals exist, who granted them, or when — so nothing can be reviewed, and nobody can be asked to re-justify one.
+- **No stated end.** The maker does not say how long an approval lasts, and we saw no screen that says when it was given.
+- **No record of who and when.** The settings show which approvals exist. Nothing shows who gave them, or when, so nobody can be asked to re-justify one.
 - **Two manual controls** — the connector toggle and the per-tool toggle — both of which depend on somebody remembering, before every session, what that session ought not to be able to do.
 
 The union is not a bug in anybody's product. It is what you get when authorisation is granted per application and work is done per task.

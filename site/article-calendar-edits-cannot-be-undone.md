@@ -20,7 +20,7 @@ Google Calendar [keeps a deleted event in a trash for 30 days](https://support.g
 
 ## The inbox is best effort. The calendar runs the day.
 
-Asked which mattered more, their email or their calendar, the early users the lead spoke to said the calendar, and so does the lead. That is a handful of conversations, not a survey, and it is offered as that. The reason they gave is the useful part: email is read when there is time, and some of it never is; the calendar is followed. People turn up where it says, at the time it says, having prepared for what it says the meeting is about.
+Asked which mattered more, their email or their calendar, the early users we spoke to said the calendar, and so do we. That is a handful of conversations, not a survey, and it is offered as that. The reason they gave is the useful part: email is read when there is time, and some of it never is; the calendar is followed. People turn up where it says, at the time it says, having prepared for what it says the meeting is about.
 
 Which means that for a calendar, the question that matters most is often not _who can read it_ but _can I still trust it_. A confidentiality failure leaks your week. An integrity failure sends you to the wrong room, at the wrong hour, without the person you were meeting, and nothing on the screen tells you so.
 
@@ -50,7 +50,7 @@ The slot is empty. Somebody asks where the meeting went. The trash has it for 30
 
 The meeting is still there, an hour later, in another room, without the client, with a description that is no longer the agenda. It is followed, because the calendar is followed. Nothing in the user’s view records what it said before.
 
-Now multiply it. An agent that can edit one event can edit fifty in the time it takes to read this paragraph, and it does not matter much why: a mistake, a misguided plan to “tidy up”, an instruction hidden in an invitation it read, or the user asking for something broader than they meant. The result is corruption: records that are wrong and look right, with no undo in the product and often no backup of a calendar at all. Even a daily backup loses the day.
+Now multiply it. An agent that can edit one event can edit fifty in the time it takes to read this paragraph, and it does not matter much why: a mistake, a misguided plan to “tidy up”, an instruction hidden in an invitation it read, or the user asking for something broader than they meant. The result is corruption: records that are wrong and look right, with an undo that no page we read says how far back it goes, and often no backup of a calendar at all. Even a daily backup loses the day.
 
 **So the permissions are the wrong way round from how they feel.** Withholding delete while granting edit feels cautious. On these facts, granting delete while withholding edit leaves less that cannot be undone. The deletes to worry about are the recurring-series ones, which skip the trash, and the edits are the ones to worry about all the time.
 
@@ -82,7 +82,7 @@ Its setup page tells developers to add three read-only scopes. Our record of [Go
 
 ## One mistake is enough, because it is a warning.
 
-Users give a calendar agent very little room for error, and they are right to. The first batch of wrong meetings is not judged as one bad afternoon. It is read as proof of what the agent can do, and the user does the risk assessment then, after the fact: this can manage my calendar, and it can also destroy it; is that worth it? In the lead’s experience, many answer no and switch it off. Usually it is a mistake that starts this, not an attack. Either way it is the same assessment, done too late and at the worst moment.
+Users give a calendar agent very little room for error, and they are right to. The first batch of wrong meetings is not judged as one bad afternoon. It is read as proof of what the agent can do, and the user does the risk assessment then, after the fact: this can manage my calendar, and it can also destroy it; is that worth it? In the handful of conversations that we had, many answered no and switched it off. Usually it is a mistake that starts this, not an attack. Either way it is the same assessment, done too late and at the worst moment.
 
 The same assessment can be done before the agent is switched on, calmly, by writing down what it can reach, what it is meant to do, and what can and cannot be undone. That is what the rest of this page does for Calendar.
 

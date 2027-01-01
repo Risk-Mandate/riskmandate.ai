@@ -194,7 +194,7 @@ rm-menu{display:contents}
   <div class="wrap">
     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
     <nav class="navlinks"><rm-menu></rm-menu></nav>
-      <a class="version" href="versions.html" title="What shipped in v1.41.37">v1.41.37</a>
+      <a class="version" href="versions.html" title="What shipped in v1.41.38">v1.41.38</a>
     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
   </div>
 </header>
@@ -217,7 +217,7 @@ rm-menu{display:contents}
     <div class="shead">
       <span class="tag">01 · Why the calendar</span>
       <h2>The inbox is best effort. The calendar runs the day.</h2>
-      <p>Asked which mattered more, their email or their calendar, the early users the lead spoke to said the calendar, and so does the lead. That is a handful of conversations, not a survey, and it is offered as that. The reason they gave is the useful part: email is read when there is time, and some of it never is; the calendar is followed. People turn up where it says, at the time it says, having prepared for what it says the meeting is about.</p>
+      <p>Asked which mattered more, their email or their calendar, the early users we spoke to said the calendar, and so do we. That is a handful of conversations, not a survey, and it is offered as that. The reason they gave is the useful part: email is read when there is time, and some of it never is; the calendar is followed. People turn up where it says, at the time it says, having prepared for what it says the meeting is about.</p>
     </div>
     <p class="gc-note">Which means that for a calendar, the question that matters most is often not <em>who can read it</em> but <em>can I still trust it</em>. A confidentiality failure leaks your week. An integrity failure sends you to the wrong room, at the wrong hour, without the person you were meeting, and nothing on the screen tells you so.</p>
   </div>
@@ -272,7 +272,7 @@ rm-menu{display:contents}
       <div class="gc-box hole"><span class="k">After a delete</span><h3>You can see that something is missing.</h3><p>The slot is empty. Somebody asks where the meeting went. The trash has it for 30 days, unless it was the rest of a recurring series.</p></div>
       <div class="gc-box wrong"><span class="k">After an edit</span><h3>Nothing looks wrong.</h3><p>The meeting is still there, an hour later, in another room, without the client, with a description that is no longer the agenda. It is followed, because the calendar is followed. Nothing in the user&rsquo;s view records what it said before.</p></div>
     </div>
-    <p class="gc-note">Now multiply it. An agent that can edit one event can edit fifty in the time it takes to read this paragraph, and it does not matter much why: a mistake, a misguided plan to &ldquo;tidy up&rdquo;, an instruction hidden in an invitation it read, or the user asking for something broader than they meant. The result is corruption: records that are wrong and look right, with no undo in the product and often no backup of a calendar at all. Even a daily backup loses the day.</p>
+    <p class="gc-note">Now multiply it. An agent that can edit one event can edit fifty in the time it takes to read this paragraph, and it does not matter much why: a mistake, a misguided plan to &ldquo;tidy up&rdquo;, an instruction hidden in an invitation it read, or the user asking for something broader than they meant. The result is corruption: records that are wrong and look right, with an undo that no page we read says how far back it goes, and often no backup of a calendar at all. Even a daily backup loses the day.</p>
     <p class="gc-note"><b>So the permissions are the wrong way round from how they feel.</b> Withholding delete while granting edit feels cautious. On these facts, granting delete while withholding edit leaves less that cannot be undone. The deletes to worry about are the recurring-series ones, which skip the trash, and the edits are the ones to worry about all the time.</p>
     <p class="gc-note">Google&rsquo;s scopes do not separate the two. The events scope reads: <em>&ldquo;View and edit events on all your calendars.&rdquo;</em> The narrower ones limit <em>which</em> calendars, not <em>which verbs</em>: <code>calendar.events.owned</code> is &ldquo;See, create, change, and delete events on Google calendars you own&rdquo;, and <code>calendar.app.created</code> covers only calendars the app itself made. <span class="gc-src" style="display:inline"><a href="https://developers.google.com/workspace/calendar/api/auth" target="_blank" rel="noopener">Calendar API scopes</a>, updated 3 September 2026.</span></p>
   </div>
@@ -299,7 +299,7 @@ rm-menu{display:contents}
     <div class="shead">
       <span class="tag">05 · The first mistake</span>
       <h2>One mistake is enough, <span class="g">because it is a warning.</span></h2>
-      <p>Users give a calendar agent very little room for error, and they are right to. The first batch of wrong meetings is not judged as one bad afternoon. It is read as proof of what the agent can do, and the user does the risk assessment then, after the fact: this can manage my calendar, and it can also destroy it; is that worth it? In the lead&rsquo;s experience, many answer no and switch it off. Usually it is a mistake that starts this, not an attack. Either way it is the same assessment, done too late and at the worst moment.</p>
+      <p>Users give a calendar agent very little room for error, and they are right to. The first batch of wrong meetings is not judged as one bad afternoon. It is read as proof of what the agent can do, and the user does the risk assessment then, after the fact: this can manage my calendar, and it can also destroy it; is that worth it? In the handful of conversations that we had, many answered no and switched it off. Usually it is a mistake that starts this, not an attack. Either way it is the same assessment, done too late and at the worst moment.</p>
     </div>
     <p class="gc-note">The same assessment can be done before the agent is switched on, calmly, by writing down what it can reach, what it is meant to do, and what can and cannot be undone. That is what the rest of this page does for Calendar.</p>
   </div>

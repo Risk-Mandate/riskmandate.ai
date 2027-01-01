@@ -9,6 +9,8 @@ they describe are not in this repository.
 
 Rendered at https://riskmandate.ai/versions.html · index at https://riskmandate.ai/versions/index.json
 
+- **v1.41.38** · 2027-01-01 — The articles and the behaviour policies, put right
+  Notes: https://riskmandate.ai/versions/1.41.38.md · Source: `git:v1.41.38`
 - **v1.41.37** · 2027-01-01 — What came through the old form
   Notes: https://riskmandate.ai/versions/1.41.37.md · Source: `git:v1.41.37`
 - **v1.41.36** · 2026-12-31 — Write to us by mail

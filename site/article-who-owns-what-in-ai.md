@@ -14,7 +14,7 @@ An infographic shared on LinkedIn, _Who owns what in AI (By Role)_, maps thirtee
 
 **Responding to:** “Who owns what in AI (By Role)”, by Alex Miguel Meyer, shared on LinkedIn and sent to us on 24 September 2026. Its rows are quoted in section 01 so the argument can be followed; the image is the author’s and is not reproduced here.
 
-**The worked example:** an invented company and an invented agent. Nobody’s system was tested. The one product fact used is quoted from the vendor’s own page, with its date.
+**The worked example:** an invented company and an invented agent. Nobody’s system was tested. The two product facts used come from the vendor’s own pages, with their dates.
 
 **The figures:** three on this page are drawn by script from the article’s own data, and one of them can be played and changed. The page loads nothing from anywhere and sends nothing.
 
@@ -26,7 +26,7 @@ The infographic’s subtitle is “Different roles. Clear ownership. Better outc
 
 Source: “Who owns what in AI (By Role)”, Alex Miguel Meyer, LinkedIn. Text transcribed from the image on 24 September 2026.
 
-**Why we are building on it.** The lead’s reaction on seeing it was that it is a very good mapping, and the reason is specific: it is about levels of responsibility. It puts AI on every role’s desk rather than on IT’s alone. It gives the board “oversight, risk appetite and accountability”. And it ends with all employees, who are the people actually connecting agents to their mail, their calendars and their customers’ records. Everything below depends on those three things.
+**Why we are building on it.** Our reaction on seeing it was that it is a very good mapping, and the reason is specific: it is about levels of responsibility. It puts AI on every role’s desk rather than on IT’s alone. It gives the board “oversight, risk appetite and accountability”. And it ends with all employees, who are the people actually connecting agents to their mail, their calendars and their customers’ records. Everything below depends on those three things.
 
 **What it is, and what it is not.** Across its thirteen rows, the word _risk_ appears twice, in the board’s row and the CISO’s, and _accountability_ once, in the board’s. No row mentions an agent. None of that is an omission to point at: a one-page map of who owns which area is a different object from a record of who answers for a given risk. The second is what this article is about, and it needs the first.
 
@@ -77,7 +77,7 @@ An **Agent Behaviour Policy** (ABP) is the record of one agent in one deployment
 
 **Rows 1, 3 and 4 together** are what Simon Willison named the lethal trifecta: “Access to your private data… Exposure to untrusted content… The ability to externally communicate in a way that could be used to steal your data” ([16 June 2025](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/)). This agent has all three, and an instruction is the only thing in the way. Row 9 widens the first of them from the rep’s mail to the whole team’s.
 
-**From rows to risks.** Each row is a fact, with its source, and rows in the mandate establish risks too: the difference is that those are inside the authority of the person who connected the agent, and they accept them by connecting. That is the level the business already lives with, and it belongs in the record so that the line between it and the gap is visible. The facts establish seven risks. At first each is written the way the rep would say it:
+**From rows to risks.** Each row is a fact, with its source, and rows in the mandate establish risks too: the difference is that those are inside the authority of the person who connected the agent, and they accept them by connecting. That is the level the business already lives with, and it belongs in the record so that the line between it and the gap is visible. The facts establish nine risks. At first each is written the way the rep would say it:
 
 **A control does not make a risk zero. It trades a red risk for a green one.** Every control in this article carries a residual risk of its own, smaller, inside somebody’s authority, and accepted the day the control lands: an approval step is a person clicking, and people get worn down (the CISO’s); a message approved in a hurry still goes out (the rep’s); a CRM that limits reps to their own accounts still takes wrong entries at machine speed (Sales’); a proxy that carries out every write under the ABP’s rules is now the thing that can fail, and its log is a copy of customer data (the CTO’s, and Legal’s). These belong in the record beside the risks they replaced, because they are what the business is actually running once the controls are in, and because the ABP is where the controls are written down: each one is a barrier on a row, with who holds it. The figure in section 05 draws them in green.
 
@@ -141,7 +141,7 @@ The ABP is recomputed whenever the grant or the mandate changes. When a row move
 
 If a holder accepts a risk for four hours, somebody must be able to switch the agent off within four hours. Every chain records who can stop the agent and how long it takes: the rep can disconnect it, and IT can revoke the connector for the whole company. An interval nobody can honour is a finding. [The plug profile](plug.html) is where that gets written down.
 
-## The five risks, from the day it was connected.
+## The nine risks, from the day it was connected.
 
 Invented dates, and the mechanics are the point. Watch where each risk goes, who decides, and what ends it.
 
@@ -245,4 +245,4 @@ What we would ask of anybody who draws a map like the one in section 01, includi
 
 ## Start at the bottom of the chain: what can your agent do?
 
-Every risk in this article came from eight rows. The free prompts have your agent list its own reach in about twenty minutes, with nothing collected. The ABP puts that next to what you authorised, and the gap is where the acceptance loop begins.
+Every risk in this article came from nine rows. The free prompts have your agent list its own reach in about twenty minutes, with nothing collected. The ABP puts that next to what you authorised, and the gap is where the acceptance loop begins.

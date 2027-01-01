@@ -2,7 +2,7 @@
 
 # RiskMandate — an approval prompt is not a human in the loop
 
-Claude wants to use Add labels to message from Gmail. Which label, on which message, asked for by whom? The screen does not say — and one of its three buttons removes the question for good. What an approval prompt actually is, in the barrier vocabulary, and where the accountability lands.
+Claude wants to use Add labels to message from Gmail. Which label, on which message, asked for by whom? The screen does not say — and one of its three buttons removes the question until somebody changes it back. What an approval prompt actually is, in the barrier vocabulary, and where the accountability lands.
 
 Source: https://riskmandate.ai/article-approval-prompts.html
 
@@ -10,7 +10,9 @@ Source: https://riskmandate.ai/article-approval-prompts.html
 
 # An approval prompt is not a human in the loop.
 
-A connector asks **Claude wants to use Add labels to message from Gmail** and offers three buttons. It does not say which label, on which message, in which thread, or why the agent asked. The person clicking it is being made accountable for an action they have not been given enough to judge — and one of the three buttons removes the question permanently.
+**This has changed. Checked again on 30 December 2026.** This article describes September 2026. In Auto, where new conversations usually start on the Pro, Max, Ultra and Team plans, Claude may send email without asking you first, unless an automated check flags it as risky. To be asked each time, choose Manual, or set the tools that send to “Always ask”, where your account has it. [What changed, on the page about Gmail](abp-vault-claude-gmail-connector.html).
+
+A connector asks **Claude wants to use Add labels to message from Gmail** and offers three buttons. It does not say which label, on which message, in which thread, or why the agent asked. The person clicking it is being made accountable for an action they have not been given enough to judge — and one of the three buttons removes the question until somebody changes it back.
 
 **Shape:** Claude with the Gmail connector enabled, the deployment described in [that shape's behaviour policy](abp-vault-claude-gmail-connector.html).
 
@@ -71,7 +73,7 @@ The vendor's help article describes the mechanism plainly, and describes its own
 “By default, Claude asks for your approval before each of these actions. On Team and Enterprise plans, owners decide whether members can allow these actions to run without asking each time.”
 
 - **The prompt is per action.** An agent asked to triage a morning's mail takes many actions. Every one of them is a modal in front of the person who asked for the triage.
-- **The off switch is one click, and it is permanent.** _Always allow_ is on the same screen as the action it would stop asking about, sits one key away from the default, and is pressed by the account the prompt exists to protect.
+- **The off switch is one click, and it stays off until somebody changes it back in the settings.** _Always allow_ is on the same screen as the action it would stop asking about, sits one key away from the default, and is pressed by the account the prompt exists to protect.
 - **Nothing records that it was pressed.** Not on any screen captured here. The prompt's absence afterwards is the only sign, and an absence is not a record.
 - **We do not know how often it is pressed.** Neither vendor publishes a figure, and this site has not run a study. It is an open question below, not a statistic — a number nobody has measured does not become true by being obvious.
 
@@ -125,7 +127,7 @@ That is the whole of the argument. It is not that people click too fast, and it 
 
 ## A mandate is the other thing entirely.
 
-This site's own definition, from [the grant is not the mandate](grant-gap.html): a mandate has an issuer, a subject, a scope, an interval and a revocation path — _a durable statement somebody who wasn't there can verify afterwards_. An approval prompt has none of the five. It is consent to one instance, given by whoever happens to be in the session, recorded nowhere, expiring never once _Always allow_ is pressed. Approving actions one at a time is not a substitute for saying, in advance and in writing, what this agent is here to do.
+This site's own definition, from [the grant is not the mandate](grant-gap.html): a mandate has an issuer, a subject, a scope, an interval and a revocation path — _a durable statement somebody who wasn't there can verify afterwards_. An approval prompt has none of the five. It is consent to one instance, given by whoever happens to be in the session. Once _Always allow_ is pressed, no end is stated. Approving actions one at a time is not a substitute for saying, in advance and in writing, what this agent is here to do.
 
 ## Five open questions, and how each would be settled.
 

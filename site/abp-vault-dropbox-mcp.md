@@ -12,7 +12,7 @@ Source: https://riskmandate.ai/abp-vault-dropbox-mcp.html
 
 **One thing here is wrong. Checked again on 30 December 2026.** This behaviour policy says that a boundary stands in the way of everything it can do. What it names is only the permission that you gave, and that stops nothing. The server can also send a document for signature, and invite people by email, which this page leaves out. If you are asked first depends on your assistant. This comes from Dropbox's pages. We did not try it in an account. [What is wrong, with every source](https://github.com/SovereignWebsite/Issues__RiskMandate/blob/a1c195356026012a5fffae7f2c5e87faeb7eb0ca/issues/rm-13/work/comparison.md)
 
-Dropbox's own MCP server, connected from an MCP client with a Dropbox app configured for scoped access and eight permissions: account_info.read, files.metadata.read, files.content.read, files.content.write, sharing.read, sharing.write, file_requests.read, file_requests.write. The rows are its published tool list read as capabilities. This is the template vault for that shape: the grant read from the vendor's own pages on 2026-09-15 and quoted, with 4 open questions it could not settle, the starting mandate written here to be argued with, and everything else derived. Every number on this page is decrypted from the vault as you read it.
+Dropbox's own MCP server, connected from an MCP client with a Dropbox app configured for scoped access and eight permissions: account_info.read, files.metadata.read, files.content.read, files.content.write, sharing.read, sharing.write, file_requests.read, file_requests.write. The rows are its published tool list read as capabilities. This is the template vault for that shape: the grant read from the vendor's own pages on 2026-09-15 and quoted, with 4 open questions it could not settle, the starting mandate written here to be argued with, and everything else derived. The numbers on the card are read from the vault as you open the page. If it cannot be reached, you see our copy, marked “snapshot”.
 
 ## Open the vault. See what you get.
 
@@ -30,7 +30,7 @@ The read key travels to the host over a same-page handshake, never in a URL. Not
 
 ## Five it can do. One you asked for. Zero nothing bounds.
 
-Four counts and no score. The bar splits the excess by what stands in the way of each row: nothing, a rule in prose, a setting the agent's own account can flip, or a boundary enforced above it. Only the last is a control. 0 of 5 rows were measured; every row was read from a vendor page on a date, and the open questions are the rows a page could not settle.
+Four counts and no score. The bar splits the excess by what stands in the way of each row: nothing, a rule in prose, a setting the agent's own account can flip, or a boundary enforced above it. Only the last is a control. 0 of 5 rows were measured on the thing itself. The others were read from a vendor page on a date, inferred or derived, and each row says which. The open questions are what a page could not settle.
 
 ## What you asked it to do, and what you did not.
 
@@ -38,7 +38,7 @@ Elicited, and the only authored file in the vault. This is the draft asserting a
 
 ## Everything the agent can do, irreversible rows first.
 
-Measured from the shape, not from your account and not by you. Each row says how it is known (✓ marks a row observed on the thing itself), what stands in the way, and whether the effect can be undone. What host, tenant and world mean in this shape is stated on the vault's Grant view, because for an agent in a vendor's container the host is the container and not your machine.
+Nothing here was measured. It was derived, or read from the makers' pages, and not from your account. Each row says how it is known (✓ marks a row observed on the thing itself), what stands in the way, and whether the effect can be undone. What host, tenant and world mean in this shape is stated on the vault's Grant view, because for an agent in a vendor's container the host is the container and not your machine.
 
 ## The grant above is what it can do after the blocks.
 

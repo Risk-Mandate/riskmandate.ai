@@ -148,7 +148,7 @@ _**Mail and CRM connected, R2 selected.** Three rows, two connections, one holde
 
 _**R2’s panel.** Established by three rows; ends when any one of them is bounded or removed. That is why the approval step on day 15 ends R2 as well as R1._
 
-**All three.** Nine rows, nine risks, eight red. Every one of the thirteen roles the map named is either on a path or informed, except the three the figure leaves out because nothing reaches them. This is the state the six weeks start from.
+**All three.** Nine rows, nine risks, eight red. Every one of the thirteen roles the map named is either on a path or informed, except the three that the figure does not draw: no risk reaches Product and HR, and Marketing is only informed of R1. This is the state the six weeks start from.
 
 _**All three connected, the CEO selected.** Everything stays lit, because everything reaches the CEO. The CEO holds nothing and carries eight red and one black. This is the picture of a decision nobody made._
 

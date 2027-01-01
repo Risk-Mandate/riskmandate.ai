@@ -10,7 +10,7 @@ Source: https://riskmandate.ai/abp-vault-github-actions.html
 
 # GitHub Actions, a hosted CI job.
 
-An ephemeral CI job with no agent, no hooks, and one platform-enforced grant: the workflow's permissions block. MEASURED on 26 August by measure.py inside the runner (the library's second entry), translated into findings on 5 September. This is the template vault for that shape: the grant measured on the thing itself, the starting mandate the model site published, and everything else derived. Every number on this page is decrypted from the vault as you read it.
+An ephemeral CI job with no agent, no hooks, and one platform-enforced grant: the workflow's permissions block. MEASURED on 26 August by measure.py inside the runner (the library's second entry), translated into findings on 5 September. This is the template vault for that shape: the grant measured on the thing itself, the starting mandate the model site published, and everything else derived. The numbers on the card are read from the vault as you open the page. If it cannot be reached, you see our copy, marked “snapshot”.
 
 ## Open the vault. See what you get.
 
@@ -36,7 +36,7 @@ Elicited, and the only authored file in the vault. This is the draft asserting a
 
 ## Everything the agent can do, irreversible rows first.
 
-Measured from the shape, not from your account and not by you. Each row says how it is known (✓ marks a row observed on the thing itself), what stands in the way, and whether the effect can be undone. What host, tenant and world mean in this shape is stated on the vault's Grant view, because for an agent in a vendor's container the host is the container and not your machine.
+Every row was measured on one such agent, and that was not yours. Each row says how it is known (✓ marks a row observed on the thing itself), what stands in the way, and whether the effect can be undone. What host, tenant and world mean in this shape is stated on the vault's Grant view, because for an agent in a vendor's container the host is the container and not your machine.
 
 ## The grant above is what it can do after the blocks.
 

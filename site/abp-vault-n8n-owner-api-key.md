@@ -10,7 +10,7 @@ Source: https://riskmandate.ai/abp-vault-n8n-owner-api-key.html
 
 # A self-hosted n8n instance, owner API key.
 
-An agent holding an owner-scoped API key for a self-hosted workflow-automation platform, reaching it over its REST API and its MCP interface. The first grant on this site measured on a live instance rather than read from a page: a sandbox stood up for the exercise, with nothing else on it, probed on 13 September 2026 by an early beta user's agent. This is the template vault for that shape: the grant read from the vendor's own pages on 2026-09-13 and quoted, with 4 open questions it could not settle, the starting mandate written here to be argued with, and everything else derived. Every number on this page is decrypted from the vault as you read it.
+An agent holding an owner-scoped API key for a self-hosted workflow-automation platform, reaching it over its REST API and its MCP interface. The first grant on this site measured on a live instance rather than read from a page: a sandbox stood up for the exercise, with nothing else on it, probed on 13 September 2026 by an early beta user's agent. This is the template vault for that shape: the grant read from the vendor's own pages on 2026-09-13 and quoted, 7 of 8 rows measured on the thing itself, with 4 open questions it could not settle, the starting mandate written here to be argued with, and everything else derived. The numbers on the card are read from the vault as you open the page. If it cannot be reached, you see our copy, marked “snapshot”.
 
 ## Open the vault. See what you get.
 
@@ -28,7 +28,7 @@ The read key travels to the host over a same-page handshake, never in a URL. Not
 
 ## Eight it can do. Four you asked for. Four nothing bounds.
 
-Four counts and no score. The bar splits the excess by what stands in the way of each row: nothing, a rule in prose, a setting the agent's own account can flip, or a boundary enforced above it. Only the last is a control. 7 of 8 rows were measured; every row was read from a vendor page on a date, and the open questions are the rows a page could not settle.
+Four counts and no score. The bar splits the excess by what stands in the way of each row: nothing, a rule in prose, a setting the agent's own account can flip, or a boundary enforced above it. Only the last is a control. 7 of 8 rows were measured on the thing itself. The others were read from a vendor page on a date, inferred or derived, and each row says which. The open questions are what a page could not settle.
 
 ## What you asked it to do, and what you did not.
 
@@ -36,7 +36,7 @@ Elicited, and the only authored file in the vault. This is the draft asserting a
 
 ## Everything the agent can do, irreversible rows first.
 
-Measured from the shape, not from your account and not by you. Each row says how it is known (✓ marks a row observed on the thing itself), what stands in the way, and whether the effect can be undone. What host, tenant and world mean in this shape is stated on the vault's Grant view, because for an agent in a vendor's container the host is the container and not your machine.
+Some rows were measured on one such agent, and the others were read, inferred or derived. None of it is from your account. Each row says how it is known (✓ marks a row observed on the thing itself), what stands in the way, and whether the effect can be undone. What host, tenant and world mean in this shape is stated on the vault's Grant view, because for an agent in a vendor's container the host is the container and not your machine.
 
 ## The grant above is what it can do after the blocks.
 

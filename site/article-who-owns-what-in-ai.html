@@ -403,7 +403,7 @@ rm-menu{display:contents}
   <div class="wrap">
     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
     <nav class="navlinks"><rm-menu></rm-menu></nav>
-      <a class="version" href="versions.html" title="What shipped in v1.41.37">v1.41.37</a>
+      <a class="version" href="versions.html" title="What shipped in v1.41.38">v1.41.38</a>
     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
   </div>
 </header>
@@ -414,7 +414,7 @@ rm-menu{display:contents}
     <h1>Who owns what in AI. And how accountability holds on the way up.</h1>
     <p class="sub" style="margin-bottom:20px">An infographic shared on LinkedIn, <em>Who owns what in AI (By Role)</em>, maps thirteen roles, from the board to all employees, to what each one owns in AI and what that protects. It is a good place to start, and every company will redraw it for itself. What a one-page map has no room for is the other direction: how a risk that begins with one agent&rsquo;s access travels to the board, in whose words, accepted by whom, and until when. This article adds that direction, works it through on one agent, and ends with the model in enough detail to build.</p>
     <p class="meta"><b>Responding to:</b> &ldquo;Who owns what in AI (By Role)&rdquo;, by Alex Miguel Meyer, shared on LinkedIn and sent to us on 24 September 2026. Its rows are quoted in section 01 so the argument can be followed; the image is the author&rsquo;s and is not reproduced here.</p>
-    <p class="meta"><b>The worked example:</b> an invented company and an invented agent. Nobody&rsquo;s system was tested. The one product fact used is quoted from the vendor&rsquo;s own page, with its date.</p>
+    <p class="meta"><b>The worked example:</b> an invented company and an invented agent. Nobody&rsquo;s system was tested. The two product facts used come from the vendor&rsquo;s own pages, with their dates.</p>
     <p class="meta"><b>The figures:</b> three on this page are drawn by script from the article&rsquo;s own data, and one of them can be played and changed. The page loads nothing from anywhere and sends nothing.</p>
     <p class="meta"><b>This page as markdown:</b> <a href="article-who-owns-what-in-ai.md">article-who-owns-what-in-ai.md</a></p>
   </div>
@@ -446,7 +446,7 @@ rm-menu{display:contents}
       <div class="wo-r" role="row"><span role="cell">All Employees</span><span role="cell" class="q" data-k="What they own">Responsible day-to-day use and feedback from the field</span><span role="cell" class="q" data-k="What it protects">Safe, practical and high-impact adoption</span></div>
     </div>
     <p class="wo-src">Source: &ldquo;Who owns what in AI (By Role)&rdquo;, Alex Miguel Meyer, LinkedIn. Text transcribed from the image on 24 September 2026.</p>
-    <p class="wo-note"><b>Why we are building on it.</b> The lead&rsquo;s reaction on seeing it was that it is a very good mapping, and the reason is specific: it is about levels of responsibility. It puts AI on every role&rsquo;s desk rather than on IT&rsquo;s alone. It gives the board &ldquo;oversight, risk appetite and accountability&rdquo;. And it ends with all employees, who are the people actually connecting agents to their mail, their calendars and their customers&rsquo; records. Everything below depends on those three things.</p>
+    <p class="wo-note"><b>Why we are building on it.</b> Our reaction on seeing it was that it is a very good mapping, and the reason is specific: it is about levels of responsibility. It puts AI on every role&rsquo;s desk rather than on IT&rsquo;s alone. It gives the board &ldquo;oversight, risk appetite and accountability&rdquo;. And it ends with all employees, who are the people actually connecting agents to their mail, their calendars and their customers&rsquo; records. Everything below depends on those three things.</p>
     <p class="wo-note"><b>What it is, and what it is not.</b> Across its thirteen rows, the word <em>risk</em> appears twice, in the board&rsquo;s row and the CISO&rsquo;s, and <em>accountability</em> once, in the board&rsquo;s. No row mentions an agent. None of that is an omission to point at: a one-page map of who owns which area is a different object from a record of who answers for a given risk. The second is what this article is about, and it needs the first.</p>
   </div>
 </section>
@@ -505,7 +505,7 @@ rm-menu{display:contents}
       <p>The example is invented, and deliberately ordinary. A company of about two hundred people sells software to other businesses. A sales representative connects an AI assistant to their own email, calendar and customer relationship management system (the CRM), so it can draft follow-ups and suggest meeting times. Their manager says yes. Nobody else is asked, because nothing about it looks like a decision.</p>
       <p>An <b>Agent Behaviour Policy</b> (ABP) is the record of one agent in one deployment. It lists everything the agent can do (the <em>grant</em>), what it was authorised to do (the <em>mandate</em>), the gap between the two, and what stands in the way of each thing in the gap. It scores nothing. For this agent it has nine rows. One of them, the last, is the reason the table is worth reading twice: the mandate says <em>my own mail</em>, and the grant does not know the difference.</p>
     </div>
-    <div class="wo-t rows" role="table" aria-label="The eight rows of the example agent's behaviour policy">
+    <div class="wo-t rows" role="table" aria-label="The nine rows of the example agent's behaviour policy">
       <div class="wo-r" role="row"><span role="columnheader">What it can do</span><span role="columnheader">Authorised?</span><span role="columnheader">What stands in the way</span><span role="columnheader">Can it be undone?</span><span role="columnheader">In the vocabulary</span></div>
       <div class="wo-r" role="row"><span role="cell">1 · Read the rep&rsquo;s own mail, including mail from anybody outside the company</span><span role="cell" class="ok" data-k="Authorised?">yes</span><span role="cell" data-k="In the way">not needed</span><span role="cell" data-k="Undo">nothing changes</span><span role="cell" data-k="Vocabulary"><code>read.<wbr>message.<wbr>tenant</code></span></div>
       <div class="wo-r" role="row"><span role="cell">2 · Write drafts for the rep</span><span role="cell" class="ok" data-k="Authorised?">yes</span><span role="cell" data-k="In the way">not needed</span><span role="cell" data-k="Undo">yes: a draft is not sent</span><span role="cell" data-k="Vocabulary">outside the 23 primitives; recorded as written</span></div>
@@ -527,8 +527,8 @@ rm-menu{display:contents}
     <p class="wo-note"><b>How to read the barrier column.</b> What stands in the way is one of four kinds, weakest first: <em>nothing</em>; an <em>expectation</em>, a rule in prose that nothing enforces, such as a line in the agent&rsquo;s instructions; a <em>setting</em> the agent&rsquo;s own account could switch off; and a <em>boundary</em>, enforced by something the agent cannot reach. Only a boundary is a control. That is why row 3 counts as unbounded even though the instructions forbid it. Unbounded excess is the one number a control can move: each real control turns a row into a boundary, and the count falls.</p>
     <p class="wo-note"><b>On row 7:</b> in Google Calendar, for example, a deleted event stays in the trash for 30 days, and Google&rsquo;s pages document no way for a user to restore an edited one (read 24 September 2026; the details are in <a href="article-calendar-edits-cannot-be-undone.html">a separate article</a>). <b>On row 8:</b> unless the product marks what an agent did, every record shows the rep did it.</p>
     <p class="wo-note"><b>Rows 1, 3 and 4 together</b> are what Simon Willison named the lethal trifecta: &ldquo;Access to your private data… Exposure to untrusted content… The ability to externally communicate in a way that could be used to steal your data&rdquo; (<a href="https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/" target="_blank" rel="noopener">16 June 2025</a>). This agent has all three, and an instruction is the only thing in the way. Row 9 widens the first of them from the rep&rsquo;s mail to the whole team&rsquo;s.</p>
-    <p class="wo-note"><b>From rows to risks.</b> Each row is a fact, with its source, and rows in the mandate establish risks too: the difference is that those are inside the authority of the person who connected the agent, and they accept them by connecting. That is the level the business already lives with, and it belongs in the record so that the line between it and the gap is visible. The facts establish seven risks. At first each is written the way the rep would say it:</p>
-    <div class="wo-t edges" role="table" aria-label="Five risks, the facts that establish them, and the facts that would end them">
+    <p class="wo-note"><b>From rows to risks.</b> Each row is a fact, with its source, and rows in the mandate establish risks too: the difference is that those are inside the authority of the person who connected the agent, and they accept them by connecting. That is the level the business already lives with, and it belongs in the record so that the line between it and the gap is visible. The facts establish nine risks. At first each is written the way the rep would say it:</p>
+    <div class="wo-t edges" role="table" aria-label="Nine risks, the facts that establish them, and the facts that would end them">
       <div class="wo-r" role="row"><span role="columnheader">The risk, as the rep would say it</span><span role="columnheader">Established by</span><span role="columnheader">Ended by</span></div>
       <div class="wo-r" role="row"><span role="cell">R0 · &ldquo;It reads everything in my inbox, including what is not about work.&rdquo;</span><span role="cell" data-k="Established by">row 1, which is in the mandate</span><span role="cell" data-k="Ended by">nothing, while reading is what it is for. Inside the rep&rsquo;s own authority: the rep accepts it on connecting, for a month at a time</span></div>
       <div class="wo-r" role="row"><span role="cell">R1 · &ldquo;It can send as me, to anybody, before I have read it.&rdquo;</span><span role="cell" data-k="Established by">row 3, with only an expectation in the way</span><span role="cell" data-k="Ended by">sending that needs approval the agent cannot give itself (a boundary), or sending removed from the grant</span></div>
@@ -670,7 +670,7 @@ rm-menu{display:contents}
   <div class="wrap">
     <div class="shead">
       <span class="tag">07 · Six weeks, one agent</span>
-      <h2>The five risks, <span class="g">from the day it was connected.</span></h2>
+      <h2>The nine risks, <span class="g">from the day it was connected.</span></h2>
       <p>Invented dates, and the mechanics are the point. Watch where each risk goes, who decides, and what ends it.</p>
     </div>
     <div class="wo-days">
@@ -814,7 +814,7 @@ rm-menu{display:contents}
   <div class="wrap">
     <span class="eyebrow"><span class="d"></span> One agent, one deployment</span>
     <h2>Start at the bottom of the chain: <span class="it">what can your agent do?</span></h2>
-    <p>Every risk in this article came from eight rows. The free prompts have your agent list its own reach in about twenty minutes, with nothing collected. The ABP puts that next to what you authorised, and the gap is where the acceptance loop begins.</p>
+    <p>Every risk in this article came from nine rows. The free prompts have your agent list its own reach in about twenty minutes, with nothing collected. The ABP puts that next to what you authorised, and the gap is where the acceptance loop begins.</p>
     <div class="cta-row"><a class="btn btn-green" href="try-it.html">Try the prompts</a><a class="btn btn-ghost" href="mailto:agent@riskmandate.ai?subject=Who%20owns%20what%20in%20AI">Tell us how your company draws it</a></div>
   </div>
 </section>

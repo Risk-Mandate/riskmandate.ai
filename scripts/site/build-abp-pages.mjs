@@ -289,7 +289,7 @@ function vaultPage(v) {
     <span class="eyebrow"><span class="d"></span> Agent Behaviour Policy · ${esc(v.shape)}</span>
     <h1>${esc(v.title_lead || v.app)}<span class="it">${esc(v.title_tail ? ' ' + v.title_tail : '')}</span></h1>${NOTES[v.slug] ? `
     <p class="notice" role="note" style="background:var(--card);color:var(--text);border:2px solid var(--gold);font-size:15px;margin-bottom:24px"><strong>${esc(NOTES[v.slug].title)}</strong> ${esc(NOTES[v.slug].text)} <a href="${esc(NOTES[v.slug].href)}">${esc(NOTES[v.slug].link)}</a></p>` : ''}
-    <p class="sub">${esc(grant.description.split('. ').slice(0, 2).join('. '))}. This is the template vault for that shape: the grant ${grant.rows && grant.rows.measured ? 'measured on the thing itself' : grant.research_needed ? 'read from the vendor\'s own pages on ' + grant.profile_version + ' and quoted, with ' + grant.research_needed.length + ' open questions it could not settle' : 'derived from what the shape architecturally is and from published documentation'}, the starting mandate ${grant.research_needed ? 'written here to be argued with' : 'the model site published'}, and everything else derived. Every number on this page is decrypted from the vault as you read it.</p>
+    <p class="sub">${esc(grant.description.split('. ').slice(0, 2).join('. '))}. This is the template vault for that shape: the grant ${grant.rows && grant.rows.measured ? 'measured on the thing itself' : grant.research_needed ? 'read from the vendor\'s own pages on ' + grant.profile_version + ' and quoted, ' + (String(measured).startsWith('0 ') ? '' : measured + ' rows measured on the thing itself, ') + 'with ' + grant.research_needed.length + ' open questions it could not settle' : 'derived from what the shape architecturally is and from published documentation'}, the starting mandate ${grant.research_needed ? 'written here to be argued with' : 'the model site published'}, and everything else derived. The numbers on the card are read from the vault as you open the page. If it cannot be reached, you see our copy, marked &ldquo;snapshot&rdquo;.</p>
     <div class="cta-row">
       <button class="btn btn-green" data-to="live">See it live ↓</button>
       <a class="btn btn-ghost" href="pricing.html">Have one made for you</a>
@@ -333,7 +333,7 @@ function vaultPage(v) {
       <div class="shead">
         <span class="tag">02 · The card</span>
         <h2>${headline}</h2>
-        <p>Four counts and no score. The bar splits the excess by what stands in the way of each row: nothing, a rule in prose, a setting the agent's own account can flip, or a boundary enforced above it. Only the last is a control. ${measured} rows ${grant.rows && grant.rows.measured ? 'were observed on the thing itself' : grant.research_needed ? 'were measured; every row was read from a vendor page on a date, and the open questions are the rows a page could not settle' : 'were measured; the rest are derived, and the provenance line on every row says so'}.</p>
+        <p>Four counts and no score. The bar splits the excess by what stands in the way of each row: nothing, a rule in prose, a setting the agent's own account can flip, or a boundary enforced above it. Only the last is a control. ${measured} rows ${grant.rows && grant.rows.measured ? 'were observed on the thing itself' : grant.research_needed ? 'were measured on the thing itself. The others were read from a vendor page on a date, inferred or derived, and each row says which. The open questions are what a page could not settle' : 'were measured; the rest are derived, and the provenance line on every row says so'}.</p>
       </div>
       <rm-abp-card data-vault="${v.slug}"></rm-abp-card>
     </div>
@@ -355,7 +355,7 @@ function vaultPage(v) {
       <div class="shead">
         <span class="tag">04 · The grant</span>
         <h2>Everything the agent can do, <span class="g">irreversible rows first.</span></h2>
-        <p>Measured from the shape, not from your account and not by you. Each row says how it is known (✓ marks a row observed on the thing itself), what stands in the way, and whether the effect can be undone. What host, tenant and world mean in this shape is stated on the vault's Grant view, because for an agent in a vendor's container the host is the container and not your machine.</p>
+        <p>${(([m, , n]) => m === n ? 'Every row was measured on one such agent, and that was not yours.' : m !== '0' ? 'Some rows were measured on one such agent, and the others were read, inferred or derived. None of it is from your account.' : 'Nothing here was measured. It was derived, or read from the makers\' pages, and not from your account.')(String(measured).split(' '))} Each row says how it is known (✓ marks a row observed on the thing itself), what stands in the way, and whether the effect can be undone. What host, tenant and world mean in this shape is stated on the vault's Grant view, because for an agent in a vendor's container the host is the container and not your machine.</p>
       </div>
       <rm-abp-table data-vault="${v.slug}" data-view="grant"></rm-abp-table>
       <div class="shead" style="margin-top:34px">

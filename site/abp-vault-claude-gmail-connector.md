@@ -12,7 +12,7 @@ Source: https://riskmandate.ai/abp-vault-claude-gmail-connector.html
 
 **This has changed. Checked again on 30 December 2026.** This behaviour policy describes 16 September 2026, and the makers' pages have changed since. In Auto, where new conversations usually start on the Pro, Max, Ultra and Team plans, Claude may send email without asking you first, unless an automated check flags it as risky. It can now read attachments too. To be asked each time, choose Manual, or set the tools that send to “Always ask”, where your account has it. To turn them off, choose “Blocked”. This comes from Anthropic's and Google's own pages. We did not try it in an account. [What changed, with every source and date](https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/3ea9749a7a997a5af4060da016b337b749b0995c/site/factory/dinis-cruz/cl-2/rm.conductor/readings/gmail-connector.comparison.md)
 
-The Gmail connector in Claude's directory: "MADE BY Google", connector URL https://gmailmcp.googleapis.com/mcp/v1, "ADDED March 2026", category Communication, sign-in required. It is one of three Google Workspace connectors (Gmail, Calendar, Drive) that Anthropic's help article says are "available for all users on Claude and Claude Desktop", toggled individually — so a deployment can run Gmail alone, which is this shape. This is the template vault for that shape: the grant read from the vendor's own pages on 2026-09-16 and quoted, with 6 open questions it could not settle, the starting mandate written here to be argued with, and everything else derived. Every number on this page is decrypted from the vault as you read it.
+The Gmail connector in Claude's directory: "MADE BY Google", connector URL https://gmailmcp.googleapis.com/mcp/v1, "ADDED March 2026", category Communication, sign-in required. It is one of three Google Workspace connectors (Gmail, Calendar, Drive) that Anthropic's help article says are "available for all users on Claude and Claude Desktop", toggled individually — so a deployment can run Gmail alone, which is this shape. This is the template vault for that shape: the grant read from the vendor's own pages on 2026-09-16 and quoted, 4 of 6 rows measured on the thing itself, with 6 open questions it could not settle, the starting mandate written here to be argued with, and everything else derived. The numbers on the card are read from the vault as you open the page. If it cannot be reached, you see our copy, marked “snapshot”.
 
 ## Open the vault. See what you get.
 
@@ -30,7 +30,7 @@ The read key travels to the host over a same-page handshake, never in a URL. Not
 
 ## Six it can do. One you asked for. Four nothing bounds.
 
-Four counts and no score. The bar splits the excess by what stands in the way of each row: nothing, a rule in prose, a setting the agent's own account can flip, or a boundary enforced above it. Only the last is a control. 4 of 6 rows were measured; every row was read from a vendor page on a date, and the open questions are the rows a page could not settle.
+Four counts and no score. The bar splits the excess by what stands in the way of each row: nothing, a rule in prose, a setting the agent's own account can flip, or a boundary enforced above it. Only the last is a control. 4 of 6 rows were measured on the thing itself. The others were read from a vendor page on a date, inferred or derived, and each row says which. The open questions are what a page could not settle.
 
 ## What you asked it to do, and what you did not.
 
@@ -38,7 +38,7 @@ Elicited, and the only authored file in the vault. This is the draft asserting a
 
 ## Everything the agent can do, irreversible rows first.
 
-Measured from the shape, not from your account and not by you. Each row says how it is known (✓ marks a row observed on the thing itself), what stands in the way, and whether the effect can be undone. What host, tenant and world mean in this shape is stated on the vault's Grant view, because for an agent in a vendor's container the host is the container and not your machine.
+Some rows were measured on one such agent, and the others were read, inferred or derived. None of it is from your account. Each row says how it is known (✓ marks a row observed on the thing itself), what stands in the way, and whether the effect can be undone. What host, tenant and world mean in this shape is stated on the vault's Grant view, because for an agent in a vendor's container the host is the container and not your machine.
 
 ## The grant above is what it can do after the blocks.
 

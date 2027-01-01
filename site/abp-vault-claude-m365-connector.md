@@ -12,7 +12,7 @@ Source: https://riskmandate.ai/abp-vault-claude-m365-connector.html
 
 **Two things here are wrong. Checked again on 30 December 2026.** Claude can create, change, move and delete files in SharePoint and OneDrive. This behaviour policy says that it can not. A personal account can be connected too, on some plans. And in Auto, Claude may send email without asking you first, unless an automated check flags it as risky. To be asked, choose Manual. This comes from Anthropic's pages. We did not try it in an account. [What is wrong, with every source](https://github.com/SovereignWebsite/Issues__RiskMandate/blob/217219fd205cf7eed08df9689fc795efc1c994b0/issues/rm-15/work/comparison.md)
 
-"An Anthropic-hosted integration that enables Claude to securely access Microsoft 365 services (Outlook, SharePoint, OneDrive, Teams) through user-delegated permissions." A Global Administrator consents once for the tenant; each user then reaches only what they already have permission for, over OAuth 2.0 On-Behalf-Of. The rows are the connector's tool tables read as capabilities. This is the template vault for that shape: the grant read from the vendor's own pages on 2026-09-15 and quoted, with 4 open questions it could not settle, the starting mandate written here to be argued with, and everything else derived. Every number on this page is decrypted from the vault as you read it.
+"An Anthropic-hosted integration that enables Claude to securely access Microsoft 365 services (Outlook, SharePoint, OneDrive, Teams) through user-delegated permissions." A Global Administrator consents once for the tenant; each user then reaches only what they already have permission for, over OAuth 2.0 On-Behalf-Of. The rows are the connector's tool tables read as capabilities. This is the template vault for that shape: the grant read from the vendor's own pages on 2026-09-15 and quoted, with 4 open questions it could not settle, the starting mandate written here to be argued with, and everything else derived. The numbers on the card are read from the vault as you open the page. If it cannot be reached, you see our copy, marked “snapshot”.
 
 ## Open the vault. See what you get.
 
@@ -30,7 +30,7 @@ The read key travels to the host over a same-page handshake, never in a URL. Not
 
 ## Five it can do. Two you asked for. One nothing bounds.
 
-Four counts and no score. The bar splits the excess by what stands in the way of each row: nothing, a rule in prose, a setting the agent's own account can flip, or a boundary enforced above it. Only the last is a control. 0 of 5 rows were measured; every row was read from a vendor page on a date, and the open questions are the rows a page could not settle.
+Four counts and no score. The bar splits the excess by what stands in the way of each row: nothing, a rule in prose, a setting the agent's own account can flip, or a boundary enforced above it. Only the last is a control. 0 of 5 rows were measured on the thing itself. The others were read from a vendor page on a date, inferred or derived, and each row says which. The open questions are what a page could not settle.
 
 ## What you asked it to do, and what you did not.
 
@@ -38,7 +38,7 @@ Elicited, and the only authored file in the vault. This is the draft asserting a
 
 ## Everything the agent can do, irreversible rows first.
 
-Measured from the shape, not from your account and not by you. Each row says how it is known (✓ marks a row observed on the thing itself), what stands in the way, and whether the effect can be undone. What host, tenant and world mean in this shape is stated on the vault's Grant view, because for an agent in a vendor's container the host is the container and not your machine.
+Nothing here was measured. It was derived, or read from the makers' pages, and not from your account. Each row says how it is known (✓ marks a row observed on the thing itself), what stands in the way, and whether the effect can be undone. What host, tenant and world mean in this shape is stated on the vault's Grant view, because for an agent in a vendor's container the host is the container and not your machine.
 
 ## The grant above is what it can do after the blocks.
 

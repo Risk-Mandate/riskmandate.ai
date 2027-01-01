@@ -264,7 +264,7 @@ table.t td b{color:var(--text)}
   <div class="wrap">
     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
     <nav class="navlinks"><rm-menu></rm-menu></nav>
-      <a class="version" href="versions.html" title="What shipped in v1.41.37">v1.41.37</a>
+      <a class="version" href="versions.html" title="What shipped in v1.41.38">v1.41.38</a>
     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
   </div>
 </header>
@@ -273,6 +273,7 @@ table.t td b{color:var(--text)}
   <div class="wrap">
     <span class="eyebrow"><span class="d"></span>ARTICLE · 20 SEPTEMBER 2026</span>
     <h1>In this session, the agent holds the union of everything it has ever been allowed to do.</h1>
+    <p class="notice" role="note" style="background:var(--card);color:var(--text);border:2px solid var(--gold);font-size:15px;margin-bottom:24px"><strong>This has changed. Checked again on 30 December 2026.</strong> This article describes September 2026. In Auto, where new conversations usually start on the Pro, Max, Ultra and Team plans, Claude may send email without asking you first, unless an automated check flags it as risky. To be asked each time, choose Manual, or set the tools that send to &ldquo;Always ask&rdquo;, where your account has it. <a href="abp-vault-claude-gmail-connector.html">What changed, on the page about Gmail</a>.</p>
     <p class="sub" style="margin-bottom:20px">Open a new chat, ask it to read your inbox, and nothing in that sentence authorises sending mail, changing labels or creating a filter. The session does anyway. <strong>A session that only reads still holds everything you ever allowed</strong> — because a conversation is not an authorisation boundary, and there is no screen anywhere that shows a person the union they are running with.</p>
     <p class="meta"><b>Shape:</b> Claude with the Gmail connector, the deployment described in <a href="abp-vault-claude-gmail-connector.html">that shape's behaviour policy</a>.</p>
     <p class="meta"><b>Sources:</b> Google's OAuth 2.0 documentation and Anthropic's connector help article, both read 20 September 2026, quoted rather than paraphrased. Nothing was tested on anybody else's system.</p>
@@ -428,8 +429,8 @@ table.t td b{color:var(--text)}
     <ul class="plist">
       <li><strong>One grant per account and application</strong>, which a session cannot narrow.</li>
       <li><strong>One approval state per tool</strong>, with no stated lifetime.</li>
-      <li><strong>No expiry.</strong> An approval given in March for one message is still in force in September, and no screen says when it was given.</li>
-      <li><strong>No record.</strong> Nothing shows which approvals exist, who granted them, or when — so nothing can be reviewed, and nobody can be asked to re-justify one.</li>
+      <li><strong>No stated end.</strong> The maker does not say how long an approval lasts, and we saw no screen that says when it was given.</li>
+      <li><strong>No record of who and when.</strong> The settings show which approvals exist. Nothing shows who gave them, or when, so nobody can be asked to re-justify one.</li>
       <li><strong>Two manual controls</strong> — the connector toggle and the per-tool toggle — both of which depend on somebody remembering, before every session, what that session ought not to be able to do.</li>
     </ul>
     <div class="rule">

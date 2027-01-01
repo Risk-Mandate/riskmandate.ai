@@ -7,6 +7,12 @@
       "link": "What changed, with every source and date",
       "href": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/3ea9749a7a997a5af4060da016b337b749b0995c/site/factory/dinis-cruz/cl-2/rm.conductor/readings/gmail-connector.comparison.md"
     },
+    "chatgpt-web": {
+      "title": "This leaves something out.",
+      "text": "This behaviour policy describes a ChatGPT that only answers. ChatGPT may be able to search the web, look into your other chats, run programs, and read, send or change things in the apps that you connected. None of that is in the counts below.",
+      "link": "Where the switches of ChatGPT are",
+      "href": "chatgpt.html"
+    },
     "claude-m365-connector": {
       "title": "Two things here are wrong. Checked again on 30 December 2026.",
       "text": "Claude can create, change, move and delete files in SharePoint and OneDrive. This behaviour policy says that it can not. A personal account can be connected too, on some plans. And in Auto, Claude may send email without asking you first, unless an automated check flags it as risky. To be asked, choose Manual. This comes from Anthropic's pages. We did not try it in an account.",

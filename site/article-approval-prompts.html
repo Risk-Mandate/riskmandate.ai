@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>RiskMandate — an approval prompt is not a human in the loop</title>
-<meta name="description" content="Claude wants to use Add labels to message from Gmail. Which label, on which message, asked for by whom? The screen does not say — and one of its three buttons removes the question for good. What an approval prompt actually is, in the barrier vocabulary, and where the accountability lands.">
+<meta name="description" content="Claude wants to use Add labels to message from Gmail. Which label, on which message, asked for by whom? The screen does not say — and one of its three buttons removes the question until somebody changes it back. What an approval prompt actually is, in the barrier vocabulary, and where the accountability lands.">
 <link rel="canonical" href="https://riskmandate.ai/article-approval-prompts.html">
 <link rel="alternate" type="text/markdown" href="article-approval-prompts.md" title="This page as markdown">
 <link rel="icon" href="assets/brand/riskmandate-favicon-32.png" sizes="32x32">
@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="RiskMandate">
 <meta property="og:url" content="https://riskmandate.ai/article-approval-prompts.html">
 <meta property="og:title" content="RiskMandate — an approval prompt is not a human in the loop">
-<meta property="og:description" content="Claude wants to use Add labels to message from Gmail. Which label, on which message, asked for by whom? The screen does not say — and one of its three buttons removes the question for good. What an approval prompt actually is, in the barrier vocabulary, and where the accountability lands.">
+<meta property="og:description" content="Claude wants to use Add labels to message from Gmail. Which label, on which message, asked for by whom? The screen does not say — and one of its three buttons removes the question until somebody changes it back. What an approval prompt actually is, in the barrier vocabulary, and where the accountability lands.">
 <meta property="og:image" content="https://riskmandate.ai/assets/brand/riskmandate-lockup-light.png">
 <meta name="twitter:card" content="summary_large_image">
 <!-- Scaffolded by scripts/site/new-page.mjs. Hand-edited from here on — there is no build step. -->
@@ -236,7 +236,7 @@ table.t td b{color:var(--text)}
   <div class="wrap">
     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
     <nav class="navlinks"><rm-menu></rm-menu></nav>
-      <a class="version" href="versions.html" title="What shipped in v1.41.37">v1.41.37</a>
+      <a class="version" href="versions.html" title="What shipped in v1.41.38">v1.41.38</a>
     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
   </div>
 </header>
@@ -245,7 +245,8 @@ table.t td b{color:var(--text)}
   <div class="wrap">
     <span class="eyebrow"><span class="d"></span>ARTICLE · 19 SEPTEMBER 2026</span>
     <h1>An approval prompt is not a human in the loop.</h1>
-    <p class="sub" style="margin-bottom:20px">A connector asks <strong>Claude wants to use Add labels to message from Gmail</strong> and offers three buttons. It does not say which label, on which message, in which thread, or why the agent asked. The person clicking it is being made accountable for an action they have not been given enough to judge — and one of the three buttons removes the question permanently.</p>
+    <p class="notice" role="note" style="background:var(--card);color:var(--text);border:2px solid var(--gold);font-size:15px;margin-bottom:24px"><strong>This has changed. Checked again on 30 December 2026.</strong> This article describes September 2026. In Auto, where new conversations usually start on the Pro, Max, Ultra and Team plans, Claude may send email without asking you first, unless an automated check flags it as risky. To be asked each time, choose Manual, or set the tools that send to &ldquo;Always ask&rdquo;, where your account has it. <a href="abp-vault-claude-gmail-connector.html">What changed, on the page about Gmail</a>.</p>
+    <p class="sub" style="margin-bottom:20px">A connector asks <strong>Claude wants to use Add labels to message from Gmail</strong> and offers three buttons. It does not say which label, on which message, in which thread, or why the agent asked. The person clicking it is being made accountable for an action they have not been given enough to judge — and one of the three buttons removes the question until somebody changes it back.</p>
     <p class="meta"><b>Shape:</b> Claude with the Gmail connector enabled, the deployment described in <a href="abp-vault-claude-gmail-connector.html">that shape's behaviour policy</a>.</p>
     <p class="meta"><b>Evidence:</b> three prompts of this shape captured by the deployer on an account they run, 16 and 19 September 2026, transcribed in <a href="vaults/claude-gmail-connector/evidence/README.md">the evidence record</a> of <a href="abp-vault-claude-gmail-connector.html">the vault for this shape</a>. Nothing was tested on anybody else's system.</p>
     <p class="meta"><b>This page as markdown:</b> <a href="article-approval-prompts.md">article-approval-prompts.md</a></p>
@@ -317,7 +318,7 @@ table.t td b{color:var(--text)}
     </div>
     <ul class="plist">
       <li><strong>The prompt is per action.</strong> An agent asked to triage a morning's mail takes many actions. Every one of them is a modal in front of the person who asked for the triage.</li>
-      <li><strong>The off switch is one click, and it is permanent.</strong> <em>Always allow</em> is on the same screen as the action it would stop asking about, sits one key away from the default, and is pressed by the account the prompt exists to protect.</li>
+      <li><strong>The off switch is one click, and it stays off until somebody changes it back in the settings.</strong> <em>Always allow</em> is on the same screen as the action it would stop asking about, sits one key away from the default, and is pressed by the account the prompt exists to protect.</li>
       <li><strong>Nothing records that it was pressed.</strong> Not on any screen captured here. The prompt's absence afterwards is the only sign, and an absence is not a record.</li>
       <li><strong>We do not know how often it is pressed.</strong> Neither vendor publishes a figure, and this site has not run a study. It is an open question below, not a statistic — a number nobody has measured does not become true by being obvious.</li>
     </ul>
@@ -401,7 +402,7 @@ table.t td b{color:var(--text)}
     </div>
     <div class="shead" style="margin-top:34px">
       <h2 style="font-size:clamp(22px,2.6vw,28px)">A mandate is the other thing entirely.</h2>
-      <p>This site's own definition, from <a href="grant-gap.html">the grant is not the mandate</a>: a mandate has an issuer, a subject, a scope, an interval and a revocation path — <em>a durable statement somebody who wasn't there can verify afterwards</em>. An approval prompt has none of the five. It is consent to one instance, given by whoever happens to be in the session, recorded nowhere, expiring never once <em>Always allow</em> is pressed. Approving actions one at a time is not a substitute for saying, in advance and in writing, what this agent is here to do.</p>
+      <p>This site's own definition, from <a href="grant-gap.html">the grant is not the mandate</a>: a mandate has an issuer, a subject, a scope, an interval and a revocation path — <em>a durable statement somebody who wasn't there can verify afterwards</em>. An approval prompt has none of the five. It is consent to one instance, given by whoever happens to be in the session. Once <em>Always allow</em> is pressed, no end is stated. Approving actions one at a time is not a substitute for saying, in advance and in writing, what this agent is here to do.</p>
     </div>
   </div>
 </section>
