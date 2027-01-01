@@ -34,10 +34,10 @@ const arg = (flag, fallback) => {
 // the content pages are built from.
 const CHROME_CSS = `:root{
   --bg:#F7F6F2; --bg2:#EFEDE7; --card:#FFFFFF; --ink:#0D0D0C; --canvas:#0A0A09;
-  --text:#1A1917; --muted:#4A4845; --faint:#8A8780; --border:#E2DFD8;
-  --green:#1A7F5A; --green-2:#22c55e; --greenBg:#EBF5F0;
-  --gold:#B45309; --red:#C0392B; --blue:#1D4ED8;
-  --fg:#F7F6F2; --fg-2:rgba(247,246,242,.55); --fg-3:rgba(247,246,242,.32);
+  --text:#1A1917; --muted:#4A4845; --faint:#696660; --border:#E2DFD8;
+  --green:#177350; --green-2:#22c55e; --greenBg:#EBF5F0;
+  --gold:#A84D08; --red:#C0392B; --blue:#1D4ED8;
+  --fg:#F7F6F2; --fg-2:rgba(247,246,242,.55); --fg-3:#8A8A87;
   --line:rgba(247,246,242,.10); --line-2:rgba(247,246,242,.18);
   --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
   --mono:ui-monospace,"SF Mono","JetBrains Mono","Roboto Mono",Menlo,Consolas,monospace;
@@ -107,14 +107,14 @@ rm-menu{display:contents}
 
 /* buttons */
 .btn{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;padding:12px 22px;border-radius:var(--r-sm);cursor:pointer;border:1px solid transparent;font-family:var(--sans);text-decoration:none}
-.btn-green{background:var(--green);color:#fff} .btn-green:hover{background:#16704f}
+.btn-green{background:var(--green);color:#fff} .btn-green:hover{background:#115C40}
 .btn-ghost{background:transparent;color:var(--fg);border-color:var(--line-2)} .btn-ghost:hover{border-color:var(--fg-2)}
 .btn-ghost-dark{background:transparent;color:var(--text);border-color:var(--border)} .btn-ghost-dark:hover{border-color:var(--green);color:var(--green)}
 
 /* dark hero */
 .phero{background:var(--ink);color:var(--fg);padding:88px 24px 84px}
 .phero .wrap{max-width:var(--wrap)}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;font-weight:700;color:var(--green);background:rgba(26,127,90,.18);border:1px solid rgba(26,127,90,.4);border-radius:999px;padding:5px 12px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;font-weight:700;color:var(--green-2);background:rgba(26,127,90,.18);border:1px solid rgba(26,127,90,.4);border-radius:999px;padding:5px 12px}
 .eyebrow .d{width:6px;height:6px;border-radius:50%;background:var(--green-2)}
 .phero h1{font-size:clamp(34px,5.2vw,60px);letter-spacing:-.04em;line-height:1.02;margin:26px 0 0;color:var(--fg);max-width:900px}
 .phero .sub{color:var(--fg-2);font-size:17px;line-height:1.7;max-width:640px;margin-top:24px}
@@ -134,6 +134,7 @@ rm-menu{display:contents}
 .pcta p{color:var(--fg-2);margin-top:16px;font-size:16px;line-height:1.7}
 .pcta .cta-row{justify-content:center}
 .foot{background:var(--canvas);border-top:1px solid var(--line);padding:32px 24px}
+:is(.pcta,.phero,.hcta,.bcta,.acta,.final,.dark) :is(h1,h2) :is(.g,.it,em){color:#1A7F5A} :is(.pcta,.phero,.hcta,.bcta,.acta,.final,.dark) :where(.tag,.m-eyebrow,.rm,.chn){color:var(--green-2)} :where(.pcta,.phero) :where(p,.sub,.meta) a:not(.btn){color:var(--green-2)}
 .foot .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-family:var(--mono);font-size:10px;color:var(--fg-3);max-width:1100px}
 .footlink{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
 .footlink:hover{color:var(--fg-2)}

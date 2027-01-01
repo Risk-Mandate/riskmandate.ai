@@ -33,10 +33,10 @@ const CSS = `
 .ag-hero h1{font-size:clamp(34px,5.2vw,58px);max-width:20ch}
 .ag-hero .sub{margin-top:22px;font-size:17px;line-height:1.7;color:var(--fg-2);max-width:64ch}
 .ag-hero .sub strong{color:var(--fg);font-weight:600}
-.ag-hero .eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;font-weight:700;color:var(--green);background:rgba(26,127,90,.18);border:1px solid rgba(26,127,90,.4);border-radius:999px;padding:5px 12px;margin-bottom:26px}
+.ag-hero .eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;font-weight:700;color:var(--green-2);background:rgba(26,127,90,.18);border:1px solid rgba(26,127,90,.4);border-radius:999px;padding:5px 12px;margin-bottom:26px}
 .ag-hero .eyebrow .d{width:6px;height:6px;border-radius:50%;background:var(--green-2)}
 .ag-hero .meta{margin-top:24px;font-family:var(--mono);font-size:12px;line-height:1.9;color:var(--fg-3);max-width:70ch}
-.ag-hero .meta b{color:var(--fg-2);font-weight:600} .ag-hero .meta a{color:var(--green-2)}
+.ag-hero .meta b{color:var(--fg-2);font-weight:600} .ag-hero .meta a,.ag-hero .sub a{color:var(--green-2)}
 .ag-hero code{font-family:var(--mono);font-size:.92em;color:var(--fg)}
 .ag-sec{padding:72px 0;border-bottom:1px solid var(--border)} .ag-sec.alt{background:var(--bg2)}
 .ag-sec .shead h2{max-width:26ch} .ag-sec .shead p{margin-top:16px;font-size:16px;line-height:1.7;color:var(--muted);max-width:70ch} .ag-sec .shead p+p{margin-top:10px}

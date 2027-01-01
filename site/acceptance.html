@@ -22,11 +22,11 @@
 /* tokens.css — v0.4 palette (lighter, editorial; from the redesign). */
 :root{
   --bg:#F7F6F2; --bg2:#EFEDE7; --card:#FFFFFF; --ink:#0D0D0C; --canvas:#0A0A09;
-  --text:#1A1917; --muted:#4A4845; --faint:#8A8780; --border:#E2DFD8;
-  --green:#1A7F5A; --green-2:#22c55e; --greenBg:#EBF5F0;
-  --gold:#B45309; --goldBg:#FFFBEB; --red:#C0392B; --redBg:#FDF2F1;
+  --text:#1A1917; --muted:#4A4845; --faint:#696660; --border:#E2DFD8;
+  --green:#177350; --green-2:#22c55e; --greenBg:#EBF5F0;
+  --gold:#A84D08; --goldBg:#FFFBEB; --red:#C0392B; --redBg:#FDF2F1;
   --blue:#1D4ED8; --blueBg:#EFF6FF;
-  --fg:#F7F6F2; --fg-2:rgba(247,246,242,.55); --fg-3:rgba(247,246,242,.32);
+  --fg:#F7F6F2; --fg-2:rgba(247,246,242,.55); --fg-3:#8A8A87;
   --line:rgba(247,246,242,.10); --line-2:rgba(247,246,242,.18);
   --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
   --mono:ui-monospace,"SF Mono","JetBrains Mono","Roboto Mono",Menlo,Consolas,monospace;
@@ -60,7 +60,7 @@ p{margin:0}
 
 .btn{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;padding:12px 22px;border-radius:var(--r-sm);cursor:pointer;border:1px solid transparent;transition:transform .12s,background .15s,border-color .15s}
 .btn:active{transform:translateY(1px)}
-.btn-green{background:var(--green);color:#fff} .btn-green:hover{background:#16704f}
+.btn-green{background:var(--green);color:#fff} .btn-green:hover{background:#115C40}
 .btn-ghost{background:transparent;color:var(--fg);border-color:var(--line-2)} .btn-ghost:hover{border-color:var(--fg-2)}
 
 .paper{background:var(--bg)}
@@ -318,7 +318,8 @@ a.ds{display:block;text-decoration:none;color:inherit}
 .ghlink{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:8px;color:var(--muted);border:1px solid transparent}.ghlink:hover{color:var(--text);border-color:var(--border)}
 .footlic{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap}.footlic a{color:inherit}.ccicon{vertical-align:-3px;margin:0 2px}
 @media (max-width:1400px) and (min-width:901px){.ghlink{display:none}header.top .wrap{gap:14px}}
-.footsite{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap}.footsite a{color:inherit}</style>
+.footsite{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap}.footsite a{color:inherit}.brand .rm,.wrap>.eyebrow,.hero-copy .eyebrow,.ai .lab{color:var(--green-2)} .bad{color:#EE8377!important} button.info{color:#E0913F!important} [data-id="RM-001"]>.lvl,[data-id="RM-002"]>.lvl{color:#EE8377!important} [data-id="RM-003"]>.lvl{color:#E0913F!important}
+</style>
 <!-- count --><script defer src="/assets/count/config.js"></script><script defer src="/assets/count/sg-obs-1.6.4.js"></script><script defer src="/assets/count/steps.js"></script><!-- /count -->
 </head>
 <body id="top">
@@ -327,7 +328,7 @@ a.ds{display:block;text-decoration:none;color:inherit}
   <div class="wrap">
     <a class="brand" href="#top"><span class="rm">RM</span> Risk Mandate</a>
     <nav class="navlinks"><rm-menu></rm-menu></nav>
-      <a class="version" href="versions.html" title="What shipped in v1.41.38">v1.41.38</a>
+      <a class="version" href="versions.html" title="What shipped in v1.41.39">v1.41.39</a>
     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
   </div>
 </header>

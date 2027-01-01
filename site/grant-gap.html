@@ -23,10 +23,10 @@
    shared header (desktop dropdowns + mobile drawer), and the new design sections. */
 :root{
   --bg:#F7F6F2; --bg2:#EFEDE7; --card:#FFFFFF; --ink:#0D0D0C; --canvas:#0A0A09;
-  --text:#1A1917; --muted:#4A4845; --faint:#8A8780; --border:#E2DFD8;
-  --green:#1A7F5A; --green-2:#22c55e; --greenBg:#EBF5F0;
-  --gold:#B45309; --red:#C0392B; --blue:#1D4ED8;
-  --fg:#F7F6F2; --fg-2:rgba(247,246,242,.55); --fg-3:rgba(247,246,242,.32);
+  --text:#1A1917; --muted:#4A4845; --faint:#696660; --border:#E2DFD8;
+  --green:#177350; --green-2:#22c55e; --greenBg:#EBF5F0;
+  --gold:#A84D08; --red:#C0392B; --blue:#1D4ED8;
+  --fg:#F7F6F2; --fg-2:rgba(247,246,242,.55); --fg-3:#8A8A87;
   --line:rgba(247,246,242,.10); --line-2:rgba(247,246,242,.18);
   --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
   --mono:ui-monospace,"SF Mono","JetBrains Mono","Roboto Mono",Menlo,Consolas,monospace;
@@ -82,7 +82,7 @@ em{font-style:italic}
 
 /* buttons */
 .btn{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;padding:12px 22px;border-radius:var(--r-sm);cursor:pointer;border:1px solid transparent;font-family:var(--sans)}
-.btn-green{background:var(--green);color:#fff} .btn-green:hover{background:#16704f}
+.btn-green{background:var(--green);color:#fff} .btn-green:hover{background:#115C40}
 .btn-ghost{background:transparent;color:var(--fg);border-color:var(--line-2)} .btn-ghost:hover{border-color:var(--fg-2)}
 .btn-ghost-dark{background:transparent;color:var(--text);border-color:var(--border)} .btn-ghost-dark:hover{border-color:var(--green);color:var(--green)}
 
@@ -99,7 +99,7 @@ em{font-style:italic}
 .g{color:var(--green)}
 .cta-row{display:flex;flex-wrap:wrap;gap:11px;margin-top:30px}
 .btn{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;padding:12px 22px;border-radius:var(--r-sm);cursor:pointer;border:1px solid transparent;font-family:var(--sans)}
-.btn-green{background:var(--green);color:#fff}.btn-green:hover{background:#16704f}
+.btn-green{background:var(--green);color:#fff}.btn-green:hover{background:#115C40}
 .btn-ghost{background:transparent;color:var(--fg);border-color:var(--line-2)}.btn-ghost:hover{border-color:var(--fg-2)}
 .btn-ghost-dark{background:transparent;color:var(--text);border-color:var(--border)}.btn-ghost-dark:hover{border-color:var(--green);color:var(--green)}
 
@@ -243,6 +243,7 @@ p{margin:0}
 .hcta p{color:var(--fg-2);margin-top:16px;font-size:16px;line-height:1.7}
 .hcta .cta-row{justify-content:center}
 .foot{background:var(--canvas);border-top:1px solid var(--line);padding:32px 24px}
+:is(.pcta,.phero,.hcta,.bcta,.acta,.final,.dark) :is(h1,h2) :is(.g,.it,em){color:#1A7F5A} :is(.pcta,.phero,.hcta,.bcta,.acta,.final,.dark) :where(.tag,.m-eyebrow,.rm,.chn){color:var(--green-2)} :where(.pcta,.phero) :where(p,.sub,.meta) a:not(.btn){color:var(--green-2)}
 .foot .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-family:var(--mono);font-size:10px;color:var(--fg-3);max-width:1100px}
 .footlink{background:none;border:0;padding:0;font:inherit;color:var(--fg-3);cursor:pointer;text-decoration:underline;text-underline-offset:2px}
 .footlink:hover{color:var(--fg-2)}
@@ -341,7 +342,8 @@ a.ds{display:block;text-decoration:none;color:inherit}
 .ghlink{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:8px;color:var(--muted);border:1px solid transparent}.ghlink:hover{color:var(--text);border-color:var(--border)}
 .footlic{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap}.footlic a{color:inherit}.ccicon{vertical-align:-3px;margin:0 2px}
 @media (max-width:1400px) and (min-width:901px){.ghlink{display:none}header.top .wrap{gap:14px}}
-.footsite{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap}.footsite a{color:inherit}</style>
+.footsite{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap}.footsite a{color:inherit}.rm{color:var(--green-2)} .hv-aud>span{color:#8A8A87} .mc-id,.mc-kicker,.mc-cell .k,.mc-cell em,.ct-head>span,[class^="mc-"] em{color:#8A8A87}
+</style>
 <!-- count --><script defer src="/assets/count/config.js"></script><script defer src="/assets/count/sg-obs-1.6.4.js"></script><script defer src="/assets/count/steps.js"></script><!-- /count -->
 </head>
 <body id="top">
@@ -350,7 +352,7 @@ a.ds{display:block;text-decoration:none;color:inherit}
   <div class="wrap">
     <a class="brand" href="index.html"><span class="rm">RM</span> RiskMandate</a>
     <nav class="navlinks"><rm-menu></rm-menu></nav>
-      <a class="version" href="versions.html" title="What shipped in v1.41.38">v1.41.38</a>
+      <a class="version" href="versions.html" title="What shipped in v1.41.39">v1.41.39</a>
     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
   </div>
 </header>

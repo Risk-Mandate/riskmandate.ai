@@ -23,10 +23,10 @@
 /* index.css — self-contained: the shared chrome, then the partner design. */
 :root{
   --bg:#F7F6F2; --bg2:#EFEDE7; --card:#FFFFFF; --ink:#0D0D0C; --canvas:#0A0A09;
-  --text:#1A1917; --muted:#4A4845; --faint:#8A8780; --border:#E2DFD8;
-  --green:#1A7F5A; --green-2:#22c55e; --greenBg:#EBF5F0;
-  --gold:#B45309; --red:#C0392B; --blue:#1D4ED8;
-  --fg:#F7F6F2; --fg-2:rgba(247,246,242,.55); --fg-3:rgba(247,246,242,.32);
+  --text:#1A1917; --muted:#4A4845; --faint:#696660; --border:#E2DFD8;
+  --green:#177350; --green-2:#22c55e; --greenBg:#EBF5F0;
+  --gold:#A84D08; --red:#C0392B; --blue:#1D4ED8;
+  --fg:#F7F6F2; --fg-2:rgba(247,246,242,.55); --fg-3:#8A8A87;
   --line:rgba(247,246,242,.10); --line-2:rgba(247,246,242,.18);
   --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
   --mono:ui-monospace,"SF Mono","JetBrains Mono","Roboto Mono",Menlo,Consolas,monospace;
@@ -96,14 +96,14 @@ rm-menu{display:contents}
 
 /* buttons */
 .btn{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;padding:12px 22px;border-radius:var(--r-sm);cursor:pointer;border:1px solid transparent;font-family:var(--sans);text-decoration:none}
-.btn-green{background:var(--green);color:#fff} .btn-green:hover{background:#16704f}
+.btn-green{background:var(--green);color:#fff} .btn-green:hover{background:#115C40}
 .btn-ghost{background:transparent;color:var(--fg);border-color:var(--line-2)} .btn-ghost:hover{border-color:var(--fg-2)}
 .btn-ghost-dark{background:transparent;color:var(--text);border-color:var(--border)} .btn-ghost-dark:hover{border-color:var(--green);color:var(--green)}
 
 /* dark hero */
 .phero{background:var(--ink);color:var(--fg);padding:88px 24px 84px}
 .phero .wrap{max-width:var(--wrap)}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;font-weight:700;color:var(--green);background:rgba(26,127,90,.18);border:1px solid rgba(26,127,90,.4);border-radius:999px;padding:5px 12px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;font-weight:700;color:var(--green-2);background:rgba(26,127,90,.18);border:1px solid rgba(26,127,90,.4);border-radius:999px;padding:5px 12px}
 .eyebrow .d{width:6px;height:6px;border-radius:50%;background:var(--green-2)}
 .phero h1{font-size:clamp(34px,5.2vw,60px);letter-spacing:-.04em;line-height:1.02;margin:26px 0 0;color:var(--fg);max-width:900px}
 .phero .sub{color:var(--fg-2);font-size:17px;line-height:1.7;max-width:640px;margin-top:24px}
@@ -123,6 +123,7 @@ rm-menu{display:contents}
 .pcta p{color:var(--fg-2);margin-top:16px;font-size:16px;line-height:1.7}
 .pcta .cta-row{justify-content:center}
 .foot{background:var(--canvas);border-top:1px solid var(--line);padding:32px 24px}
+:is(.pcta,.phero,.hcta,.bcta,.acta,.final,.dark) :is(h1,h2) :is(.g,.it,em){color:#1A7F5A} :is(.pcta,.phero,.hcta,.bcta,.acta,.final,.dark) :where(.tag,.m-eyebrow,.rm,.chn){color:var(--green-2)} :where(.pcta,.phero) :where(p,.sub,.meta) a:not(.btn){color:var(--green-2)}
 .foot .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-family:var(--mono);font-size:10px;color:var(--fg-3);max-width:1100px}
 .footlink{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
 .footlink:hover{color:var(--fg-2)}
@@ -1281,7 +1282,7 @@ rm-menu{display:contents}
 *{box-sizing:border-box}
 .rmx{font-family:'Geist',ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;color:#101613;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 .rmx .mono{font-family:'Geist Mono',ui-monospace,'SF Mono',Menlo,monospace}
-.rmx a{color:#1A7F5A}
+.rmx a{color:#177350}
 .rmx a:hover{color:#136246}
 .rmx a:focus-visible,.rmx button:focus-visible{outline:2px solid #1A7F5A;outline-offset:3px}
 .rmx button{font:inherit;cursor:pointer}
@@ -1371,13 +1372,13 @@ rm-menu{display:contents}
 .rmx .nav-links{display:none !important}
 .rmx .phone{width:100% !important;max-width:320px}
 }
-.rmx a{color:#1A7F5A}.rmx a:hover{color:#136246}
+.rmx a{color:#177350}.rmx a:hover{color:#136246}
 .rmx h1,.rmx h2{font-family:inherit}
-.rmx-note{max-width:1240px;margin:0 auto;padding:14px 40px 0;font-family:ui-monospace,Menlo,monospace;font-size:12px;line-height:1.7;color:#5F6863}.rmx-note b{color:#101613}.rmx-note a{color:#1A7F5A}
+.rmx-note{max-width:1240px;margin:0 auto;padding:14px 40px 0;font-family:ui-monospace,Menlo,monospace;font-size:12px;line-height:1.7;color:#5F6863}.rmx-note b{color:#101613}.rmx-note a{color:#177350}
 @media (max-width:600px){.rmx-note{padding:14px 20px 0}}
 
 .rmx .rx-role{background:#FFFFFF;border:1px solid #E2E6E2;border-radius:18px;padding:22px 22px 24px}
-.rmx .rx-role .k{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#1A7F5A}
+.rmx .rx-role .k{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#177350}
 .rmx .rx-role h3{margin:10px 0 8px;font-size:20px;letter-spacing:-.02em;font-weight:600;color:#101613}
 .rmx .rx-role p{margin:0;font-size:15px;line-height:1.55;color:#4A524D}
 .rmx .rx-role.dark{background:#07140F;border-color:#07140F}.rmx .rx-role.dark h3{color:#E8F0EC}.rmx .rx-role.dark p{color:rgba(232,240,236,.75)}.rmx .rx-role.dark .k{color:#4BE3A2}
@@ -1388,7 +1389,7 @@ rm-menu{display:contents}
 .rmx .rx-ten b{display:block;color:#101613;margin-bottom:2px}
 .rmx .rx-mat{border:1px solid #E2E6E2;border-radius:16px;overflow:hidden}
 .rmx .rx-mat>div{display:grid;grid-template-columns:1.4fr 1fr;font-size:15px;line-height:1.5}.rmx .rx-mat>div+div{border-top:1px solid #EEF1EE}
-.rmx .rx-mat span{padding:12px 16px;color:#4A524D}.rmx .rx-mat span:first-child{color:#101613}.rmx .rx-mat .live{color:#1A7F5A;font-weight:600}
+.rmx .rx-mat span{padding:12px 16px;color:#4A524D}.rmx .rx-mat span:first-child{color:#101613}.rmx .rx-mat .live{color:#177350;font-weight:600}
 @media (max-width:900px){.rmx #roles .g2,.rmx .rx-ten,.rmx .rx-mat>div{grid-template-columns:minmax(0,1fr) !important}}
 .rmx .rx-cap{margin:72px auto 0;max-width:46em;text-align:center;font-size:15px;line-height:1.6;color:#4A524D}.rmx .rx-cap b{color:#101613}
 @media (max-width:900px){.rmx .rx-cap{margin-top:24px}}
@@ -1401,7 +1402,7 @@ rm-menu{display:contents}
   <div class="wrap">
     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
     <nav class="navlinks"><rm-menu></rm-menu></nav>
-      <a class="version" href="versions.html" title="What shipped in v1.41.38">v1.41.38</a>
+      <a class="version" href="versions.html" title="What shipped in v1.41.39">v1.41.39</a>
     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
   </div>
 </header>
@@ -1736,7 +1737,7 @@ rm-menu{display:contents}
 </div>
 <div class="g2" style="width:100%;max-width:1060px;display:grid;grid-template-columns:minmax(0, 1.45fr) minmax(0, 1fr);gap:20px;align-items:stretch">
 <div style="display:flex;flex-direction:column;gap:16px">
-<div id="rmx-levels" class="g2" style="display:grid;grid-template-columns:repeat(2, minmax(0, 1fr));gap:10px"><button type="button" class="pchip" data-level="1" aria-pressed="false"><span style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;background:#F2F4F1;flex:0 0 36px;font-weight:600;font-size:15px">1</span><span style="display:flex;flex-direction:column;gap:2px;flex:1;min-width:0"><span style="font-size:15px;font-weight:600">The pack, downloaded</span><span style="font-size:13px;color:#4A524D">£10, one price, once</span></span><span class="rmx-tick"></span></button><button type="button" class="pchip" data-level="2" aria-pressed="false"><span style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;background:#F2F4F1;flex:0 0 36px;font-weight:600;font-size:15px">2</span><span style="display:flex;flex-direction:column;gap:2px;flex:1;min-width:0"><span style="font-size:15px;font-weight:600">A working vault</span><span style="font-size:13px;color:#4A524D">£50, one price, once</span></span><span class="rmx-tick"></span></button><button type="button" class="pchip pchip-on" data-level="3" aria-pressed="true"><span style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;background:#F2F4F1;flex:0 0 36px;font-weight:600;font-size:15px">3</span><span style="display:flex;flex-direction:column;gap:2px;flex:1;min-width:0"><span style="font-size:15px;font-weight:600">Corrected for your situation</span><span style="font-size:13px;color:#4A524D">£500, one price, once · <b style="color:#1A7F5A">start here</b></span></span><span class="rmx-tick"></span></button><button type="button" class="pchip" data-level="4" aria-pressed="false"><span style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;background:#F2F4F1;flex:0 0 36px;font-weight:600;font-size:15px">4</span><span style="display:flex;flex-direction:column;gap:2px;flex:1;min-width:0"><span style="font-size:15px;font-weight:600">Two sessions, and a professional signs it</span><span style="font-size:13px;color:#4A524D">£1,500, one price, once</span></span><span class="rmx-tick"></span></button></div>
+<div id="rmx-levels" class="g2" style="display:grid;grid-template-columns:repeat(2, minmax(0, 1fr));gap:10px"><button type="button" class="pchip" data-level="1" aria-pressed="false"><span style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;background:#F2F4F1;flex:0 0 36px;font-weight:600;font-size:15px">1</span><span style="display:flex;flex-direction:column;gap:2px;flex:1;min-width:0"><span style="font-size:15px;font-weight:600">The pack, downloaded</span><span style="font-size:13px;color:#4A524D">£10, one price, once</span></span><span class="rmx-tick"></span></button><button type="button" class="pchip" data-level="2" aria-pressed="false"><span style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;background:#F2F4F1;flex:0 0 36px;font-weight:600;font-size:15px">2</span><span style="display:flex;flex-direction:column;gap:2px;flex:1;min-width:0"><span style="font-size:15px;font-weight:600">A working vault</span><span style="font-size:13px;color:#4A524D">£50, one price, once</span></span><span class="rmx-tick"></span></button><button type="button" class="pchip pchip-on" data-level="3" aria-pressed="true"><span style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;background:#F2F4F1;flex:0 0 36px;font-weight:600;font-size:15px">3</span><span style="display:flex;flex-direction:column;gap:2px;flex:1;min-width:0"><span style="font-size:15px;font-weight:600">Corrected for your situation</span><span style="font-size:13px;color:#4A524D">£500, one price, once · <b style="color:#177350">start here</b></span></span><span class="rmx-tick"></span></button><button type="button" class="pchip" data-level="4" aria-pressed="false"><span style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;background:#F2F4F1;flex:0 0 36px;font-weight:600;font-size:15px">4</span><span style="display:flex;flex-direction:column;gap:2px;flex:1;min-width:0"><span style="font-size:15px;font-weight:600">Two sessions, and a professional signs it</span><span style="font-size:13px;color:#4A524D">£1,500, one price, once</span></span><span class="rmx-tick"></span></button></div>
 <p style="margin:0;font-size:14px;line-height:1.5;color:#4A524D">Prices are in pounds, per agent, per deployment, paid once at the store; no subscription. These four are what we can deliver today. Level 3 is where most people start, and it is the one we are doing with early users at no cost: <a href="early-access.html">register for early access</a>, say which agent, and we build it and correct it with you in exchange for telling us where it is wrong. What comes next, and at what price, we will learn from those conversations. The full table is on <a href="pricing.html">the pricing page</a>.</p>
 </div>
 <div style="background:#07140F;color:#E8F0EC;border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:24px">

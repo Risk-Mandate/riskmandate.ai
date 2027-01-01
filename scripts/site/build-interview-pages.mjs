@@ -94,7 +94,7 @@ function cut(name, title, desc, body) {
   head = head.replace(/(<meta property="og:title" content=")[^"]*(")/, `$1${esc(title)}$2`);
   head = head.replace(/(<meta property="og:description" content=")[^"]*(")/, `$1${esc(desc)}$2`);
   head = head.split('pricing.html').join(`${name}.html`).split('href="pricing.md"').join(`href="${name}.md"`);
-  head = head.replace('</style>', CSS + '</style>');
+  head = head.replace('</style>', CSS + '.btn-ghost-dark{background:transparent;color:var(--text);border-color:var(--border)} .btn-ghost-dark:hover{border-color:var(--green);color:var(--green)}\n</style>');
   const bodyStart = donor.indexOf('<body'), scriptAt = donor.indexOf('<script>', bodyStart);
   const donorBody = donor.slice(bodyStart, scriptAt);
   const hdr  = donorBody.match(/<header class="top">.*?<\/header>/s)[0];
@@ -183,7 +183,7 @@ ${(p.editor_notes || []).map((n) => `      <p class="iv-note"><b>Note, ${esc(nic
         <h2>One email, <span class="g">with the summary pasted in.</span></h2>
         <p>Copy the summary the assistant writes at the end, and paste it into an email. Thank you: this is the most useful ${words(p.minutes)} anybody can give RiskMandate right now.</p>
       </div>
-      <div class="cta-row"><a class="btn btn-green" href="${esc(mail)}">Email the summary</a><a class="btn btn-ghost" href="index.html">What RiskMandate is</a></div>
+      <div class="cta-row"><a class="btn btn-green" href="${esc(mail)}">Email the summary</a><a class="btn btn-ghost-dark" href="index.html">What RiskMandate is</a></div>
     </div>
   </section>
 

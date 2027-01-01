@@ -105,6 +105,7 @@ if (CANDIDATES) {
 // ------------------------------------------------------------------ the page frame
 const CSS = `
 /* rules — built by scripts/site/build-rules.mjs */
+.btn-ghost-dark{background:transparent;color:var(--text);border-color:var(--border)} .btn-ghost-dark:hover{border-color:var(--green);color:var(--green)}
 .ru-note{font-size:15px;line-height:1.75;color:var(--muted);max-width:880px;margin-top:16px}
 .ru-note b,.ru-note em{color:var(--text)}.ru-note a,.ru-card a,.ru-t a{color:var(--green)}
 .ru-k{font-family:var(--mono);font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
@@ -275,7 +276,7 @@ function indexPage() {
       <h2>A rule is one row. <span class="g">The ABP is every row, for your agent.</span></h2>
       <p>Each rule is one capability from the twenty-three an Agent Behaviour Policy describes. When one rule makes sense and you want the rest, the next step is the whole picture for the agent you actually run: everything it can reach, what you authorised, the gap, and what stands in the way of each thing.</p>
     </div>
-    <div class="cta-row" style="margin-top:22px"><a class="btn btn-green" href="/agent-behaviour-policy.html">See the sixteen examples</a><a class="btn btn-ghost" href="/pricing.html">The four levels</a><a class="btn btn-ghost" href="/early-access.html">Level 3 at no cost, for early users</a></div>
+    <div class="cta-row" style="margin-top:22px"><a class="btn btn-green" href="/agent-behaviour-policy.html">See the sixteen examples</a><a class="btn btn-ghost-dark" href="/pricing.html">The four levels</a><a class="btn btn-ghost-dark" href="/early-access.html">Level 3 at no cost, for early users</a></div>
   </div>
 </section>
 
@@ -410,7 +411,7 @@ function rulePage(r) {
       <h2>A rule is one row. <span class="g">The ABP is every row, for your agent.</span></h2>
       <p>If this one made sense, the Agent Behaviour Policy is the same idea for everything your agent can reach: what it can do, what you authorised, the gap, and what stands in the way of each thing.</p>
     </div>
-    <div class="cta-row" style="margin-top:22px"><a class="btn btn-green" href="/early-access.html">Level 3 at no cost, for early users</a><a class="btn btn-ghost" href="/pricing.html">The four levels</a><a class="btn btn-ghost" href="${HERE}">More rules</a></div>
+    <div class="cta-row" style="margin-top:22px"><a class="btn btn-green" href="/early-access.html">Level 3 at no cost, for early users</a><a class="btn btn-ghost-dark" href="/pricing.html">The four levels</a><a class="btn btn-ghost-dark" href="${HERE}">More rules</a></div>
     <p class="ru-note" style="margin-top:26px"><span class="ru-k">Versions</span></p>
     <ul class="ru-list">${r.changelog.map((c) => `<li><b>v${esc(c.version)}</b> · ${esc(niceDate(c.date))} · ${esc(c.what)}</li>`).join('')}</ul>
   </div>

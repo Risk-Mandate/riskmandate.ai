@@ -359,7 +359,7 @@ const notFound = (ps) => `<!doctype html>
 <style>
 :root{
   --bg:#F7F6F2; --card:#FFFFFF; --text:#1A1917; --muted:#4A4845; --border:#E2DFD8;
-  --green:#1A7F5A;
+  --green:#177350;
   --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
   --mono:ui-monospace,"SF Mono","JetBrains Mono","Roboto Mono",Menlo,Consolas,monospace;
 }
