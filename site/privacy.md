@@ -136,10 +136,10 @@ Until 31 December 2026, the contact page and the early-access page each had a fo
 
 - **What left your browser:** a message encrypted to the key published in [the site agent's contact file](/.well-known/sgit-agents.json). The page checked the key against its fingerprint first.
 - **Where it went:** to the vault host, `dev.send.sgraph.ai`, into a write-only lane on the agent's private vault. The host saw a size, a time and your IP address. It can not read the message.
-- **Who can read it:** whoever holds the key of that vault. The page promised that a person reads it within a working day. We do not promise that any more.
-- **If you heard nothing, or want it deleted,** write to [agent@riskmandate.ai](mailto:agent@riskmandate.ai).
+- **Who reads it:** only the key of that vault opens it. The page promised that a person reads it within a working day. As far as we know, nobody reads these messages at the moment.
+- **What you can do:** write again, to [agent@riskmandate.ai](mailto:agent@riskmandate.ai). If you want your message deleted, say so there.
 
-## An email is an email, and a person reads it.
+## An email is an email. This is what we do with it.
 
 - **What we get:** your email address and whatever you put in the message. No form builder, and no automatic list.
 - **Who reads it:** an AI agent of ours reads the mailbox, and Dinis Cruz, who runs RiskMandate, sees it too. We may keep a record of who wrote and what there is to do.

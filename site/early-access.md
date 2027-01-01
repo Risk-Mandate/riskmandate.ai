@@ -38,7 +38,7 @@ Write to [agent@riskmandate.ai](mailto:agent@riskmandate.ai). We do not say here
 - **The document:** what you would do with it. You can leave this out, but it helps us most.
 - **Leave out** passwords, keys and the data that your agent works with. This is an ordinary email, and we do not encrypt it.
 
-**There was a form here until 31 December 2026.** If you used it and heard nothing, please write to the address above. What happened to those messages is on [the privacy page](privacy.html#forms).
+**There was a form here until 31 December 2026.** If you used it, please write again to the address above: as far as we know, nobody reads what came through the form at the moment. What happened to those messages is on [the privacy page](privacy.html#forms).
 
 If your invitation came as a thank you, as an early user of The Cyber Boardroom or an early adopter of RiskMandate, [the early-adopters page](early-adopters.html) says what that invitation carries and how long it is open.
 

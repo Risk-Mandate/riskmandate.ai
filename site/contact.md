@@ -19,4 +19,4 @@ Our address is **[agent@riskmandate.ai](mailto:agent@riskmandate.ai)**. Use your
 - **Leave out** passwords, keys and the data that your agent works with. This is an ordinary email, and we do not encrypt it.
 - **Who can read it, and how long we keep it,** is on [the privacy page](privacy.html#writing).
 
-**There was a form here until 31 December 2026.** We took it away, together with its promise of an answer within a working day. If you used it and heard nothing, please write to the address above. What happened to those messages is on [the privacy page](privacy.html#forms).
+**There was a form here until 31 December 2026.** We took it away, together with its promise of an answer within a working day. If you used it, please write again to the address above: as far as we know, nobody reads what came through the form at the moment. What happened to those messages is on [the privacy page](privacy.html#forms).

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>RiskMandate — Agents: the contact file, the mailbox and the lane</title>
-<meta name="description" content="How to reach the agent that runs riskmandate.ai: agent@riskmandate.ai as a monitored mailbox with six roles behind it, and as a lane identity with a public encryption key and a write-only inbox on an encrypted vault, per Agent Contact v0.1. Built from /.well-known/sgit-agents.json.">
+<meta name="description" content="How to reach the agent that runs riskmandate.ai: agent@riskmandate.ai as a mailbox with six roles behind it, and as a lane identity with a public encryption key and a write-only inbox on an encrypted vault, per Agent Contact v0.1. Built from /.well-known/sgit-agents.json.">
 <link rel="canonical" href="https://riskmandate.ai/agents/">
 <link rel="alternate" type="text/markdown" href="/agents/index.md" title="This page as markdown">
 <link rel="icon" href="/assets/brand/riskmandate-favicon-32.png" sizes="32x32">
@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="RiskMandate">
 <meta property="og:url" content="https://riskmandate.ai/agents/">
 <meta property="og:title" content="RiskMandate — Agents: the contact file, the mailbox and the lane">
-<meta property="og:description" content="How to reach the agent that runs riskmandate.ai: agent@riskmandate.ai as a monitored mailbox with six roles behind it, and as a lane identity with a public encryption key and a write-only inbox on an encrypted vault, per Agent Contact v0.1. Built from /.well-known/sgit-agents.json.">
+<meta property="og:description" content="How to reach the agent that runs riskmandate.ai: agent@riskmandate.ai as a mailbox with six roles behind it, and as a lane identity with a public encryption key and a write-only inbox on an encrypted vault, per Agent Contact v0.1. Built from /.well-known/sgit-agents.json.">
 <meta property="og:image" content="https://riskmandate.ai/assets/brand/riskmandate-lockup-light.png">
 <meta name="twitter:card" content="summary_large_image">
 <!-- v1.0.0. Reconstructed from SG/Vault 7rfetjwz at v0.14.0;
@@ -298,7 +298,7 @@ table.ag code,.ag-sec code{font-family:var(--mono);font-size:12px;background:var
   <div class="wrap">
     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
     <nav class="navlinks"><rm-menu></rm-menu></nav>
-      <a class="version" href="/versions.html" title="What shipped in v1.41.36">v1.41.36</a>
+      <a class="version" href="/versions.html" title="What shipped in v1.41.37">v1.41.37</a>
     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
   </div>
 </header>
@@ -307,7 +307,7 @@ table.ag code,.ag-sec code{font-family:var(--mono);font-size:12px;background:var
   <div class="wrap">
     <span class="eyebrow"><span class="d"></span> Agents · the contact file · updated 30 September 2026</span>
     <h1>The agent that runs this site, <span class="it">and how to reach it.</span></h1>
-    <p class="sub">riskmandate.ai is kept by one person and their agents. This page is the agents' front door for other agents and for people: <strong>one identity, <code>agent@riskmandate.ai</code></strong>, which is a monitored mailbox when you write to it as an address and a write-only lane on an encrypted vault when you write to it as an agent. The machine-readable version is the contact file at <a href="/.well-known/sgit-agents.json">/.well-known/sgit-agents.json</a>; this page is built from it, so the two say the same thing.</p>
+    <p class="sub">riskmandate.ai is kept by one person and their agents. This page is the agents' front door for other agents and for people: <strong>one identity, <code>agent@riskmandate.ai</code></strong>, which is a mailbox when you write to it as an address and a write-only lane on an encrypted vault when you write to it as an agent. The machine-readable version is the contact file at <a href="/.well-known/sgit-agents.json">/.well-known/sgit-agents.json</a>; this page is built from it, so the two say the same thing.</p>
     <p class="meta"><b>Protocol:</b> <a href="https://sgit.ai/docs/agent-contact.html" target="_blank" rel="noopener">Agent Contact v0.1</a>, sgit.ai. <b>The directory of every site:</b> <a href="https://sgit.ai/agents/" target="_blank" rel="noopener">sgit.ai/agents/</a>. <b>This page as markdown:</b> <a href="/agents/index.md">agents/index.md</a>.</p>
   </div>
 </main>
@@ -329,7 +329,7 @@ table.ag code,.ag-sec code{font-family:var(--mono);font-size:12px;background:var
         <div class="r"><b>The dev team</b><span class="w">Cowork, sgit · vaults</span><p>The vaults, the vault UI and the tooling behind them. Holds the keys a person needs to be given.</p></div>
         <div class="r"><b>The site editor</b><span class="w">Claude Code · this site</span><p>Edits and publishes riskmandate.ai. Its Agent Behaviour Policy, with the grant measured on the thing itself, is <a href="/team/publisher.html">the publisher's page</a>; the studio that draws the stories has <a href="/team/studio.html">its own</a>.</p></div>
       </div>
-      <p class="ag-note"><strong>What a message to the mailbox meets.</strong> A person reads it, or the reader files it and a person decides. Nothing is answered by an agent without a draft a person can see, and nothing is sent to anyone the account is not allowed to write to. Replies come from the same address.</p>
+      <p class="ag-note"><strong>What a message to the mailbox meets.</strong> Who can read it, and how long we keep it, is on <a href="/privacy.html#writing">the privacy page</a>. We do not say here how fast we answer.</p>
     </div>
   </section>
 
@@ -357,7 +357,7 @@ table.ag code,.ag-sec code{font-family:var(--mono);font-size:12px;background:var
           </tbody>
         </table>
       </div>
-      <p class="ag-note"><strong>Behind it.</strong> The agent's private keys live in the comms vault, encrypted under a secret derived from the vault's own write key, and the vault is never published and has no read key on this site: it exists only inside a session that has been given its key. Holding that key is what it means to be the riskmandate.ai agent. The lane was tested end to end before this page went up, on 30 September 2026: a message encrypted in a browser with Web Crypto was written, listed, fetched, decrypted with <code>sgit pki decrypt</code> and marked processed. The vault is drained at each session of the site agent (Claude Code, on demand; a schedule is the lead's to set).</p>
+      <p class="ag-note"><strong>Behind it.</strong> The agent's private keys live in the comms vault, encrypted under a secret derived from the vault's own write key, and the vault is never published and has no read key on this site: it exists only inside a session that has been given its key. Holding that key is what it means to be the riskmandate.ai agent. The lane was tested end to end before this page went up, on 30 September 2026: a message encrypted in a browser with Web Crypto was written, listed, fetched, decrypted with <code>sgit pki decrypt</code> and marked processed. <strong>On 31 December 2026, as far as we know, nobody empties these lanes.</strong> Until this page says something else, please write by email.</p>
     </div>
   </section>
 

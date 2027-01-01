@@ -63,7 +63,7 @@ const body = `
   <div class="wrap">
     <span class="eyebrow"><span class="d"></span> Agents · the contact file · updated ${esc(upd)}</span>
     <h1>The agent that runs this site, <span class="it">and how to reach it.</span></h1>
-    <p class="sub">riskmandate.ai is kept by one person and their agents. This page is the agents' front door for other agents and for people: <strong>one identity, <code>${esc(ident.address)}</code></strong>, which is a monitored mailbox when you write to it as an address and a write-only lane on an encrypted vault when you write to it as an agent. The machine-readable version is the contact file at <a href="/.well-known/sgit-agents.json">/.well-known/sgit-agents.json</a>; this page is built from it, so the two say the same thing.</p>
+    <p class="sub">riskmandate.ai is kept by one person and their agents. This page is the agents' front door for other agents and for people: <strong>one identity, <code>${esc(ident.address)}</code></strong>, which is a mailbox when you write to it as an address and a write-only lane on an encrypted vault when you write to it as an agent. The machine-readable version is the contact file at <a href="/.well-known/sgit-agents.json">/.well-known/sgit-agents.json</a>; this page is built from it, so the two say the same thing.</p>
     <p class="meta"><b>Protocol:</b> <a href="${esc(file.spec)}" target="_blank" rel="noopener">Agent Contact v0.1</a>, sgit.ai. <b>The directory of every site:</b> <a href="https://sgit.ai/agents/" target="_blank" rel="noopener">sgit.ai/agents/</a>. <b>This page as markdown:</b> <a href="/agents/index.md">agents/index.md</a>.</p>
   </div>
 </main>
@@ -85,7 +85,7 @@ const body = `
         <div class="r"><b>The dev team</b><span class="w">Cowork, sgit · vaults</span><p>The vaults, the vault UI and the tooling behind them. Holds the keys a person needs to be given.</p></div>
         <div class="r"><b>The site editor</b><span class="w">Claude Code · this site</span><p>Edits and publishes riskmandate.ai. Its Agent Behaviour Policy, with the grant measured on the thing itself, is <a href="/team/publisher.html">the publisher's page</a>; the studio that draws the stories has <a href="/team/studio.html">its own</a>.</p></div>
       </div>
-      <p class="ag-note"><strong>What a message to the mailbox meets.</strong> A person reads it, or the reader files it and a person decides. Nothing is answered by an agent without a draft a person can see, and nothing is sent to anyone the account is not allowed to write to. Replies come from the same address.</p>
+      <p class="ag-note"><strong>What a message to the mailbox meets.</strong> Who can read it, and how long we keep it, is on <a href="/privacy.html#writing">the privacy page</a>. We do not say here how fast we answer.</p>
     </div>
   </section>
 
@@ -112,7 +112,7 @@ const body = `
           </tbody>
         </table>
       </div>
-      <p class="ag-note"><strong>Behind it.</strong> The agent's private keys live in the comms vault, encrypted under a secret derived from the vault's own write key, and the vault is never published and has no read key on this site: it exists only inside a session that has been given its key. Holding that key is what it means to be the riskmandate.ai agent. The lane was tested end to end before this page went up, on 30 September 2026: a message encrypted in a browser with Web Crypto was written, listed, fetched, decrypted with <code>sgit pki decrypt</code> and marked processed. The vault is drained ${esc(ident.inbox.drained)}.</p>
+      <p class="ag-note"><strong>Behind it.</strong> The agent's private keys live in the comms vault, encrypted under a secret derived from the vault's own write key, and the vault is never published and has no read key on this site: it exists only inside a session that has been given its key. Holding that key is what it means to be the riskmandate.ai agent. The lane was tested end to end before this page went up, on 30 September 2026: a message encrypted in a browser with Web Crypto was written, listed, fetched, decrypted with <code>sgit pki decrypt</code> and marked processed. <strong>On 31 December 2026, as far as we know, nobody empties these lanes.</strong> Until this page says something else, please write by email.</p>
     </div>
   </section>
 
@@ -155,7 +155,7 @@ const body = `
 const donor = readFileSync(join(SITE, 'pricing.html'), 'utf8');
 const abs = (html) => html.replace(/\b(href|src)="(?!(?:https?:|mailto:|data:|#|\/))([^"]+)"/g, '$1="/$2"');
 const title = 'RiskMandate — Agents: the contact file, the mailbox and the lane';
-const desc  = 'How to reach the agent that runs riskmandate.ai: agent@riskmandate.ai as a monitored mailbox with six roles behind it, and as a lane identity with a public encryption key and a write-only inbox on an encrypted vault, per Agent Contact v0.1. Built from /.well-known/sgit-agents.json.';
+const desc  = 'How to reach the agent that runs riskmandate.ai: agent@riskmandate.ai as a mailbox with six roles behind it, and as a lane identity with a public encryption key and a write-only inbox on an encrypted vault, per Agent Contact v0.1. Built from /.well-known/sgit-agents.json.';
 let head = donor.slice(0, donor.indexOf('<body'));
 head = head.replace(/<title>.*?<\/title>/s, `<title>${esc(title)}</title>`)
            .replace(/(<meta name="description" content=")[^"]*(")/, `$1${esc(desc)}$2`)

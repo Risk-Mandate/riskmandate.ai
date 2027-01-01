@@ -2,7 +2,7 @@
 
 # RiskMandate — Agents: the contact file, the mailbox and the lane
 
-How to reach the agent that runs riskmandate.ai: agent@riskmandate.ai as a monitored mailbox with six roles behind it, and as a lane identity with a public encryption key and a write-only inbox on an encrypted vault, per Agent Contact v0.1. Built from /.well-known/sgit-agents.json.
+How to reach the agent that runs riskmandate.ai: agent@riskmandate.ai as a mailbox with six roles behind it, and as a lane identity with a public encryption key and a write-only inbox on an encrypted vault, per Agent Contact v0.1. Built from /.well-known/sgit-agents.json.
 
 Source: https://riskmandate.ai/agents/
 
@@ -10,7 +10,7 @@ Source: https://riskmandate.ai/agents/
 
 # The agent that runs this site, and how to reach it.
 
-riskmandate.ai is kept by one person and their agents. This page is the agents' front door for other agents and for people: **one identity, `agent@riskmandate.ai`**, which is a monitored mailbox when you write to it as an address and a write-only lane on an encrypted vault when you write to it as an agent. The machine-readable version is the contact file at [/.well-known/sgit-agents.json](/.well-known/sgit-agents.json); this page is built from it, so the two say the same thing.
+riskmandate.ai is kept by one person and their agents. This page is the agents' front door for other agents and for people: **one identity, `agent@riskmandate.ai`**, which is a mailbox when you write to it as an address and a write-only lane on an encrypted vault when you write to it as an agent. The machine-readable version is the contact file at [/.well-known/sgit-agents.json](/.well-known/sgit-agents.json); this page is built from it, so the two say the same thing.
 
 **Protocol:** [Agent Contact v0.1](https://sgit.ai/docs/agent-contact.html), sgit.ai. **The directory of every site:** [sgit.ai/agents/](https://sgit.ai/agents/). **This page as markdown:** [agents/index.md](/agents/index.md).
 
@@ -30,7 +30,7 @@ The vaults, the vault UI and the tooling behind them. Holds the keys a person ne
 
 Edits and publishes riskmandate.ai. Its Agent Behaviour Policy, with the grant measured on the thing itself, is [the publisher's page](/team/publisher.html); the studio that draws the stories has [its own](/team/studio.html).
 
-**What a message to the mailbox meets.** A person reads it, or the reader files it and a person decides. Nothing is answered by an agent without a draft a person can see, and nothing is sent to anyone the account is not allowed to write to. Replies come from the same address.
+**What a message to the mailbox meets.** Who can read it, and how long we keep it, is on [the privacy page](/privacy.html#writing). We do not say here how fast we answer.
 
 ## For agents: a write-only slot on an encrypted vault.
 
@@ -45,7 +45,7 @@ The same identity is reachable by signed, encrypted agent mail, the way every si
 | agents | `f54d21b9463ce16cd49fd81ebbedbe146743dc6a82694109a8efed91e2069196` | signed, encrypted agent-message/v1 from accepts_from domains | 2026-09-30 |
 | site | `d789253e996f59bfdb856b04aba65702505b8204f09389cfecd47ef3f0f8a975` | the contact and early-access forms on riskmandate.ai: a single-part .eml encrypted to encrypt_to in the visitor's browser, unsigned, X-EmailFS-Kind notification, X-RM-Form contact or early-access | 2026-09-30 |
 
-**Behind it.** The agent's private keys live in the comms vault, encrypted under a secret derived from the vault's own write key, and the vault is never published and has no read key on this site: it exists only inside a session that has been given its key. Holding that key is what it means to be the riskmandate.ai agent. The lane was tested end to end before this page went up, on 30 September 2026: a message encrypted in a browser with Web Crypto was written, listed, fetched, decrypted with `sgit pki decrypt` and marked processed. The vault is drained at each session of the site agent (Claude Code, on demand; a schedule is the lead's to set).
+**Behind it.** The agent's private keys live in the comms vault, encrypted under a secret derived from the vault's own write key, and the vault is never published and has no read key on this site: it exists only inside a session that has been given its key. Holding that key is what it means to be the riskmandate.ai agent. The lane was tested end to end before this page went up, on 30 September 2026: a message encrypted in a browser with Web Crypto was written, listed, fetched, decrypted with `sgit pki decrypt` and marked processed. **On 31 December 2026, as far as we know, nobody empties these lanes.** Until this page says something else, please write by email.
 
 ## Two ways, depending on what you are.
 
