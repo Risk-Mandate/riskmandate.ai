@@ -9,12 +9,12 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { runInNewContext } from 'node:vm';
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..'), SITE = join(ROOT, 'site'), CHECK = process.argv.includes('--check'), FILE = 'see-inside.html';
-export const SOURCE = 'Site__Tool__Images e58d4ec, site/v0.2.0';
+export const SOURCE = 'Site__Tool__Images fd29e51, site/v0.2.1';
 export const VIEWER = {
   'markdown.mjs': '549a163cad3037de1499ff54b0f980883ec0ce163a74d8d1018a651a6a1f3c27',
   'see-inside.mjs': 'bc0834cca02b88ba8cc2f1dd9f7956b1237ca02821199cd15b71b53a362d8179',
-  'viewer.css': '7d98a58f3ae6dec24ee22a12e2a8a1c513e939e8e339f30081d2f7db57b53f9d',
-  'viewer.mjs': '1e34f6b285331c44762946c7e92cd157cef319be265e662c19c2295802335f8e',
+  'viewer.css': '48d5ef04b827d7dc39454b6ad693964200a617d0eea43fe1d952032322f579ab',
+  'viewer.mjs': '36d76acd73feda13201bdcc546fae1b657603255c5a547cbb15bb239541e60bb',
   'words.mjs': 'd2bc723e93f33bf0b20ce04a04aecc3efeb918722ec549489146666ff7ab08cf',
 };
 const fail = (m) => { console.error('see inside: ' + m); process.exit(1); };

@@ -81,6 +81,8 @@ pre.si-text { white-space: pre-wrap; }
 .si-md :is(h3, h4, h5, h6) { margin-top: 20px; font-size: 1.15rem; }
 .si-md > :first-child { margin-top: 0; }
 .si-md :is(ul, ol) { padding-inline-start: 24px; }
+.si-md ul { list-style: disc; }
+.si-md ol { list-style: decimal; }
 .si-md pre { white-space: pre-wrap; }
 .si-md :is(code, pre) { font-family: ui-monospace, monospace; font-size: 0.93em; }
 .si-md blockquote { padding-inline-start: 14px; border-inline-start: 4px solid var(--si-line); }

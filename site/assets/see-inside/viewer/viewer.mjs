@@ -7,7 +7,7 @@
  *     about: { 'POLICY.md': 'What is open and what is closed' },        a line under the name of a file, only for an example
  *     line: node,                                                       one line of the site, under both halves
  *     above: async (blob, seen) => node or null,                        what only the site knows of this file, above the list: "This is a picture of Send"
- *     photo: blob => {}, photoWords: 'See what it says, or take it out',            a button with the note of a camera
+ *     photo: (blob, name) => {}, photoWords: 'See what it says, or take it out',    a button with the notes of a camera, a program (XMP) or an agency (IPTC). name: of the file, the word of a stranger
  *     on: result => {},                                                 null when it goes back to its start, and after each look: { from, name, size, kind, files: [{ name, size }], more, notes, after, cut, fault }
  *     keys: true })                                                     listens for paste and drop on the whole page
  *   v.look(blob, { name, from: 'page', open: 0 });  v.reset();  v.end()
@@ -17,6 +17,7 @@ import { look, openFile, onlyZip, plain, LIMITS, SeeFault } from './see-inside.m
 import { markdown } from './markdown.mjs'
 const PICTURES = { png: 'image/png', jpeg: 'image/jpeg', webp: 'image/webp', gif: 'image/gif' }, DOTS = 60e6, SHOWN = 20 * 1024 * 1024
 const fits = s => s.width * s.height > 0 && s.width * s.height <= DOTS          // else the browser could be made to draw a picture that fills its memory
+const PERSONAL = ['exif', 'xmp', 'iptc']          // the notes in which a place, a time or a name of the photographer can stand: the button of `photo` is there
 let count = 0
 
 export function seeInside(root, { words: w, examples = [], about = {}, line = null, above = null, photo = null, photoWords = '', on = () => {}, keys = true } = {}) {
@@ -77,10 +78,10 @@ export function seeInside(root, { words: w, examples = [], about = {}, line = nu
         if (fault) return box(top('?', fault === 'large' ? w.large : w.broken, fault === 'large' ? w.large2 : w.broken2), row(button(w.choose, choose, true)))
         const z = s.zip, of = is => items.filter(x => x.is === is), files = of('file'), notes = of('note'), after = of('after'), picture = s.looked === 'all', cut = picture && s.end === null, broken = !z && s.after?.kind === 'zip', count = notes.length + s.moreNotes + after.length, total = files.length + (z?.more ?? 0)
         const head = total ? top(total, (picture ? w.files : s.kind === 'zip' ? w.inZip : w.inFile)(total), picture ? w.files2 : w.onlyZip) : cut ? top('?', w.cut, w.cut2) : broken ? top('?', w.halfZip, w.halfZip2) : count ? top(count, w.things(count), w.things2) : picture ? top(z?.state === 'zip64' ? '?' : 0, w.none, z?.state === 'zip64' ? w.zip64 : w.none2) : top(z?.state === 'zip64' ? '?' : 0, w.noneFile, w.onlyZip)
-        const odd = z ? [z.state === 'zip64' && (total || count || !picture) && w.zip64, z.others && w.others(z.others), z.emptyAtEnd && w.emptyAtEnd, !z.whole && z.state === 'read' && w.notWhole].filter(Boolean) : [], camera = photo && notes.some(x => x.it.kind === 'exif'), all = z?.state === 'read' && z.whole && !z.others && !z.emptyAtEnd && files.length > 1
+        const odd = z ? [z.state === 'zip64' && (total || count || !picture) && w.zip64, z.others && w.others(z.others), z.emptyAtEnd && w.emptyAtEnd, !z.whole && z.state === 'read' && w.notWhole].filter(Boolean) : [], camera = photo && notes.some(x => PERSONAL.includes(x.it.kind)), all = z?.state === 'read' && z.whole && !z.others && !z.emptyAtEnd && files.length > 1
         const also = [!picture ? null : !total && z?.state !== 'zip64' && !cut && !broken && h('li', { text: w.noFiles }), picture && !cut && !notes.length && h('li', { text: w.noNotes }), picture && !cut && !after.length && h('li', { text: w.noAfter }), cut && h('li', { class: 'si-ask', text: w.unknownFiles }), !total && !count && h('li', { class: 'si-ask', text: w.cannot })].filter(Boolean)
         return box(head, now.extra, cut && total > 0 && warn(w.cut + '.', w.cutMore2), odd.map(x => warn('', x)), files.length > 0 && list(files), z && (z.more || z.folders) ? h('p', { class: 'si-soft', text: [z.more && w.moreFiles(z.more), z.folders && w.folders(z.folders)].filter(Boolean).join(' ') }) : null, all && row(button(w.saveAll, async () => { try { save(await onlyZip(blob), `${now.name.replace(/\.[^.]*$/, '')}.zip`) } catch { say(w.saveFault) } })),
-            notes.length > 0 && h('div', { class: 'si-group' }, h('h3', { text: w.notes }), list(notes), s.moreNotes ? h('p', { class: 'si-soft', text: w.moreNotes(s.moreNotes) }) : null), camera && row(button(photoWords, () => photo(blob), !total)), after.length > 0 && h('div', { class: 'si-group' }, h('h3', { text: w.after }), list(after)),
+            notes.length > 0 && h('div', { class: 'si-group' }, h('h3', { text: w.notes }), list(notes), s.moreNotes ? h('p', { class: 'si-soft', text: w.moreNotes(s.moreNotes) }) : null), camera && row(button(photoWords, () => photo(blob, now.name), !total)), after.length > 0 && h('div', { class: 'si-group' }, h('h3', { text: w.after }), list(after)),
             also.length > 0 && h('div', { class: 'si-group' }, h('h3', { text: also.every(x => x.className === 'si-ask') ? w.unsure : w.also }), h('ul', { class: 'si-also' }, also)), cut && !total && [warn(w.cutMore, w.cutMore2), row(button(w.choose, choose, true))], !cut && !total && from === 'paste' && [warn(w.pasted, w.pasted2), row(button(w.saved, choose, true))], broken && warn('', w.cutMore2), (total > 0 || notes.some(x => x.it.text)) && warn(w.say, w.say2))
     }
 
@@ -100,7 +101,7 @@ export function seeInside(root, { words: w, examples = [], about = {}, line = nu
                 saver(async () => { const all = await openFile(mine.blob, x.it, { most: LIMITS.file }); if (all.honest === null) throw new Error('cut'); return new Blob([all.bytes]) })
             } catch (e) { if (still()) oddly.append(warn('', e instanceof SeeFault && w[e.code] || w.damaged)) }
         })()
-        else if (x.is === 'note') { soft(size(x.size) + '.', x.line, x.it.kind === 'exif' && w.exif, x.it.text !== null && w.asText, x.it.cut && w.cutText); if (x.it.text) text(x.it.text, ''); if (x.it.kind === 'exif' && photo) place.append(row(button(photoWords, () => photo(mine.blob), true))) }
+        else if (x.is === 'note') { soft(size(x.size) + '.', x.line, x.it.kind === 'exif' && w.exif, x.it.text !== null && w.asText, x.it.cut && w.cutText); if (x.it.text) text(x.it.text, ''); if (PERSONAL.includes(x.it.kind) && photo) place.append(row(button(photoWords, () => photo(mine.blob, mine.name), true))) }
         else if (x.is === 'after') { soft(`${x.line}.`, x.it.text !== null && w.asText, x.it.cut && w.cutText); if (x.it.text) text(x.it.text, ''); saver(async () => mine.blob.slice(x.it.from)) }
         return h('section', { class: 'si-panel si-reader' }, h('div', { class: 'si-title' }, button(`← ${w.all}`, back), h('h2', { id: `${id}-head`, tabindex: '-1' }, h('bdi', { text: x.name }))), oddly, place, foot)
     }
